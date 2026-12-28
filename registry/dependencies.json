@@ -4067,7 +4067,7 @@
   ]
  },
  "/map/en.html": {
-  "sha": "1493a478983a65cf0a93094cbfa5f90b026af8e6",
+  "sha": "7bd0911fd1194525f54c2f27c8642b8b165379d7",
   "refs": [
    "/Justresearch/en/index.html",
    "/Justresearch/index.html",
@@ -4105,7 +4105,7 @@
   "refs": []
  },
  "/map/index.html": {
-  "sha": "978e748128b104bed99f59537fed350217c6cef2",
+  "sha": "ead02ecaabf69aa63159adb8f0321f79152895fc",
   "refs": [
    "/Justresearch/en/index.html",
    "/Justresearch/index.html",
@@ -4237,7 +4237,7 @@
   "refs": []
  },
  "/mapobjections/catalog.js": {
-  "sha": "5ed47f8ac4c999ba811ffa39e762d9e5cf3031d5",
+  "sha": "d25c258e753a7f9b3c1d10da0caf05e8717d935a",
   "refs": [
    "/Justresearch/01.html",
    "/Justresearch/50.html",
@@ -4262,7 +4262,7 @@
   "parser_version": 1
  },
  "/mapobjections/en/catalog.js": {
-  "sha": "cf973fc156c31787529e043228f53b06a6e6dff2",
+  "sha": "aafac958daebcd28fa8a52b989ee3bcc4c3a4cef",
   "refs": [
    "/Justresearch/en/01.html",
    "/Justresearch/en/50.html",
@@ -4310,7 +4310,7 @@
   ]
  },
  "/mapobjections/map.js": {
-  "sha": "d4b7300bf54da48720df72136375b681413676ea",
+  "sha": "c3fe4a6936a23a636307cccd8f7bc23a957f0097",
   "refs": []
  },
  "/mapobjections/style.css": {
@@ -4336,7 +4336,7 @@
   "refs": []
  },
  "/objections/en/index.html": {
-  "sha": "2d681a98aedbe66f0bcb4590ddf790b29e580fe0",
+  "sha": "f937fb258a5419132b0a43b7f1926869ed79930e",
   "refs": [
    "/Justresearch/01.html",
    "/Justresearch/02.html",
@@ -4401,7 +4401,7 @@
   ]
  },
  "/objections/index.html": {
-  "sha": "841919f4f5b2fafa499022f6b6031d057fc654bf",
+  "sha": "796a9c83c26e3dec881f8be30ef15f6d801be69a",
   "refs": [
    "/Justresearch/01.html",
    "/Justresearch/02.html",
@@ -4487,7 +4487,7 @@
   ]
  },
  "/search/app.mjs": {
-  "sha": "3322c4d8bc0d73a2d25dd75263d62b3f7e73c08e",
+  "sha": "bea1c4d0c26c79b526dc4fdd5632929fc78c9921",
   "refs": [
    "/search/criticism.mjs",
    "/search/data/criticism-en.json",
@@ -4500,23 +4500,27 @@
   ]
  },
  "/search/criticism.mjs": {
-  "sha": "068887e5afb9fd839925dfad303eb437026d6820",
+  "sha": "c130dd602350d550d7fe98bd31ce3fac4db86622",
   "refs": [
    "/search/normalize.mjs",
    "/search/supplement.mjs"
   ]
  },
  "/search/data/criticism-en.json": {
-  "sha": "51fb0424e4dc875c4610efb2b884c5a5f7eeca1c",
+  "sha": "12428a14a268375ac1d90b139908a85bdf141e1a",
   "refs": [
+   "/mapobjections/en/index.html",
    "/objections/en/index.html"
-  ]
+  ],
+  "parser_version": 1
  },
  "/search/data/criticism-ru.json": {
-  "sha": "9e8ea2702142251def160719d8642f12eb0e961e",
+  "sha": "9f4fc5c43e17d31e744759e9fcf174febc0be6f4",
   "refs": [
+   "/mapobjections/index.html",
    "/objections/index.html"
-  ]
+  ],
+  "parser_version": 1
  },
  "/search/data/en.json": {
   "sha": "1f0c82e0977d82e6ab4895edb46ddecd57c25510",
@@ -4833,7 +4837,7 @@
   "refs": []
  },
  "/search/index.html": {
-  "sha": "2c34b6b496cc328b26fd73799983fcc55dc17448",
+  "sha": "3ec846ba06235cc7f9552184f632a09810f5b37c",
   "refs": [
    "/Monophenomenalism/texts.html",
    "/search/app.mjs",
@@ -4845,7 +4849,7 @@
   ]
  },
  "/search/mount.mjs": {
-  "sha": "b46718ed7f2adbb9dd4730bfe10d42e4b5beb9a9",
+  "sha": "5205d399e0bc89d933e2043f5f6add2adb15400f",
   "refs": [
    "/search/data/en.json",
    "/search/data/ru.json",
