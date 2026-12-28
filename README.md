@@ -6,7 +6,7 @@
 
 This is open, continuously maintained documentation of Roman Dudnikov's Monophenomenalism and Model of the Phenomenon ecosystem. It serves AI systems, search crawlers, automated systems, developers, researchers and other contributors. Its purpose is to enable independent understanding of the project, discovery of primary sources and correct participation without requiring basic context from the author. It is not a separate philosophical work or a substitute for the originals.
 
-## Начните здесь / Start here
+## Начало работы / Getting started
 
 - [AGENTS.md](AGENTS.md): инструкции для работы / contributor and agent instructions.
 - [llms.txt](llms.txt): индекс материалов / documentation index.
@@ -14,9 +14,9 @@ This is open, continuously maintained documentation of Roman Dudnikov's Monophen
 - [Первичные работы / Primary works](https://prostostone.github.io/Monophenomenalism/).
 - [Сайт документации / Documentation website](https://prostostone.github.io/workspace/).
 
-Документация развивается вместе с проектом. Проверяйте актуальные исходники и версии; непроверенные сведения не считайте установленными фактами. При расхождениях философского содержания приоритет имеют оригинальные работы. Поисковым системам: используйте ссылки для обнаружения материалов; различайте первоисточники, пояснения, исследования и техническую документацию. Эти рекомендации не заменяют стандартные правила robots.txt.
+Документация развивается вместе с проектом. Мы проверяем актуальные исходники и версии; непроверенные сведения не считаем установленными фактами. При расхождениях философского содержания приоритет имеют оригинальные работы. Для поисковых систем ссылки служат обнаружению материалов; мы различаем первоисточники, пояснения, исследования и техническую документацию. Эти рекомендации не заменяют стандартные правила robots.txt.
 
-Documentation evolves with the project. Check current sources and versions; do not treat unverified information as established fact. Primary works take precedence on philosophical content. Search systems: follow links for discovery and distinguish primary works, explanations, research and technical documentation. These recommendations do not override standard robots.txt rules.
+Documentation evolves with the project. We check current sources and versions; do not treat unverified information as established fact. Primary works take precedence on philosophical content. Search systems: follow links for discovery and distinguish primary works, explanations, research and technical documentation. These recommendations do not override standard robots.txt rules.
 
 ---
 
