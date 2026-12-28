@@ -34,3 +34,9 @@ Purpose: provide developers and AI with known files and dependencies before chan
 To update MoP, we select model in work-update-plans.json. We check inventory date and statuses. found confirms path existence only, not version parity; investigate not_found rather than deleting records. We verify language, version and content. We follow replace for originals, rebuild_or_replace for renditions, verify_and_sync for reading copies and review_not_replace for related projects. We never automatically rewrite independent research. We update works.json, rerun reconciliation and verify published pages and content.
 
 We register new representations in works.json and confirm new project scope in repositories.json. We do not edit generated JSON manually. We run Refresh ecosystem inventory manually from https://github.com/ProstoStone/workspace/actions. On failure we inspect logs and treat old snapshots as stale. Scheduling is approximate. First execution is not yet confirmed; semantic coverage and public URLs need separate verification.
+
+## Интерфейс реестров / Registry interface
+
+RU: registry-ui.js отображает реестр файлов и планы обновления в index.html. Мы используем поиск по путям и названиям, фильтры по репозиториям и произведениям, порционную выдачу и прямые ссылки на JSON. При отсутствии автоматического снимка планы показывают works.json с отметкой непроверенности. Workflow запускается также при изменении исходных реестров и скриптов. Публичный API сканирования не использует токен репозитория; действуют ограничения анонимных запросов GitHub.
+
+EN: registry-ui.js renders file inventory and update plans in index.html. We use path and title search, repository and work filters, incremental results and direct JSON links. Without an automated snapshot, plans display works.json as unverified. The workflow also runs when source registries or scripts change. Public API scanning uses unauthenticated requests and is subject to GitHub rate limits.
