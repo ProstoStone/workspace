@@ -14,9 +14,9 @@ This is open, continuously maintained documentation of Roman Dudnikov's Monophen
 - [Первичные работы / Primary works](https://prostostone.github.io/Monophenomenalism/).
 - [Сайт документации / Documentation website](https://prostostone.github.io/workspace/).
 
-Документация развивается вместе с проектом. Мы проверяем актуальные исходники и версии; непроверенные сведения не считаем установленными фактами. При расхождениях философского содержания приоритет имеют оригинальные работы. Для поисковых систем ссылки служат обнаружению материалов; мы различаем первоисточники, пояснения, исследования и техническую документацию. Эти рекомендации не заменяют стандартные правила robots.txt.
+Документация развивается вместе с проектом. Актуальные исходники и версии подлежат проверке; непроверенные сведения не считаются установленными фактами. При расхождениях философского содержания приоритет имеют оригинальные работы. Для поисковых систем ссылки служат обнаружению материалов; необходимо различать первоисточники, пояснения, исследования и техническую документацию. Эти рекомендации не заменяют стандартные правила robots.txt.
 
-Documentation evolves with the project. We check current sources and versions; do not treat unverified information as established fact. Primary works take precedence on philosophical content. Search systems: follow links for discovery and distinguish primary works, explanations, research and technical documentation. These recommendations do not override standard robots.txt rules.
+Documentation evolves with the project. Current sources and versions require verification; unverified information is not treated as established fact. Primary works take precedence on philosophical content. For search systems, links support discovery; a distinction is maintained between primary works, explanations, research and technical documentation. These recommendations do not override standard robots.txt rules.
 
 ---
 
@@ -34,7 +34,7 @@ Documentation evolves with the project. We check current sources and versions; d
 
 Первоисточник / Primary source: https://prostostone.github.io/Monophenomenalism/
 
-The website reads Markdown and JSON directly. Keep these sources current; regenerate llms-full.txt after edits.
+The website reads Markdown and JSON directly. These sources require maintenance; llms-full.txt is regenerated after edits.
 
 
 ВС / WS = Воркспейс / Workspace (always, not the whole ecosystem). Shared RU/EN glossary: https://prostostone.github.io/workspace/docs/abbreviations.md
