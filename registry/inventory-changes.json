@@ -1,13 +1,49 @@
 {
-  "scanned_at": "2026-12-28T10:40:51.825860+00:00",
+  "scanned_at": "2026-12-28T11:03:08.379789+00:00",
   "added": [
     {
       "repository": "ProstoStone/workspace",
       "branch": "main",
-      "path": "tests/test_reconcile.py",
-      "sha": "42e743033143906ee6f4df9a43c27d05be305950",
-      "size": 2250,
-      "github_url": "https://github.com/ProstoStone/workspace/blob/main/tests/test_reconcile.py",
+      "path": "docs/en/author.md",
+      "sha": "43e9c06db19f20c44e6fd9db88d8fabc5302e762",
+      "size": 1486,
+      "github_url": "https://github.com/ProstoStone/workspace/blob/main/docs/en/author.md",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/workspace",
+      "branch": "main",
+      "path": "docs/ru/author.md",
+      "sha": "f04bc2474aa4d4ad276086550151862692dc672e",
+      "size": 2459,
+      "github_url": "https://github.com/ProstoStone/workspace/blob/main/docs/ru/author.md",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/workspace",
+      "branch": "main",
+      "path": "docs/translation.md",
+      "sha": "51747b7a253dc414d07f8018f8530f87cd8faec6",
+      "size": 7387,
+      "github_url": "https://github.com/ProstoStone/workspace/blob/main/docs/translation.md",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/workspace",
+      "branch": "main",
+      "path": "scripts/check_links.py",
+      "sha": "94ec360a08a615198ab3bae6f03d8f15ee300e4b",
+      "size": 2211,
+      "github_url": "https://github.com/ProstoStone/workspace/blob/main/scripts/check_links.py",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/workspace",
+      "branch": "main",
+      "path": "scripts/docs_sync.py",
+      "sha": "554797e1d84fa9fe05b9d51b05020895e6b6059f",
+      "size": 1037,
+      "github_url": "https://github.com/ProstoStone/workspace/blob/main/scripts/docs_sync.py",
       "public_url": null
     }
   ],
@@ -17,8 +53,8 @@
       "repository": "ProstoStone/workspace",
       "branch": "main",
       "path": ".github/workflows/inventory.yml",
-      "sha": "f9d0aae77433317a8645f3ef114a780c677e978f",
-      "size": 1518,
+      "sha": "dd534206ebd6939ca5c6c90cfa08a8c3e646f7ca",
+      "size": 1826,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/.github/workflows/inventory.yml",
       "public_url": null
     },
@@ -26,8 +62,8 @@
       "repository": "ProstoStone/workspace",
       "branch": "main",
       "path": "AGENTS.md",
-      "sha": "bf76f5fd395113d870805d1e8e3b5c6cb0c0613b",
-      "size": 6823,
+      "sha": "56868d0ebcd8d63e1e026206756dd1dfa12451b0",
+      "size": 8567,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/AGENTS.md",
       "public_url": null
     },
@@ -35,125 +71,44 @@
       "repository": "ProstoStone/workspace",
       "branch": "main",
       "path": "README.md",
-      "sha": "1b64909ddeff6cfdf1b923eb43f2da74e683b76f",
-      "size": 4250,
+      "sha": "94e5f1c3e0e559bebce43efb30277991432472fe",
+      "size": 936,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/README.md",
       "public_url": null
     },
     {
       "repository": "ProstoStone/workspace",
       "branch": "main",
-      "path": "docs/abbreviations.md",
-      "sha": "ded96db0cd5c37bc89430ba07c27f88db2a73d67",
-      "size": 3589,
-      "github_url": "https://github.com/ProstoStone/workspace/blob/main/docs/abbreviations.md",
-      "public_url": null
-    },
-    {
-      "repository": "ProstoStone/workspace",
-      "branch": "main",
-      "path": "docs/en/core.md",
-      "sha": "0ee871af6f2358c239af8ceadca2071a29dd6519",
-      "size": 1085,
-      "github_url": "https://github.com/ProstoStone/workspace/blob/main/docs/en/core.md",
-      "public_url": null
-    },
-    {
-      "repository": "ProstoStone/workspace",
-      "branch": "main",
-      "path": "docs/en/sources.md",
-      "sha": "b9aaa02fbc6c35fe9015f1223ee7ec2ef3277f57",
-      "size": 1639,
-      "github_url": "https://github.com/ProstoStone/workspace/blob/main/docs/en/sources.md",
-      "public_url": null
-    },
-    {
-      "repository": "ProstoStone/workspace",
-      "branch": "main",
       "path": "docs/en/standards.md",
-      "sha": "921ed237a10cdef612760788722844dbceaffe9e",
-      "size": 1036,
+      "sha": "aa68a511c47973127c937111d232b000e74c60c5",
+      "size": 1161,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/docs/en/standards.md",
       "public_url": null
     },
     {
       "repository": "ProstoStone/workspace",
       "branch": "main",
-      "path": "docs/en/start.md",
-      "sha": "2734fe7df90bdb33953ce31a0797be5cc1d7bb52",
-      "size": 5723,
-      "github_url": "https://github.com/ProstoStone/workspace/blob/main/docs/en/start.md",
-      "public_url": null
-    },
-    {
-      "repository": "ProstoStone/workspace",
-      "branch": "main",
-      "path": "docs/en/workflows.md",
-      "sha": "abee12739b2cb5dd42458bec28b673598fead269",
-      "size": 1205,
-      "github_url": "https://github.com/ProstoStone/workspace/blob/main/docs/en/workflows.md",
-      "public_url": null
-    },
-    {
-      "repository": "ProstoStone/workspace",
-      "branch": "main",
       "path": "docs/registry-architecture.md",
-      "sha": "c6d5dcd7528c32861137783a5a4b5856bf68aa5c",
-      "size": 8948,
+      "sha": "5a0882fe522de4c97d62c96f6cb6bdd0e238fb5b",
+      "size": 8996,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/docs/registry-architecture.md",
       "public_url": null
     },
     {
       "repository": "ProstoStone/workspace",
       "branch": "main",
-      "path": "docs/registry-policy.md",
-      "sha": "d9a98bad8b4679d92114d2bc0b3cff3f9de0f7fa",
-      "size": 4993,
-      "github_url": "https://github.com/ProstoStone/workspace/blob/main/docs/registry-policy.md",
-      "public_url": null
-    },
-    {
-      "repository": "ProstoStone/workspace",
-      "branch": "main",
-      "path": "docs/ru/sources.md",
-      "sha": "bdc1f869e14e5b16a69a64cc5caf5999d4ee9c5c",
-      "size": 2087,
-      "github_url": "https://github.com/ProstoStone/workspace/blob/main/docs/ru/sources.md",
-      "public_url": null
-    },
-    {
-      "repository": "ProstoStone/workspace",
-      "branch": "main",
       "path": "docs/ru/standards.md",
-      "sha": "3fd489b3bc875c5be3d8ea2e4d9b0d1a1c92d2e4",
-      "size": 1935,
+      "sha": "6e37393598cf254ad496d54f2a6b76882175af47",
+      "size": 2103,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/docs/ru/standards.md",
       "public_url": null
     },
     {
       "repository": "ProstoStone/workspace",
       "branch": "main",
-      "path": "docs/ru/start.md",
-      "sha": "9a4b056b751bfb2bb4c7614570a09ca6cb892144",
-      "size": 11306,
-      "github_url": "https://github.com/ProstoStone/workspace/blob/main/docs/ru/start.md",
-      "public_url": null
-    },
-    {
-      "repository": "ProstoStone/workspace",
-      "branch": "main",
-      "path": "docs/ru/workflows.md",
-      "sha": "afedf0dc0c1df07c7b37bc980a173ccf2bf2a5ef",
-      "size": 2229,
-      "github_url": "https://github.com/ProstoStone/workspace/blob/main/docs/ru/workflows.md",
-      "public_url": null
-    },
-    {
-      "repository": "ProstoStone/workspace",
-      "branch": "main",
       "path": "index.html",
-      "sha": "d9128f3cd615fb04860c0a7c22ea1241e28a89ba",
-      "size": 8848,
+      "sha": "2aa09744690a6ab054de8e35c932ab4c1d39d38a",
+      "size": 9820,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/index.html",
       "public_url": null
     },
@@ -161,8 +116,8 @@
       "repository": "ProstoStone/workspace",
       "branch": "main",
       "path": "llms-full.txt",
-      "sha": "c12d48cf7f847621442d1b89552a8da9cf150e0d",
-      "size": 61510,
+      "sha": "0f993e8b1652a7854fb50cb6f3beda1112fa4593",
+      "size": 66004,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/llms-full.txt",
       "public_url": null
     },
@@ -170,8 +125,8 @@
       "repository": "ProstoStone/workspace",
       "branch": "main",
       "path": "llms.txt",
-      "sha": "6619e2134b76f72f0ff40b56638f1f9c1c2733f4",
-      "size": 1231,
+      "sha": "c9d4566623c4c7b2c359fa5480234a8adcda5b84",
+      "size": 1616,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/llms.txt",
       "public_url": null
     },
@@ -179,27 +134,18 @@
       "repository": "ProstoStone/workspace",
       "branch": "main",
       "path": "registry-ui.js",
-      "sha": "5c0551d9a4f7351ca261fb77eb21c402702570b2",
-      "size": 4789,
+      "sha": "bc7857f9b5c30677af34c8e2208243185f9baf6d",
+      "size": 4743,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/registry-ui.js",
       "public_url": null
     },
     {
       "repository": "ProstoStone/workspace",
       "branch": "main",
-      "path": "registry/works.json",
-      "sha": "56e2e09e2781082a510225f45d1bf1511c07bff5",
-      "size": 18404,
-      "github_url": "https://github.com/ProstoStone/workspace/blob/main/registry/works.json",
-      "public_url": null
-    },
-    {
-      "repository": "ProstoStone/workspace",
-      "branch": "main",
-      "path": "scripts/reconcile.py",
-      "sha": "c149f4e82b9c92eda906ffd40b9ae3f5a8165495",
-      "size": 3262,
-      "github_url": "https://github.com/ProstoStone/workspace/blob/main/scripts/reconcile.py",
+      "path": "scripts/inventory.py",
+      "sha": "a16631a5682a49a3d506d4b8c2054ff8d9112d53",
+      "size": 3204,
+      "github_url": "https://github.com/ProstoStone/workspace/blob/main/scripts/inventory.py",
       "public_url": null
     }
   ]
