@@ -4409,7 +4409,7 @@
   "refs": []
  },
  "/mapobjections/catalog.js": {
-  "sha": "d25c258e753a7f9b3c1d10da0caf05e8717d935a",
+  "sha": "7e94c5b257495da8434f8fb2d38fcfbb1378c484",
   "refs": [
    "/Justresearch/01.html",
    "/Justresearch/50.html",
@@ -4434,7 +4434,7 @@
   "parser_version": 1
  },
  "/mapobjections/en/catalog.js": {
-  "sha": "aafac958daebcd28fa8a52b989ee3bcc4c3a4cef",
+  "sha": "90a97cf621ff19c8b07b4ef154f92268adddbd07",
   "refs": [
    "/Justresearch/en/01.html",
    "/Justresearch/en/50.html",
@@ -4493,7 +4493,7 @@
   ]
  },
  "/objections/catalog.css": {
-  "sha": "3078a4068a7acb6d9252aa8a4b659fc0c851bbff",
+  "sha": "402726a4b312a264dd6313fa3bd7c86c337bbbff",
   "refs": [
    "/objections/cormorant-garamond700.woff",
    "/objections/inter400.woff",
@@ -4504,11 +4504,11 @@
   ]
  },
  "/objections/catalog.js": {
-  "sha": "5265cf1c3c4d8bbc72bfa61bde963970aa008b70",
+  "sha": "22730e13201a454e8772e7586ecfebd75fb19e07",
   "refs": []
  },
  "/objections/en/index.html": {
-  "sha": "f937fb258a5419132b0a43b7f1926869ed79930e",
+  "sha": "6a7776f05a7d80fd83fa3dac28a06729e9a125be",
   "refs": [
    "/Justresearch/01.html",
    "/Justresearch/02.html",
@@ -4573,7 +4573,7 @@
   ]
  },
  "/objections/index.html": {
-  "sha": "796a9c83c26e3dec881f8be30ef15f6d801be69a",
+  "sha": "d30542be113320ef60bf7d92e1141c9f44c14d0e",
   "refs": [
    "/Justresearch/01.html",
    "/Justresearch/02.html",
@@ -4758,7 +4758,7 @@
   ]
  },
  "/search/data/criticism-en.json": {
-  "sha": "5c2fd5f297bbd79a4cc9c500590069c55548395d",
+  "sha": "d12dce321b0a44087e934de2e8b4ff8e6cc3274d",
   "refs": [
    "/mapobjections/en/index.html",
    "/objections/en/index.html"
@@ -4766,7 +4766,7 @@
   "parser_version": 1
  },
  "/search/data/criticism-ru.json": {
-  "sha": "42b692988d4617287ff9e656fe6bb0d997b865d5",
+  "sha": "ad10380fd69501bb095231b2d4cd5afde8c63e8f",
   "refs": [
    "/mapobjections/index.html",
    "/objections/index.html"
@@ -12500,6 +12500,296 @@
  "/yavlenie/assets/theme.js": {
   "sha": "19b28b6ba2e3facb5d4a41605ae2438b5b34d7d4",
   "refs": []
+ },
+ "/yavlenie/content/about.md": {
+  "sha": "a4c1783c0545c11b7b7be589e9351fa8653de21c",
+  "refs": [
+   "/Monophenomenalism/index.html",
+   "/Monophenomenalism/model-1.html",
+   "/Monophenomenalism/monophenomenalism-1.html",
+   "/Monophenomenalism/working_map-1.html",
+   "/yavlenie/advaita-monophenomenalism/index.html",
+   "/yavlenie/buddhism-monophenomenalism/index.html",
+   "/yavlenie/catalog/index.html",
+   "/yavlenie/feed.xml",
+   "/yavlenie/ya-mir-drugie/index.html",
+   "/yavlenie/zen-monophenomenalism/index.html"
+  ],
+  "parser_version": 1
+ },
+ "/yavlenie/content/advaita-monophenomenalism.md": {
+  "sha": "a95de9d07f1a16b63461b60bb53b98d9e39c24fe",
+  "refs": [
+   "/Monophenomenalism/model-1.html",
+   "/Monophenomenalism/monophenomenalism-1.html",
+   "/Monophenomenalism/working_map-1.html"
+  ],
+  "parser_version": 1
+ },
+ "/yavlenie/content/after-ubermensch.md": {
+  "sha": "1d6835d5b5394738dabf284f602f938438a8e035",
+  "refs": [],
+  "parser_version": 1
+ },
+ "/yavlenie/content/bol-ne-vydumka.md": {
+  "sha": "758fc92cf5dd3386861bbcb61954111823711933",
+  "refs": [],
+  "parser_version": 1
+ },
+ "/yavlenie/content/buddhism-monophenomenalism.md": {
+  "sha": "e408ca98e40218a588e1883d3cff7a59fb8ba8f3",
+  "refs": [
+   "/Monophenomenalism/model-1.html",
+   "/Monophenomenalism/monophenomenalism-1.html",
+   "/Monophenomenalism/working_map-1.html"
+  ],
+  "parser_version": 1
+ },
+ "/yavlenie/content/daoism-monophenomenalism.md": {
+  "sha": "6a5935f5e250fbbbc2d94870f0deb03e1424da41",
+  "refs": [
+   "/Monophenomenalism/model-1.html",
+   "/Monophenomenalism/monophenomenalism-1.html",
+   "/Monophenomenalism/working_map-1.html",
+   "/yavlenie/advaita-monophenomenalism/index.html",
+   "/yavlenie/buddhism-monophenomenalism/index.html",
+   "/yavlenie/ya-ne-nuzhno-ustranyat/index.html",
+   "/yavlenie/zen-monophenomenalism/index.html"
+  ],
+  "parser_version": 1
+ },
+ "/yavlenie/content/en/about.md": {
+  "sha": "63de51d2119dbda17d9d5fe142580feae4ce5730",
+  "refs": [
+   "/Monophenomenalism/index.html",
+   "/Monophenomenalism/model_en-1.html",
+   "/Monophenomenalism/monophenomenalism_en-1.html",
+   "/Monophenomenalism/working_map_en-1.html",
+   "/yavlenie/en/advaita-monophenomenalism/index.html",
+   "/yavlenie/en/buddhism-monophenomenalism/index.html",
+   "/yavlenie/en/catalog/index.html",
+   "/yavlenie/en/feed.xml",
+   "/yavlenie/en/ya-mir-drugie/index.html",
+   "/yavlenie/en/zen-monophenomenalism/index.html"
+  ],
+  "parser_version": 1
+ },
+ "/yavlenie/content/en/advaita-monophenomenalism.md": {
+  "sha": "184faf3856bac03417ffae1cfadefc4e9f6b129e",
+  "refs": [
+   "/Monophenomenalism/model_en-1.html",
+   "/Monophenomenalism/monophenomenalism_en-1.html",
+   "/Monophenomenalism/working_map_en-1.html"
+  ],
+  "parser_version": 1
+ },
+ "/yavlenie/content/en/after-ubermensch.md": {
+  "sha": "8c7f34c80cceca15f8946fda21233cc2109577de",
+  "refs": [],
+  "parser_version": 1
+ },
+ "/yavlenie/content/en/bol-ne-vydumka.md": {
+  "sha": "8feeb27959fa5c8bb6933591a7c7f311d4c23e81",
+  "refs": [],
+  "parser_version": 1
+ },
+ "/yavlenie/content/en/buddhism-monophenomenalism.md": {
+  "sha": "2b091497cda7e6fe211a4f5eddf6f2548e7a3a26",
+  "refs": [
+   "/Monophenomenalism/model_en-1.html",
+   "/Monophenomenalism/monophenomenalism_en-1.html",
+   "/Monophenomenalism/working_map_en-1.html"
+  ],
+  "parser_version": 1
+ },
+ "/yavlenie/content/en/daoism-monophenomenalism.md": {
+  "sha": "95c8e0225dcf6d0b2ae9ebc3eb9f5c0ce7098952",
+  "refs": [
+   "/Monophenomenalism/model_en-1.html",
+   "/Monophenomenalism/monophenomenalism_en-1.html",
+   "/Monophenomenalism/working_map_en-1.html",
+   "/yavlenie/en/advaita-monophenomenalism/index.html",
+   "/yavlenie/en/buddhism-monophenomenalism/index.html",
+   "/yavlenie/en/ya-ne-nuzhno-ustranyat/index.html",
+   "/yavlenie/en/zen-monophenomenalism/index.html"
+  ],
+  "parser_version": 1
+ },
+ "/yavlenie/content/en/fear.md": {
+  "sha": "5f98be3ad7ea8b93c4e7301cae58717128ea75f0",
+  "refs": [],
+  "parser_version": 1
+ },
+ "/yavlenie/content/en/freedom.md": {
+  "sha": "8ee793189eddbd9e33192adc3a8fe8ca93e5a641",
+  "refs": [],
+  "parser_version": 1
+ },
+ "/yavlenie/content/en/glossary.md": {
+  "sha": "09788e3ea5a1c59a2a35448d84d6804bf70c2216",
+  "refs": [
+   "/yavlenie/en/start/index.html"
+  ],
+  "parser_version": 1
+ },
+ "/yavlenie/content/en/gradient.md": {
+  "sha": "0f3e014f5d8e20db51236c62069706a72a53fb25",
+  "refs": [],
+  "parser_version": 1
+ },
+ "/yavlenie/content/en/mistakes.md": {
+  "sha": "b5fe740eb53069ff5998a129437d38b5d4ec64b5",
+  "refs": [],
+  "parser_version": 1
+ },
+ "/yavlenie/content/en/monophenomenalism-boundaries.md": {
+  "sha": "d6f7d38065b63b94add8b448c8cf73edda673e7c",
+  "refs": [
+   "/Monophenomenalism/model_en-1.html",
+   "/Monophenomenalism/monophenomenalism_en-1.html",
+   "/Monophenomenalism/working_map_en-1.html"
+  ],
+  "parser_version": 1
+ },
+ "/yavlenie/content/en/nihilism-without-verdict.md": {
+  "sha": "d78966c5fd96bd281c72d07092bfeaa6fb275834",
+  "refs": [],
+  "parser_version": 1
+ },
+ "/yavlenie/content/en/odno-ne-znachit-odinakovo.md": {
+  "sha": "5a39b23bd38bdaf5180e4d95a148a5c6661df54e",
+  "refs": [],
+  "parser_version": 1
+ },
+ "/yavlenie/content/en/start.md": {
+  "sha": "a1685917ef54c0fb8a530937df793eaa1c4f18e9",
+  "refs": [
+   "/yavlenie/en/after-ubermensch/index.html",
+   "/yavlenie/en/freedom/index.html",
+   "/yavlenie/en/glossary/index.html",
+   "/yavlenie/en/nihilism-without-verdict/index.html"
+  ],
+  "parser_version": 1
+ },
+ "/yavlenie/content/en/weightlessness.md": {
+  "sha": "50057337439e628c2f8dd201413b9930d19abf34",
+  "refs": [
+   "/yavlenie/en/after-ubermensch/index.html",
+   "/yavlenie/en/nihilism-without-verdict/index.html"
+  ],
+  "parser_version": 1
+ },
+ "/yavlenie/content/en/ya-mir-drugie.md": {
+  "sha": "d7aea1ed9543abc018d70b15139707effd66df06",
+  "refs": [],
+  "parser_version": 1
+ },
+ "/yavlenie/content/en/ya-ne-nuzhno-ustranyat.md": {
+  "sha": "0888981d7e096e459f82d691ee2d8574e526699c",
+  "refs": [],
+  "parser_version": 1
+ },
+ "/yavlenie/content/en/yavlenie-chto-znachit-eto-slovo.md": {
+  "sha": "75120195a71aeda34b052c6251d1477ee67ed6ff",
+  "refs": [
+   "/Monophenomenalism/index.html"
+  ],
+  "parser_version": 1
+ },
+ "/yavlenie/content/en/zen-monophenomenalism.md": {
+  "sha": "1142d4b5721cb4dd775d150941f2b75f62d4f0a6",
+  "refs": [
+   "/Monophenomenalism/working_map_en-1.html"
+  ],
+  "parser_version": 1
+ },
+ "/yavlenie/content/fear.md": {
+  "sha": "b8068386261f84162f7b01d5b170adf1bf6462ef",
+  "refs": [],
+  "parser_version": 1
+ },
+ "/yavlenie/content/freedom.md": {
+  "sha": "fdc1149219d67a7d49d6b6a40548e12314ccee68",
+  "refs": [],
+  "parser_version": 1
+ },
+ "/yavlenie/content/glossary.md": {
+  "sha": "3c96a928e21810569ce36ece2065c6ff4165ed84",
+  "refs": [
+   "/yavlenie/start/index.html"
+  ],
+  "parser_version": 1
+ },
+ "/yavlenie/content/gradient.md": {
+  "sha": "37e1a71ad1feff33534755986a7f8face465a2ca",
+  "refs": [],
+  "parser_version": 1
+ },
+ "/yavlenie/content/mistakes.md": {
+  "sha": "5fcdebbd891362cfb0b3010121126ae3a8f352fc",
+  "refs": [],
+  "parser_version": 1
+ },
+ "/yavlenie/content/monophenomenalism-boundaries.md": {
+  "sha": "953828732909b34d6630a6512a6b25373ccf6b29",
+  "refs": [
+   "/Monophenomenalism/model-1.html",
+   "/Monophenomenalism/monophenomenalism-1.html",
+   "/Monophenomenalism/working_map-1.html"
+  ],
+  "parser_version": 1
+ },
+ "/yavlenie/content/nihilism-without-verdict.md": {
+  "sha": "b365937e3eca42eafea259dc0730574f523c40ac",
+  "refs": [],
+  "parser_version": 1
+ },
+ "/yavlenie/content/odno-ne-znachit-odinakovo.md": {
+  "sha": "6c006d0c28da26610ec3b597b11e9b4f66a25d86",
+  "refs": [],
+  "parser_version": 1
+ },
+ "/yavlenie/content/start.md": {
+  "sha": "7fae6c27c19e8ddf699315058faa81c48f4097e2",
+  "refs": [
+   "/yavlenie/after-ubermensch/index.html",
+   "/yavlenie/freedom/index.html",
+   "/yavlenie/glossary/index.html",
+   "/yavlenie/nihilism-without-verdict/index.html"
+  ],
+  "parser_version": 1
+ },
+ "/yavlenie/content/weightlessness.md": {
+  "sha": "94b1861d4e073707ad6e70fe57f089b520280cfa",
+  "refs": [
+   "/yavlenie/after-ubermensch/index.html",
+   "/yavlenie/nihilism-without-verdict/index.html"
+  ],
+  "parser_version": 1
+ },
+ "/yavlenie/content/ya-mir-drugie.md": {
+  "sha": "6fe3cd7d70a201b6e1e7ea8b9574b49f7de5b562",
+  "refs": [],
+  "parser_version": 1
+ },
+ "/yavlenie/content/ya-ne-nuzhno-ustranyat.md": {
+  "sha": "622904da37ce6395c2caf868162f4a7a7ba7f588",
+  "refs": [],
+  "parser_version": 1
+ },
+ "/yavlenie/content/yavlenie-chto-znachit-eto-slovo.md": {
+  "sha": "41150bc1548a20759025e06063baa351bbaa05c8",
+  "refs": [
+   "/Monophenomenalism/index.html"
+  ],
+  "parser_version": 1
+ },
+ "/yavlenie/content/zen-monophenomenalism.md": {
+  "sha": "ed83f18306ce9cd2b6e72cbc00ac063b39a0a17b",
+  "refs": [
+   "/Monophenomenalism/working_map-1.html"
+  ],
+  "parser_version": 1
  },
  "/yavlenie/googlebe0ebf9aa4edfbe4.html": {
   "sha": "6bd76664f2349d237ed47b179f1c6f13afafbcb2",
