@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "scanned_at": "2026-12-28T11:03:08.379789+00:00",
+  "scanned_at": "2026-12-28T11:03:42.780119+00:00",
   "projects": [
     {
       "repository": "ProstoStone/Justresearch",
@@ -5798,15 +5798,6 @@
       "sha": "2aa09744690a6ab054de8e35c932ab4c1d39d38a",
       "size": 9820,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/index.html",
-      "public_url": null
-    },
-    {
-      "repository": "ProstoStone/workspace",
-      "branch": "main",
-      "path": "llms-full.txt",
-      "sha": "0f993e8b1652a7854fb50cb6f3beda1112fa4593",
-      "size": 66004,
-      "github_url": "https://github.com/ProstoStone/workspace/blob/main/llms-full.txt",
       "public_url": null
     },
     {
