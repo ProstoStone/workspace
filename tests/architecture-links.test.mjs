@@ -4,7 +4,10 @@ import { readFileSync } from 'node:fs';
 import { runInNewContext } from 'node:vm';
 const read = path => readFileSync(new URL('../' + path, import.meta.url), 'utf8');
 const html = read('index.html');
-const js = html.match(/<script>([\s\S]*?)<\/script>/)[1];
+const js = [...html.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g)]
+  .map(([, body]) => body)
+  .find(body => body.includes('function markdown('));
+assert.ok(js, 'Markdown renderer script not found');
 const make = (tag, textContent = '') => ({ tag, textContent, children: [],
   append(...items) { this.children.push(...items); }
 });
