@@ -1,10 +1,9 @@
 async function renderRegistry(root, kind, lang, load, node, link) {
  const ru=lang==='ru', tr=(a,b)=>ru?a:b;
  const read=async p=>JSON.parse(await load(p));
- const inventory=await read('registry/files.json').catch(()=>null);
  const source=kind==='files'?'registry/files.json':'registry/work-update-plans.json';
- const data=kind==='files'?inventory:await read(source).catch(()=>null);
- const stamp=kind==='files'?inventory?.scanned_at:data?.inventory_scanned_at;
+ const data=await read(source).catch(()=>null);
+ const stamp=kind==='files'?data?.scanned_at:data?.inventory_scanned_at;
  root.append(node('h1',kind==='files'?tr('Реестр файлов','File inventory'):tr('Произведения и планы обновления','Works and update plans')));
  root.append(node('p',stamp?tr('Снимок: ','Snapshot: ')+new Date(stamp).toLocaleString(ru?'ru-RU':'en-GB',{dateStyle:'medium',timeStyle:'short',timeZone:'UTC'})+' UTC':tr('Автоматический снимок пока недоступен.','Automated snapshot is not yet available.')));
  const jsonLink=data?link(source,tr('Скачать JSON','Download JSON')):null; if(jsonLink)jsonLink.download='';
