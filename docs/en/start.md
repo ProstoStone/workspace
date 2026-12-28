@@ -1,19 +1,72 @@
 # Getting started
 
-## What this is, who it serves and why
+## Purpose
 
-This is open, continuously maintained documentation of the Monophenomenalism and Model of the Phenomenon ecosystem. It serves AI systems, search crawlers, automated systems, developers and researchers. Its purpose is to provide context for independent study and contribution. It does not replace primary sources. Start with the agent instructions and ecosystem map; check current sources. Documentation evolves with the project.
+Monophenomenalism / Ecosystem is an open, continuously maintained guide to working with and developing Roman Dudnikov's Monophenomenalism and Model of the Phenomenon ecosystem. It serves developers, researchers, AI agents, search crawlers and other automated systems studying, maintaining or extending the project.
 
-The ecosystem brings together Roman Dudnikov's philosophical works, explanations, research, interactive maps and search. Monophenomenalism and the Model of the Phenomenon are conceptual frameworks, not truth assertions.
+It is a single entry point for newcomers. It should contain technical documentation, instructions, maps, links, file addresses, data formats, component dependencies, working rules and decision records. Contributors should be able to locate materials, identify authoritative sources, determine the impact of changes and verify results independently.
 
-## Primary sources
+This repository is not a separate philosophical work. Primary works govern philosophical content; documentation does not replace them. The five theses form the author-controlled core; explanations, research, criticism and technical tools are distinct surrounding layers.
 
-Model of the Phenomenon, Monophenomenalism and Working Map are available at https://prostostone.github.io/Monophenomenalism/. Consult the originals in case of semantic discrepancies; documentation does not replace them.
+## Documentation scope and development checklist
 
-## Workflow
+This list is both a content specification and a development plan. A section's existence does not imply completeness.
 
-Read AGENTS.md. Locate the project in registry/repositories.json. Inspect current source files and dependencies. Make minimal changes within scope, check both language versions and links, and report results and limitations.
+### 1. Primary sources and publications
+- Registry of Model of the Phenomenon, Monophenomenalism and Working Map.
+- RU/EN TXT, HTML, PDF, DOI, versions, mirrors and reading editions.
+- Source selection, citation, edition comparison and publication updates.
 
-## Documentation status
+### 2. Philosophical core and semantic architecture
+- Exact five theses, author definitions and bilingual terminology.
+- Distinguish starting position, model, implications, examples, explanations, research and criticism.
+- Interpretation and modification boundaries; distinguish author statements from AI conclusions.
 
-Initial version. Repository inventory checked against GitHub on 28 December 2026; internal dependencies, file paths and website deployment require a separate audit.
+### 3. Project and repository map
+- Root portal, primary library, Phenomenon, Semantic Map, Second Reading, Everyday Things, search, objections catalog and map, and this documentation.
+- For each: purpose, content ownership, repository, branch, public URLs, languages, status, entry points, directories and key files.
+- Distinguish projects, websites, repositories and nested applications; Semantic Map resides in the root repository.
+- Map navigational, semantic and technical relationships without confusing them with philosophical deduction.
+
+### 4. Technical architecture and data
+- Shared scripts, styles, navigation and search components and their consumers.
+- JSON, JavaScript catalogs, Markdown, TXT and HTML formats, schemas, identifiers, fields and examples.
+- Data sources and derived representations: ownership, generation and propagation of changes.
+- Local development, build, GitHub Pages deployment, verification and rollback procedures per project.
+
+### 5. Research and criticism
+- Research series, authorship, methodology, status and findings.
+- Article creation, translation, editing and publication.
+- Objections catalog: CR identifiers, classification, thesis and source links, replies, cross-review and deduplication.
+- Integration with search and maps; do not attribute independent conclusions to the author.
+
+### 6. Search, discovery and AI access
+- Unified search architecture, question and answer sources, indexes, integrations and updates.
+- README, AGENTS.md, llms.txt, llms-full.txt, AI guides, catalogs and direct full-text links.
+- Sitemap, robots.txt, canonical, hreflang, metadata, Google and Yandex indexing; distinguish availability, crawling and indexing.
+- Discovery tests for original works in both languages; record actual results.
+
+### 7. Languages, interfaces and quality
+- RU/EN semantic parity, glossary, English sentence case and translation synchronization.
+- Shared and local design rules, mobile layout, accessibility, navigation, reading, PDF, audio and interactive maps where applicable.
+- Link, data, browser error, rendering and regression checks.
+
+### 8. Contributor instructions and automation
+- Workflows for bug fixes, articles, translations, primary-source updates, search changes, new projects and indexing checks.
+- Boundaries of autonomous AI work and changes requiring author approval.
+- Automated checks, change and decision logs, issues, open questions and responsible components.
+- Safe access practices: never publish secrets or private data.
+
+### 9. Maintaining this documentation
+- Machine-readable registries, schemas and relationships; shared sources for the website and AI documentation.
+- Verification dates and evidence, unverified or stale status, decision history.
+- Automated link, RU/EN consistency and derived-file freshness checks.
+- Update affected documentation when the ecosystem changes; documentation is never permanently complete.
+
+## Getting to work
+
+Read AGENTS.md, then Primary sources, Philosophical core and Architecture. Locate the target repository in registry/repositories.json. Inspect current sources, dependencies and language editions before changes. Verify results and update affected documentation afterward.
+
+## Plan status
+
+Basic sections and a registry exist. Full file-level inventory, data schemas, dependency mapping, public URL verification and automatic synchronization remain to be completed. Use this list as a checklist; mark items complete only after verifying the corresponding material.
