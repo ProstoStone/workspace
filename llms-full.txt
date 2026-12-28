@@ -696,13 +696,13 @@ Source / Источник: docs/registry-architecture.md
 - scripts/inventory.py — сканирует публичные репозитории ProstoStone, их основные ветки и деревья файлов. Новые проекты отмечает pending_review.
 - registry/files.json — генерируемый инвентарь; SHA, путь, ветка, размер, GitHub URL. Публичный URL не выводится автоматически из пути.
 - registry/inventory-changes.json — изменения относительно предыдущего успешного снимка.
-- scripts/reconcile.py — сопоставляет repository + path из works.json с files.json.
+- scripts/reconcile.py — подхватывает HTML-представления из corpus.json библиотеки (проверяет SHA исходника) и сопоставляет их и ручные записи works.json с files.json.
 - registry/work-update-plans.json — генерируемые планы по произведениям, включая найденные и отсутствующие пути.
 - .github/workflows/inventory.yml — ручной и ежечасный запуск сканера и сверки; публикация результатов коммитом.
 
 При обновлении МЯ используется запись id model в work-update-plans.json. Проверке подлежат дата инвентаря и все значения inventory_status. found означает только существование пути, не совпадение версии. not_found требует исследования, не удаления записи. Проверке подлежат оригиналы, язык, версия и содержимое. Действия: replace для оригиналов, rebuild_or_replace для представлений, verify_and_sync для читательских копий; review_not_replace для связанных проектов. Независимые исследования не изменяются автоматически. После изменений актуализируется works.json, выполняется сверка и проверяются опубликованные страницы и содержание.
 
-При добавлении нового представления вносится запись в works.json. При добавлении нового проекта его назначение подтверждается в repositories.json. Генерируемые JSON не редактируются вручную. Ручной запуск доступен на https://github.com/ProstoStone/workspace/actions через Refresh ecosystem inventory / Run workflow. При сбое проводится проверка журнала запуска; старый снимок считается устаревшим. Расписание приблизительное. Успешность выполнения и публикации определяется по журналу GitHub Actions и наличию согласованных снимков. Полнота смысловых связей и публичные URL требуют отдельной проверки.
+Новое HTML-представление библиотеки регистрируется в её corpus.json, прочие представления — в works.json. При добавлении нового проекта его назначение подтверждается в repositories.json. Генерируемые JSON не редактируются вручную. Ручной запуск доступен на https://github.com/ProstoStone/workspace/actions через Refresh ecosystem inventory / Run workflow. При сбое проводится проверка журнала запуска; старый снимок считается устаревшим. Расписание приблизительное. Успешность выполнения и публикации определяется по журналу GitHub Actions и наличию согласованных снимков. Полнота смысловых связей и публичные URL требуют отдельной проверки.
 
 
 <!-- en -->
@@ -713,13 +713,13 @@ Purpose: provide developers and AI with known files and dependencies before chan
 - scripts/inventory.py — scans public ProstoStone repositories, default branches and file trees; new projects are pending_review.
 - registry/files.json — generated inventory: SHA, path, branch, size and GitHub URL; public URLs are not inferred.
 - registry/inventory-changes.json — changes since the previous successful snapshot.
-- scripts/reconcile.py — matches repository + path from works.json against files.json.
+- scripts/reconcile.py — derives HTML renditions from the library corpus.json (verifies the source SHA) and matches them and curated works.json entries against files.json.
 - registry/work-update-plans.json — generated plans with found and missing paths.
 - .github/workflows/inventory.yml — hourly and manual scan and reconciliation, publishing results by commit.
 
 MoP updates use the model entry in work-update-plans.json. Inventory date and statuses require verification. found confirms path existence only, not version parity; investigate not_found rather than deleting records. Language, version and content require verification. Actions are replace for originals, rebuild_or_replace for renditions, verify_and_sync for reading copies and review_not_replace for related projects. Independent research is not rewritten automatically. Changes require updating works.json, rerunning reconciliation and verifying published pages and content.
 
-New representations are registered in works.json; new project scope is confirmed in repositories.json. Generated JSON is not edited manually. Manual execution of Refresh ecosystem inventory is available at https://github.com/ProstoStone/workspace/actions. On failure, logs require inspection and old snapshots are treated as stale. Scheduling is approximate. Successful execution and publication are established by GitHub Actions logs and consistent snapshots. Semantic coverage and public URLs require separate verification.
+New library HTML renditions are registered in its corpus.json; other representations are registered in works.json; new project scope is confirmed in repositories.json. Generated JSON is not edited manually. Manual execution of Refresh ecosystem inventory is available at https://github.com/ProstoStone/workspace/actions. On failure, logs require inspection and old snapshots are treated as stale. Scheduling is approximate. Successful execution and publication are established by GitHub Actions logs and consistent snapshots. Semantic coverage and public URLs require separate verification.
 
 <!-- ru -->
 ## Интерфейс реестров
@@ -777,10 +777,10 @@ Phenomenon reading editions are built from source files; their output paths do n
 <!-- both -->
 
 <!-- ru -->
-В реестре включите «Только файлы со связями» и найдите файл. Для точечной проверки из корня ВС выполните `node registry-ui.js ProstoStone/yavlenie/build.py`. Результат включает известные страницы сборки, варианты работы или языковую пару по данным works.json и materials.json. Сканер сохраняет статические ссылки HTML, CSS и JS, а также явные адреса из поисковых JSON (основной индекс, extra и supplement) в registry/dependencies.json. Для проверки обратных ссылок используйте, например, ProstoStone/search/data/ru.json. Динамические адреса и генерируемые страницы могут отсутствовать. При неполном сканировании предыдущий согласованный снимок остаётся опубликованным.
+В реестре включите «Только файлы со связями» и найдите файл. Для точечной проверки из корня ВС выполните `node registry-ui.js ProstoStone/yavlenie/build.py`. Результат включает известные страницы сборки, варианты работы или языковую пару по данным work-update-plans.json и materials.json. Сканер сохраняет статические ссылки HTML, CSS и JS, а также явные адреса из поисковых JSON (основной индекс, extra и supplement) в registry/dependencies.json. Для проверки обратных ссылок используйте, например, ProstoStone/search/data/ru.json. Динамические адреса и генерируемые страницы могут отсутствовать. При неполном сканировании предыдущий согласованный снимок остаётся опубликованным.
 
 <!-- en -->
-In File inventory, enable “Only files with connections” and search for a file. From the workspace repository root, run `node registry-ui.js ProstoStone/yavlenie/build.py` to query a single path. Results cover build outputs, editions or language pairs recorded in works.json and materials.json. The scanner caches static HTML, CSS and JS references and explicit search JSON URLs (primary indexes, extra and supplement) in registry/dependencies.json. Try ProstoStone/search/data/ru.json for incoming references. Dynamic URLs and generated pages may be absent. An incomplete scan leaves the previous consistent snapshot published.
+In File inventory, enable “Only files with connections” and search for a file. From the workspace repository root, run `node registry-ui.js ProstoStone/yavlenie/build.py` to query a single path. Results cover build outputs, editions or language pairs recorded in work-update-plans.json and materials.json. The scanner caches static HTML, CSS and JS references and explicit search JSON URLs (primary indexes, extra and supplement) in registry/dependencies.json. Try ProstoStone/search/data/ru.json for incoming references. Dynamic URLs and generated pages may be absent. An incomplete scan leaves the previous consistent snapshot published.
 
 ---
 

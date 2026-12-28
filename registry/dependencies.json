@@ -4258,7 +4258,7 @@
   ]
  },
  "/objections/catalog.css": {
-  "sha": "1d7f28f59aa0a9713f585952614d83505a30da3e",
+  "sha": "3078a4068a7acb6d9252aa8a4b659fc0c851bbff",
   "refs": [
    "/objections/cormorant-garamond700.woff",
    "/objections/inter400.woff",
@@ -4269,7 +4269,7 @@
   ]
  },
  "/objections/catalog.js": {
-  "sha": "c7c2911a8f39e5f9fa1a846cdce413a097663c69",
+  "sha": "5265cf1c3c4d8bbc72bfa61bde963970aa008b70",
   "refs": []
  },
  "/objections/en/index.html": {
@@ -4403,7 +4403,7 @@
   ]
  },
  "/portal-return.js": {
-  "sha": "59916a66c4fd5865615bb4a647e4aea0dbc51b70",
+  "sha": "c4e02991f50b868c936096b3aa4abcf26f416394",
   "refs": []
  },
  "/portal-search.css": {
@@ -12126,7 +12126,7 @@
   "refs": []
  },
  "/workspace/index.html": {
-  "sha": "b936d95ac6839605a3eb5233e80af31c182756ce",
+  "sha": "87472e72efc475fb96db0f1f8b553e2dde33240f",
   "refs": [
    "/index.html",
    "/portal-return.js",
@@ -12135,7 +12135,7 @@
   ]
  },
  "/workspace/registry-ui.js": {
-  "sha": "15b9162d6f9dd1fe7a857ec84948839cd7873c80",
+  "sha": "099425578f9972796447fb1d1128b4faf11664f7",
   "refs": []
  },
  "/yandex_697463d8b66fc5d5.html": {
