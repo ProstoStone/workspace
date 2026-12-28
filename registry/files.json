@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "scanned_at": "2026-12-28T11:21:22.342260+00:00",
+  "scanned_at": "2026-12-28T11:41:03.364863+00:00",
   "projects": [
     {
       "repository": "ProstoStone/Justresearch",
@@ -5588,8 +5588,8 @@
       "repository": "ProstoStone/workspace",
       "branch": "main",
       "path": ".github/workflows/inventory.yml",
-      "sha": "749d2c87271869e76cd217348fc86b8575eb7622",
-      "size": 1770,
+      "sha": "1dc421bb4853db03ea3bc72cfd0dcc579fd88c85",
+      "size": 2016,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/.github/workflows/inventory.yml",
       "public_url": null
     },
@@ -5795,8 +5795,8 @@
       "repository": "ProstoStone/workspace",
       "branch": "main",
       "path": "index.html",
-      "sha": "acbb6a4febeb7fd0e6ffa9af10dcc804eac1e6c2",
-      "size": 10070,
+      "sha": "a8646f279dcfdb797c4b8a0c5af342c3de94903b",
+      "size": 10841,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/index.html",
       "public_url": null
     },
@@ -5848,6 +5848,15 @@
     {
       "repository": "ProstoStone/workspace",
       "branch": "main",
+      "path": "scripts/dependencies.py",
+      "sha": "65ea84fb95f5977733f26d4b2708184d9dcdb405",
+      "size": 3942,
+      "github_url": "https://github.com/ProstoStone/workspace/blob/main/scripts/dependencies.py",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/workspace",
+      "branch": "main",
       "path": "scripts/docs_sync.py",
       "sha": "554797e1d84fa9fe05b9d51b05020895e6b6059f",
       "size": 1037,
@@ -5858,8 +5867,8 @@
       "repository": "ProstoStone/workspace",
       "branch": "main",
       "path": "scripts/inventory.py",
-      "sha": "5b3f67fa9457a5b24c409508448d19d856cc16de",
-      "size": 3230,
+      "sha": "bb69dcdb0d6dfe7195e999776484f8f24c63f59c",
+      "size": 3259,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/scripts/inventory.py",
       "public_url": null
     },

@@ -1,60 +1,43 @@
 {
-  "scanned_at": "2026-12-28T11:21:22.342260+00:00",
-  "added": [],
+  "scanned_at": "2026-12-28T11:41:03.364863+00:00",
+  "added": [
+    {
+      "repository": "ProstoStone/workspace",
+      "branch": "main",
+      "path": "scripts/dependencies.py",
+      "sha": "65ea84fb95f5977733f26d4b2708184d9dcdb405",
+      "size": 3942,
+      "github_url": "https://github.com/ProstoStone/workspace/blob/main/scripts/dependencies.py",
+      "public_url": null
+    }
+  ],
   "removed": [],
   "modified": [
     {
-      "repository": "ProstoStone/search",
+      "repository": "ProstoStone/workspace",
       "branch": "main",
-      "path": "data/en.json",
-      "sha": "4b2bb927173761a639b20ead98abc58f15f0067d",
-      "size": 343781,
-      "github_url": "https://github.com/ProstoStone/search/blob/main/data/en.json",
-      "public_url": null
-    },
-    {
-      "repository": "ProstoStone/search",
-      "branch": "main",
-      "path": "data/extra.json",
-      "sha": "e624b33d4d635bb17754d6ca7cc065837b3f9aaa",
-      "size": 67717,
-      "github_url": "https://github.com/ProstoStone/search/blob/main/data/extra.json",
-      "public_url": null
-    },
-    {
-      "repository": "ProstoStone/search",
-      "branch": "main",
-      "path": "data/ru.json",
-      "sha": "6bdafa767ff6be8ce7bec3a89b74db19f0d07e87",
-      "size": 582509,
-      "github_url": "https://github.com/ProstoStone/search/blob/main/data/ru.json",
-      "public_url": null
-    },
-    {
-      "repository": "ProstoStone/search",
-      "branch": "main",
-      "path": "tests/search.test.mjs",
-      "sha": "ce90a5d7590bd7d93f83d5685ef02fb3c0ddc4b8",
-      "size": 24249,
-      "github_url": "https://github.com/ProstoStone/search/blob/main/tests/search.test.mjs",
+      "path": ".github/workflows/inventory.yml",
+      "sha": "1dc421bb4853db03ea3bc72cfd0dcc579fd88c85",
+      "size": 2016,
+      "github_url": "https://github.com/ProstoStone/workspace/blob/main/.github/workflows/inventory.yml",
       "public_url": null
     },
     {
       "repository": "ProstoStone/workspace",
       "branch": "main",
-      "path": "docs/registry-architecture.md",
-      "sha": "6f38aeaca4bc3abea46b016cf5f8eff5e2f73183",
-      "size": 12418,
-      "github_url": "https://github.com/ProstoStone/workspace/blob/main/docs/registry-architecture.md",
+      "path": "index.html",
+      "sha": "a8646f279dcfdb797c4b8a0c5af342c3de94903b",
+      "size": 10841,
+      "github_url": "https://github.com/ProstoStone/workspace/blob/main/index.html",
       "public_url": null
     },
     {
       "repository": "ProstoStone/workspace",
       "branch": "main",
-      "path": "registry-ui.js",
-      "sha": "86cea8a718622cb6b435bb9960027304b68eeec0",
-      "size": 10458,
-      "github_url": "https://github.com/ProstoStone/workspace/blob/main/registry-ui.js",
+      "path": "scripts/inventory.py",
+      "sha": "bb69dcdb0d6dfe7195e999776484f8f24c63f59c",
+      "size": 3259,
+      "github_url": "https://github.com/ProstoStone/workspace/blob/main/scripts/inventory.py",
       "public_url": null
     }
   ]
