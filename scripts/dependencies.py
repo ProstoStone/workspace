@@ -82,6 +82,20 @@ SEMANTIC_MAPS = {'/map/map-data.json', '/map/map-data-en.json'}
 STRUCTURED_JSON_FILES = {PROJECT_CATALOGUE, PRIMARY_CORPUS} | SEMANTIC_MAPS
 STRUCTURED_JSON_PARSER_VERSION = 1
 
+# Yavlenie publishes articles from these Markdown files, not from tracked HTML.
+# Match its own build.py inline-link syntax; do not scan arbitrary prose or metadata.
+ARTICLE_MARKDOWN_PATH = re.compile(r'/yavlenie/content/(?:en/)?[a-z0-9-]+\.md\Z')
+ARTICLE_MARKDOWN_PARSER_VERSION = 1
+
+
+def article_markdown_refs(text):
+    fields = text.replace('\r\n', '\n').split('\n', 4)
+    if len(fields) != 5:
+        raise ValueError('Unexpected Yavlenie article header')
+    body = fields[4]
+    for match in re.finditer(r'\[([^\]]+)\]\((https://[^\s)]+|/[^\s)]+|#[^\s)]+)\)', body):
+        yield match.group(2)
+
 
 def json_object(value, field):
     if not isinstance(value, dict):
@@ -260,6 +274,8 @@ def links(path, text):
         refs = map_catalogue_refs(path, text)
     elif path in STRUCTURED_JSON_FILES:
         refs = structured_json_refs(path, text)
+    elif ARTICLE_MARKDOWN_PATH.fullmatch(path):
+        refs = article_markdown_refs(text)
     elif path.endswith('.html'):
         page = Page()
         page.feed(text)
@@ -294,7 +310,9 @@ def scan(files):
         cached = old.get(path, {})
         parser_version = (MAP_CATALOGUE_PARSER_VERSION if path in MAP_CATALOGUE_TARGETS
                           else CRITICISM_PARSER_VERSION if path in CRITICISM_TARGETS
-                          else STRUCTURED_JSON_PARSER_VERSION if path in STRUCTURED_JSON_FILES else None)
+                          else STRUCTURED_JSON_PARSER_VERSION if path in STRUCTURED_JSON_FILES
+                          else ARTICLE_MARKDOWN_PARSER_VERSION if ARTICLE_MARKDOWN_PATH.fullmatch(path)
+                          else None)
         if cached.get('sha') == sha and cached.get('parser_version') == parser_version:
             return path, cached
         url = 'https://raw.githubusercontent.com/{}/{}/{}'.format(
@@ -313,6 +331,7 @@ def scan(files):
             return path, None
 
     sources = sorted(p for p in paths if (p in SEARCH_FILES or p in STRUCTURED_JSON_FILES
+                                      or ARTICLE_MARKDOWN_PATH.fullmatch(p)
                                       or p.endswith(('.html','.js','.mjs','.css')))
                      and '/tests/' not in p and '/templates/' not in p)
     with ThreadPoolExecutor(max_workers=6) as pool:

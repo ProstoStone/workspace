@@ -9,7 +9,8 @@ from unittest.mock import patch
 
 from scripts.dependencies import (links, SEARCH_FILES, search_refs, scan,
                                   MAP_CATALOGUE_PARSER_VERSION, CRITICISM_PARSER_VERSION,
-                                  STRUCTURED_JSON_FILES, STRUCTURED_JSON_PARSER_VERSION)
+                                  STRUCTURED_JSON_FILES, STRUCTURED_JSON_PARSER_VERSION,
+                                  ARTICLE_MARKDOWN_PARSER_VERSION)
 
 
 class SearchDependencyTests(unittest.TestCase):
@@ -263,6 +264,27 @@ class StructuredJsonTests(unittest.TestCase):
 
 
 
+class ArticleMarkdownTests(unittest.TestCase):
+    def test_explicit_links_match_publisher_rules_and_deduplicate(self):
+        for suffix, work in (('', 'working_map-1.html'), ('en/', 'working_map_en-1.html')):
+            with self.subTest(suffix=suffix):
+                path = '/yavlenie/content/' + suffix + 'article.md'
+                article = (
+                    '[metadata](/ignore.html)\nDescription\nArticle\n2026-12-28\n'
+                    '[Working Map](https://prostostone.github.io/Monophenomenalism/' + work + '#one)\n'
+                    '[Again](/Monophenomenalism/' + work + '#two)\n'
+                    '[Related](/yavlenie/' + suffix + 'start/)\n'
+                    '[External](https://example.com/elsewhere) [Local](#note)\n'
+                    '[Not rendered](../ignore.html) https://prostostone.github.io/ignore-prose.html\n'
+                )
+                self.assertEqual(links(path, article), sorted([
+                    '/Monophenomenalism/' + work, '/yavlenie/' + suffix + 'start/index.html']))
+
+    def test_bad_article_header_fails_closed(self):
+        with self.assertRaises(ValueError):
+            links('/yavlenie/content/article.md', 'Incomplete heading')
+
+
 class SnapshotTests(unittest.TestCase):
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory()
@@ -401,6 +423,33 @@ class SnapshotTests(unittest.TestCase):
         with patch('scripts.dependencies.urlopen', return_value=io.BytesIO(raw)):
             with self.assertRaisesRegex(RuntimeError, 'Incomplete dependency scan'):
                 scan([file])
+        self.assertEqual(self.out.read_bytes(), before)
+
+    def test_markdown_source_is_selected_cached_and_fail_closed(self):
+        path = '/yavlenie/content/en/sample.md'
+        raw = b'Title\nDesc\nArticle\n2026-12-28\n[Work](/Monophenomenalism/working_map_en-1.html)'
+        sha = hashlib.sha1(b'blob %d\0' % len(raw) + raw).hexdigest()
+        file = {'repository': 'ProstoStone/yavlenie', 'branch': 'main',
+                'path': 'content/en/sample.md', 'sha': sha}
+        self.files = [file, {**file, 'path': 'README.md'}]
+        Path('registry/repositories.json').write_text(json.dumps({
+            'repositories': [{'name': 'yavlenie', 'website': 'https://prostostone.github.io/yavlenie/'}]
+        }))
+        with patch('scripts.dependencies.urlopen', return_value=io.BytesIO(raw)) as read:
+            scan(self.files)
+            read.assert_called_once()
+        expected = {path: {'sha': sha, 'refs': ['/Monophenomenalism/working_map_en-1.html'],
+                           'parser_version': ARTICLE_MARKDOWN_PARSER_VERSION}}
+        self.assertEqual(json.loads(self.out.read_text()), expected)
+        with patch('scripts.dependencies.urlopen', side_effect=AssertionError('cache should be used')):
+            scan(self.files)
+        self.assertEqual(json.loads(self.out.read_text()), expected)
+        before = self.out.read_bytes()
+        invalid = b'Incomplete heading'
+        invalid_sha = hashlib.sha1(b'blob %d\0' % len(invalid) + invalid).hexdigest()
+        with patch('scripts.dependencies.urlopen', return_value=io.BytesIO(invalid)):
+            with self.assertRaisesRegex(RuntimeError, 'Incomplete dependency scan'):
+                scan([{**file, 'sha': invalid_sha}])
         self.assertEqual(self.out.read_bytes(), before)
 
     def test_successful_retry_replaces_edges_and_deletions_are_removed(self):
