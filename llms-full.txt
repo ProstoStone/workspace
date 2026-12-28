@@ -23,9 +23,9 @@ The website reads Markdown and JSON directly. Keep these sources current; regene
 
 # Agent instructions / Инструкции для ИИ
 
-Read docs/ru/start.md or docs/en/start.md and registry/repositories.json before editing. Inspect the actual target repository and primary texts. Never claim to have read or tested inaccessible material. The five theses are the author-controlled philosophical core; do not rewrite them or present the conceptual framework as established truth. Distinguish primary works, explanations, independent research and objections. Preserve RU/EN semantic parity and author terminology. Do not silently change philosophical meaning, delete content, or alter unrelated repositories. Technical fixes within the requested scope are allowed; ask before substantive philosophical changes. Verify diffs, links and relevant behavior; report unverified checks. Never publish credentials or private data.
+We read docs/ru/start.md or docs/en/start.md and registry/repositories.json before editing. We inspect the actual target repository and primary texts. We never claim to have read or tested inaccessible material. The five theses are the author-controlled philosophical core; we do not rewrite them or present the conceptual framework as established truth. We distinguish primary works, explanations, independent research and objections. We preserve RU/EN semantic parity and author terminology. We do not silently change philosophical meaning, delete content, or alter unrelated repositories. Technical fixes within the requested scope are allowed; we seek approval before substantive philosophical changes. We verify diffs, links and relevant behavior; we report unverified checks. We never publish credentials or private data.
 
-Перед работой прочитай руководство и реестр. Проверяй фактические исходники. Пять тезисов — авторское ядро; не изменяй их и не выдавай концепцию за доказанную истину. Различай первоисточники, объяснения, исследования и критику. Сохраняй смысловое соответствие RU/EN. Не меняй философский смысл без согласования. Проверяй изменения и явно сообщай о непроверенном.
+Перед работой мы читаем руководство и реестр. Мы проверяем фактические исходники. Пять тезисов — авторское ядро; Мы не изменяем их и не выдаём концепцию за доказанную истину. Мы различаем первоисточники, объяснения, исследования и критику. Мы сохраняем смысловое соответствие RU/EN. Мы не меняем философский смысл без согласования. Мы проверяем изменения и явно сообщаем о непроверенном.
 
 
 ---
@@ -42,7 +42,7 @@ Read docs/ru/start.md or docs/en/start.md and registry/repositories.json before 
 
 ## Порядок работы
 
-Прочитай AGENTS.md. Найди нужный проект в registry/repositories.json. Проверь актуальные исходники и зависимости. Внеси минимальные изменения в пределах задачи, проверь обе языковые версии и ссылки. Зафиксируй результат и ограничения.
+Мы читаем AGENTS.md. Мы находим нужный проект в registry/repositories.json. Мы проверяем актуальные исходники и зависимости. Мы вносим минимальные изменения в пределах задачи, проверяем обе языковые версии и ссылки. Мы фиксируем результат и ограничения.
 
 ## Статус документации
 
@@ -63,7 +63,7 @@ Model of the Phenomenon, Monophenomenalism and Working Map are available at http
 
 ## Workflow
 
-Read AGENTS.md. Locate the project in registry/repositories.json. Inspect current source files and dependencies. Make minimal changes within scope, check both language versions and links, and report results and limitations.
+We read AGENTS.md. We locate the project in registry/repositories.json. We inspect current source files and dependencies. We make minimal changes within scope, check both language versions and links, and report results and limitations.
 
 ## Documentation status
 
@@ -147,7 +147,7 @@ Initial version. Repository inventory checked against GitHub on 28 December 2026
 
 # Словарь сокращений / Abbreviation glossary
 
-Единый словарь RU/EN для диалогов, документации и задач ИИ. ВС, РП и WS всегда означают Воркспейс (Рабочее пространство), а не всю экосистему. МФ / MPh обозначает философскую позицию, а не автоматически весь проект. Остальные сокращения ниже — рабочие обозначения; при неоднозначности используйте полное название.
+Единый словарь RU/EN для диалогов, документации и задач ИИ. ВС, РП и WS всегда означают Воркспейс (Рабочее пространство), а не всю экосистему. МФ / MPh обозначает философскую позицию, а не автоматически весь проект. Остальные сокращения ниже — рабочие обозначения; при неоднозначности мы используем полное название.
 
 Shared RU/EN glossary for chats, documentation and AI tasks. ВС, РП and WS always mean Workspace, not the entire ecosystem. МФ / MPh denotes the philosophical position, not automatically the whole project. Other abbreviations below are working conventions; use full names when ambiguous.
 
