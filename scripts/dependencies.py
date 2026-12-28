@@ -1,0 +1,102 @@
+"""Static references only. Never fetch or execute links found in site content."""
+import hashlib
+import json
+import re
+from concurrent.futures import ThreadPoolExecutor
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import quote, unquote, urljoin, urlsplit
+from urllib.request import urlopen
+
+
+def scripts(text):
+    yield from re.findall(r"""(?:\bfrom\s*|\bimport\s*\(?\s*|\bnew URL\(\s*|\bfetch\(\s*)['"]([^'"\s]+)['"](?=\s*[,);]|\s*$)""", text, re.M)
+    for prefix, suffix in re.findall(r"""new URL\(['"]([^'"]+)['"]\s*\+\s*lang\s*\+\s*['"]([^'"]+)['"]\s*,\s*import.meta.url""", text):
+        for lang in ('ru', 'en'):
+            yield prefix + lang + suffix
+
+
+def styles(text):
+    return re.findall(r"""(?:url\(\s*|@import\s+)['"]?([^'")\s;]+)""", re.sub(r'/\*.*?\*/', '', text, flags=re.S))
+
+
+class Page(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.refs = []
+        self.tag = self.base = ''
+
+    def handle_starttag(self, tag, attrs):
+        self.tag = tag
+        for name, val in attrs:
+            if not val:
+                continue
+            if tag == 'base' and name == 'href':
+                self.base = val
+            elif name in ('href', 'src', 'action'):
+                self.refs.append(val)
+            elif name == 'style':
+                self.refs.extend(styles(val))
+
+    def handle_endtag(self, tag):
+        self.tag = ''
+
+    def handle_data(self, text):
+        if self.tag == 'script':
+            self.refs.extend(scripts(text))
+        if self.tag == 'style':
+            self.refs.extend(styles(text))
+
+
+def links(path, text):
+    base = 'https://prostostone.github.io' + path
+    if path.endswith('.html'):
+        page = Page()
+        page.feed(text)
+        base = urljoin(base, page.base)
+        refs = page.refs
+    else:
+        refs = styles(text) if path.endswith('.css') else scripts(text)
+    result = set()
+    for ref in refs:
+        if ref.startswith(('#', 'data:')):
+            continue
+        url = urlsplit(urljoin(base, ref))
+        if url.hostname == 'prostostone.github.io':
+            target = unquote(url.path)
+            result.add(target + 'index.html' if target.endswith('/') else target)
+    return sorted(result - {path})
+
+
+def scan(files):
+    out = Path('registry/dependencies.json')
+    old = json.loads(out.read_text()) if out.exists() else {}
+    sites = json.loads(Path('registry/repositories.json').read_text())['repositories']
+    roots = {'ProstoStone/'+s['name']: urlsplit(s['website']).path for s in sites if s['website']}
+    paths = {roots[f['repository']]+f['path']: f for f in files if f['repository'] in roots}
+
+    def read(path):
+        f = paths[path]
+        sha = f['sha']
+        if old.get(path, {}).get('sha') == sha:
+            return path, old[path]
+        url = 'https://raw.githubusercontent.com/{}/{}/{}'.format(
+            f['repository'], quote(f['branch'], safe=''), quote(f['path']))
+        try:
+            with urlopen(url, timeout=15) as response:
+                raw = response.read()
+            if hashlib.sha1(b'blob %d\0' % len(raw) + raw).hexdigest() != sha:
+                raise ValueError('snapshot mismatch')
+            return path, dict(sha=sha, refs=links(path, raw.decode('utf-8')))
+        except (OSError, ValueError) as err:
+            print('::warning::Static references unavailable', path, type(err).__name__)
+            return path, None
+
+    sources = sorted(p for p in paths if p.endswith(('.html','.js','.mjs','.css'))
+                     and '/tests/' not in p and '/templates/' not in p)
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        records = dict(pool.map(read, sources))
+    result = {p:r for p,r in records.items() if r}
+    if result:
+        out.write_text(json.dumps(result, ensure_ascii=False, separators=(',', ':\u0020'), indent=1)+'\n')
+    print('Static references scanned:', len(result), 'of', len(sources))
