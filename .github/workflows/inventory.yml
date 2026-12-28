@@ -1,6 +1,12 @@
 name: Refresh ecosystem inventory
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/**'
+      - 'registry/works.json'
+      - 'registry/repositories.json'
+      - '.github/workflows/inventory.yml'
   schedule:
     - cron: '17 * * * *'
 permissions:
