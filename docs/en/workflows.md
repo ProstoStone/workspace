@@ -1,16 +1,16 @@
 # AI workflows
 
 ## Any task
-We read AGENTS.md and the relevant guide. We identify the target repository, current branch and files. We inspect sources. We make a minimal change. We check the diff, dependencies and RU/EN. We report commit, result and unverified checks.
+The workflow comprises consultation of AGENTS.md and the relevant guide, identification of the target repository, current branch and files, source verification, minimal changes within scope, and checks of the diff, dependencies and RU/EN parity. Reports record the commit, result and unverified checks.
 
 ## New article
-We identify its status: author work, explanation, research or criticism. We read relevant primary sources. We separate quotations from interpretations. We check links, translation, navigation and search catalog inclusion where applicable.
+The material is classified as an author work, explanation, research or criticism. Relevant primary sources are consulted. Quotations are distinguished from interpretations. Checks cover links, translation, navigation and search catalog inclusion where applicable.
 
 ## Objection
-We identify the target, strongest formulation, grounds, reply and residual problem. We do not weaken the objection or present a reply as a definitive refutation. We preserve CR identifiers and check duplicates.
+The target, strongest formulation, grounds, reply and residual problem are recorded. Weakening an objection is unacceptable. A reply is not treated as a definitive refutation. CR identifiers are preserved and duplicates are checked.
 
 ## Technical fix
-We reproduce the problem, identify its cause, fix the source and check dependent pages. We never claim a test passed without running it.
+The workflow includes reproduction, cause identification, correction at the source and verification of dependent pages. A successful test requires actual execution.
 
 ## New project
-We identify role, languages, repository, URL, sources and dependencies. We update the root catalog and workspace registry after publication approval.
+Role, languages, repository, URL, sources and dependencies are identified. The root catalog and WS registry are updated after publication approval.
