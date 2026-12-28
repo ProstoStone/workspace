@@ -13,4 +13,4 @@ The target, strongest formulation, grounds, reply and residual problem are recor
 The workflow includes reproduction, cause identification, correction at the source and verification of dependent pages. A successful test requires actual execution.
 
 ## New project
-Role, languages, repository, URL, sources and dependencies are identified. The root catalog and WS registry are updated after publication approval.
+Role, languages, repository, URL, sources and dependencies are identified. The root catalog and Workspace registry are updated after publication approval.

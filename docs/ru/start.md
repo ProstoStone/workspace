@@ -73,5 +73,5 @@
 
 
 ## Сокращения
-ВС — всегда Воркспейс, не вся экосистема.
+Рабочие сокращения приведены в словаре по ссылке ниже.
 https://prostostone.github.io/workspace/docs/abbreviations.md

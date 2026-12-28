@@ -72,5 +72,5 @@ Getting started requires consultation of AGENTS.md, Primary sources, Philosophic
 The [file inventory](https://prostostone.github.io/workspace/#lang=en&section=files) shows the files in the surveyed repositories, and the [dependency graph](https://prostostone.github.io/workspace/registry/dependencies.json) shows references detected in those files. An hourly job refreshes the inventory and checks registered public URLs. The graph reflects what the scanner can detect, not every possible dependency; verify the relevant files and links before making changes.
 
 ## Abbreviations
-WS (ВС) always means Workspace, not the entire ecosystem.
+Working abbreviations are defined in the glossary below.
 https://prostostone.github.io/workspace/docs/abbreviations.md

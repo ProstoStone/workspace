@@ -51,7 +51,7 @@ Before editing, consultation of docs/ru/start.md or docs/en/start.md and registr
 
 
 <!-- both -->
-ВС / WS = Воркспейс / Workspace (always, not the whole ecosystem). Shared RU/EN glossary: https://prostostone.github.io/workspace/docs/abbreviations.md
+ВС / WS = Воркспейс / Workspace (always, not the whole ecosystem). Use full names in reader-facing material unless space is limited or an abbreviation is explicitly introduced in a long text. Shared RU/EN glossary: https://prostostone.github.io/workspace/docs/abbreviations.md
 
 
 <!-- ru -->
@@ -65,7 +65,7 @@ Before editing, consultation of docs/ru/start.md or docs/en/start.md and registr
 Registry and work representation tasks follow docs/registry-policy.md and docs/registry-architecture.md. When available, registry/work-update-plans.json serves as the planning source, subject to freshness and coverage checks.
 
 <!-- ru -->
-## Принципы развития ВС
+## Принципы развития Воркспейса
 <!-- en -->
 ## Workspace development principles
 <!-- both -->

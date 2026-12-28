@@ -59,7 +59,7 @@ Before editing, consultation of docs/ru/start.md or docs/en/start.md and registr
 
 
 <!-- both -->
-ВС / WS = Воркспейс / Workspace (always, not the whole ecosystem). Shared RU/EN glossary: https://prostostone.github.io/workspace/docs/abbreviations.md
+ВС / WS = Воркспейс / Workspace (always, not the whole ecosystem). Use full names in reader-facing material unless space is limited or an abbreviation is explicitly introduced in a long text. Shared RU/EN glossary: https://prostostone.github.io/workspace/docs/abbreviations.md
 
 
 <!-- ru -->
@@ -73,7 +73,7 @@ Before editing, consultation of docs/ru/start.md or docs/en/start.md and registr
 Registry and work representation tasks follow docs/registry-policy.md and docs/registry-architecture.md. When available, registry/work-update-plans.json serves as the planning source, subject to freshness and coverage checks.
 
 <!-- ru -->
-## Принципы развития ВС
+## Принципы развития Воркспейса
 <!-- en -->
 ## Workspace development principles
 <!-- both -->
@@ -255,7 +255,7 @@ Source / Источник: docs/ru/standards.md
 
 Перед внесением изменений проверяются ветка и исходники. Существующие URL, регистр путей, якоря, кодировка UTF-8 и языковые соответствия сохраняются. Изменение DOI требует согласования. При переводе необходимо сохранять смысл, структуру и авторские термины; сверке подлежит полный текст, а не только аннотации. Английские заголовки оформляются в sentence case. При публикации проверяются HTML, TXT, PDF, canonical, hreflang, sitemap, robots.txt и llms.txt там, где они применимы. Доступность URL не подтверждает индексацию. Изменение общей библиотеки поиска требует проверки автономного search и встраиваний на других сайтах. Проверке подлежат мобильный и настольный режимы, ошибки JS и сетевые запросы. Изменение общих скриптов требует проверки потребителей. После изменений актуализируются исходные документы; llms-full.txt собирается автоматически.
 
-Документация ВС оформляется в нейтральном техническом стиле без прямых обращений и избыточных личных местоимений. Коллективная форма допустима только там, где безличная формулировка затрудняет понимание.
+Документация Воркспейса оформляется в нейтральном техническом стиле без прямых обращений и избыточных личных местоимений. Коллективная форма допустима только там, где безличная формулировка затрудняет понимание.
 
 Смысловой перевод RU ↔ EN выполняется по единому стандарту: https://prostostone.github.io/workspace/docs/translation.md
 
@@ -338,7 +338,7 @@ Source / Источник: docs/ru/start.md
 
 
 ## Сокращения
-ВС — всегда Воркспейс, не вся экосистема.
+Рабочие сокращения приведены в словаре по ссылке ниже.
 https://prostostone.github.io/workspace/docs/abbreviations.md
 
 ---
@@ -360,7 +360,7 @@ Source / Источник: docs/ru/workflows.md
 Работа включает воспроизведение проблемы, установление причины, исправление источника и проверку зависимых страниц. Успешность теста подтверждается только его выполнением.
 
 ## Новый проект
-Определяются роль, языки, репозиторий, URL, источники и зависимости. После согласования публикации актуализируются главный каталог и реестр ВС.
+Определяются роль, языки, репозиторий, URL, источники и зависимости. После согласования публикации актуализируются главный каталог и реестр Воркспейса.
 
 ---
 
@@ -509,7 +509,7 @@ Source / Источник: docs/en/standards.md
 
 The branch and source files require verification before editing. Existing URLs, path case, anchors, UTF-8 encoding and language counterparts are preserved. DOI changes require approval. Translations preserve meaning, structure and author terminology; comparison covers full texts, not just abstracts. English headings use sentence case. Publication checks cover HTML, TXT, PDF, canonical, hreflang, sitemap, robots.txt and llms.txt where applicable. URL availability is not proof of indexing. Shared search changes require testing standalone search and embedded consumers. Checks cover mobile and desktop layouts, JS errors and network requests. Shared script changes require consumer verification. Source documentation is updated after changes; llms-full.txt is generated automatically.
 
-WS documentation uses neutral technical language without direct address or unnecessary personal pronouns. Collective phrasing is appropriate only where impersonal wording would impair clarity.
+Workspace documentation uses neutral technical language without direct address or unnecessary personal pronouns. Collective phrasing is appropriate only where impersonal wording would impair clarity.
 
 Bidirectional semantic translation follows the shared standard: https://prostostone.github.io/workspace/docs/translation.md
 
@@ -591,7 +591,7 @@ Getting started requires consultation of AGENTS.md, Primary sources, Philosophic
 The [file inventory](https://prostostone.github.io/workspace/#lang=en&section=files) shows the files in the surveyed repositories, and the [dependency graph](https://prostostone.github.io/workspace/registry/dependencies.json) shows references detected in those files. An hourly job refreshes the inventory and checks registered public URLs. The graph reflects what the scanner can detect, not every possible dependency; verify the relevant files and links before making changes.
 
 ## Abbreviations
-WS (ВС) always means Workspace, not the entire ecosystem.
+Working abbreviations are defined in the glossary below.
 https://prostostone.github.io/workspace/docs/abbreviations.md
 
 ---
@@ -613,7 +613,7 @@ The target, strongest formulation, grounds, reply and residual problem are recor
 The workflow includes reproduction, cause identification, correction at the source and verification of dependent pages. A successful test requires actual execution.
 
 ## New project
-Role, languages, repository, URL, sources and dependencies are identified. The root catalog and WS registry are updated after publication approval.
+Role, languages, repository, URL, sources and dependencies are identified. The root catalog and Workspace registry are updated after publication approval.
 
 ---
 
@@ -700,7 +700,7 @@ Source / Источник: docs/registry-architecture.md
 - registry/work-update-plans.json — генерируемые планы по произведениям, включая найденные и отсутствующие пути.
 - .github/workflows/inventory.yml — ручной и ежечасный запуск сканера и сверки; публикация результатов коммитом.
 
-При обновлении МЯ используется запись id model в work-update-plans.json. Проверке подлежат дата инвентаря и все значения inventory_status. found означает только существование пути, не совпадение версии. not_found требует исследования, не удаления записи. Проверке подлежат оригиналы, язык, версия и содержимое. Действия: replace для оригиналов, rebuild_or_replace для представлений, verify_and_sync для читательских копий; review_not_replace для связанных проектов. Независимые исследования не изменяются автоматически. После изменений актуализируется works.json, выполняется сверка и проверяются опубликованные страницы и содержание.
+При обновлении «Модели явления» используется запись id model в work-update-plans.json. Проверке подлежат дата инвентаря и все значения inventory_status. found означает только существование пути, не совпадение версии. not_found требует исследования, не удаления записи. Проверке подлежат оригиналы, язык, версия и содержимое. Действия: replace для оригиналов, rebuild_or_replace для представлений, verify_and_sync для читательских копий; review_not_replace для связанных проектов. Независимые исследования не изменяются автоматически. После изменений актуализируется works.json, выполняется сверка и проверяются опубликованные страницы и содержание.
 
 Новое HTML-представление библиотеки регистрируется в её corpus.json, прочие представления — в works.json. При добавлении нового проекта его назначение подтверждается в repositories.json. Генерируемые JSON не редактируются вручную. Ручной запуск доступен на https://github.com/ProstoStone/workspace/actions через Refresh ecosystem inventory / Run workflow. При сбое проводится проверка журнала запуска; старый снимок считается устаревшим. Расписание приблизительное. Успешность выполнения и публикации определяется по журналу GitHub Actions и наличию согласованных снимков. Полнота смысловых связей и публичные URL требуют отдельной проверки.
 
@@ -717,7 +717,7 @@ Purpose: provide developers and AI with known files and dependencies before chan
 - registry/work-update-plans.json — generated plans with found and missing paths.
 - .github/workflows/inventory.yml — hourly and manual scan and reconciliation, publishing results by commit.
 
-MoP updates use the model entry in work-update-plans.json. Inventory date and statuses require verification. found confirms path existence only, not version parity; investigate not_found rather than deleting records. Language, version and content require verification. Actions are replace for originals, rebuild_or_replace for renditions, verify_and_sync for reading copies and review_not_replace for related projects. Independent research is not rewritten automatically. Changes require updating works.json, rerunning reconciliation and verifying published pages and content.
+Updates to the Model of the Phenomenon use the model entry in work-update-plans.json. Inventory date and statuses require verification. found confirms path existence only, not version parity; investigate not_found rather than deleting records. Language, version and content require verification. Actions are replace for originals, rebuild_or_replace for renditions, verify_and_sync for reading copies and review_not_replace for related projects. Independent research is not rewritten automatically. Changes require updating works.json, rerunning reconciliation and verifying published pages and content.
 
 New library HTML renditions are registered in its corpus.json; other representations are registered in works.json; new project scope is confirmed in repositories.json. Generated JSON is not edited manually. Manual execution of Refresh ecosystem inventory is available at https://github.com/ProstoStone/workspace/actions. On failure, logs require inspection and old snapshots are treated as stale. Scheduling is approximate. Successful execution and publication are established by GitHub Actions logs and consistent snapshots. Semantic coverage and public URLs require separate verification.
 
@@ -753,10 +753,10 @@ Phenomenon reading editions are built from source files; their output paths do n
 <!-- both -->
 
 <!-- ru -->
-`scripts/docs_sync.py` собирает llms-full.txt из AGENTS.md и Markdown-документов ВС, сообщает об отсутствующих парах RU/EN. Проверка наличия не подтверждает смысловое соответствие. `scripts/check_links.py` при плановом или ручном запуске проверяет зарегистрированные публичные URL, внешние публикации и DOI. HTTP 404/410 отмечаются как недоступность, прочие ошибки — как неподтверждённая доступность. Проверки не изменяют первоисточники. Результаты доступны в журнале GitHub Actions; отдельные отчёты не создаются.
+`scripts/docs_sync.py` собирает llms-full.txt из AGENTS.md и Markdown-документов Воркспейса, сообщает об отсутствующих парах RU/EN. Проверка наличия не подтверждает смысловое соответствие. `scripts/check_links.py` при плановом или ручном запуске проверяет зарегистрированные публичные URL, внешние публикации и DOI. HTTP 404/410 отмечаются как недоступность, прочие ошибки — как неподтверждённая доступность. Проверки не изменяют первоисточники. Результаты доступны в журнале GitHub Actions; отдельные отчёты не создаются.
 
 <!-- en -->
-`scripts/docs_sync.py` builds llms-full.txt from AGENTS.md and WS Markdown documents and reports missing RU/EN pairs. Presence does not establish semantic parity. `scripts/check_links.py` checks registered public URLs, external deposits and DOIs on scheduled or manual runs. HTTP 404/410 indicate unavailability; other errors are unverified reachability. Checks do not modify primary sources. Results appear in GitHub Actions logs without separate reports.
+`scripts/docs_sync.py` builds llms-full.txt from AGENTS.md and Workspace Markdown documents and reports missing RU/EN pairs. Presence does not establish semantic parity. `scripts/check_links.py` checks registered public URLs, external deposits and DOIs on scheduled or manual runs. HTTP 404/410 indicate unavailability; other errors are unverified reachability. Checks do not modify primary sources. Results appear in GitHub Actions logs without separate reports.
 
 <!-- ru -->
 ## Каталог материалов
@@ -777,7 +777,7 @@ Phenomenon reading editions are built from source files; their output paths do n
 <!-- both -->
 
 <!-- ru -->
-В реестре включите «Только файлы со связями» и найдите файл. Для точечной проверки из корня ВС выполните `node registry-ui.js ProstoStone/yavlenie/build.py`. Результат включает известные страницы сборки, варианты работы или языковую пару по данным work-update-plans.json и materials.json. Сканер сохраняет статические ссылки HTML, CSS и JS, а также явные адреса из поисковых JSON (основной индекс, extra и supplement), а также связи индексов criticism-RU/EN с соответствующими страницами каталога критики (по CR-ID без якорей в графе файлов) и явные адреса из RU/EN catalog.js Карты возражений (поле читательской ссылки и статья, без закреплённых внешних источников) в registry/dependencies.json. Для проверки обратных ссылок используйте, например, ProstoStone/search/data/ru.json. Динамические адреса и генерируемые страницы могут отсутствовать. При неполном сканировании предыдущий согласованный снимок остаётся опубликованным.
+В реестре включите «Только файлы со связями» и найдите файл. Для точечной проверки из корня Воркспейса выполните `node registry-ui.js ProstoStone/yavlenie/build.py`. Результат включает известные страницы сборки, варианты работы или языковую пару по данным work-update-plans.json и materials.json. Сканер сохраняет статические ссылки HTML, CSS и JS, а также явные адреса из поисковых JSON (основной индекс, extra и supplement), а также связи индексов criticism-RU/EN с соответствующими страницами каталога критики (по CR-ID без якорей в графе файлов) и явные адреса из RU/EN catalog.js Карты возражений (поле читательской ссылки и статья, без закреплённых внешних источников) в registry/dependencies.json. Для проверки обратных ссылок используйте, например, ProstoStone/search/data/ru.json. Динамические адреса и генерируемые страницы могут отсутствовать. При неполном сканировании предыдущий согласованный снимок остаётся опубликованным.
 
 <!-- en -->
 In File inventory, enable “Only files with connections” and search for a file. From the workspace repository root, run `node registry-ui.js ProstoStone/yavlenie/build.py` to query a single path. Results cover build outputs, editions or language pairs recorded in work-update-plans.json and materials.json. The scanner caches static HTML, CSS and JS references and explicit search JSON URLs (primary indexes, extra and supplement) plus links from criticism-RU/EN indexes to their respective catalogue pages (derived from CR IDs, without fragments in the file graph), plus explicit reader and article URLs from the Map of Objections’ RU/EN catalog.js (excluding pinned external sources), in registry/dependencies.json. Try ProstoStone/search/data/ru.json for incoming references. Dynamic URLs and generated pages may be absent. An incomplete scan leaves the previous consistent snapshot published.
@@ -794,7 +794,7 @@ Source / Источник: docs/registry-policy.md
 
 
 <!-- ru -->
-ВС ведёт полный инвентарь файлов всех публичных репозиториев экосистемы и отдельный смысловой реестр произведений, статей и их представлений. Инвентарь не заменяет смысловой реестр.
+Воркспейс ведёт полный инвентарь файлов всех публичных репозиториев экосистемы и отдельный смысловой реестр произведений, статей и их представлений. Инвентарь не заменяет смысловой реестр.
 
 Каждая запись инвентаря содержит репозиторий, ветку, путь, SHA, размер, ссылку на GitHub и дату сканирования. Публичный URL фиксируется отдельно и не считается проверенным только на основании пути. Смысловой реестр связывает постоянный идентификатор произведения или статьи с языком, форматом, версией, ролью файла и зависимостями.
 
@@ -802,11 +802,11 @@ Source / Источник: docs/registry-policy.md
 
 Обязательное правило: при добавлении, перемещении, удалении файлов или включении нового проекта обновить смысловой реестр и проверить инвентарь. Автоматический сканер должен обнаруживать новые репозитории и файлы, отмечать изменения и удалённые пути, сохранять статус непроверенных связей. Новые репозитории не считать частью экосистемы автоматически без подтверждения назначения. Не сканировать приватные репозитории и не публиковать секреты.
 
-План автоматизации: GitHub Actions в ВС, запуск вручную и по расписанию каждый час; обнаружение публичных репозиториев ProstoStone, обход Git trees с проверкой truncated, сравнение SHA, запись JSON и отчёта. При ошибке сохранять последний успешный инвентарь и явно сообщать об ошибке. Автоматизация не должна изменять оригиналы. Межрепозиторные события — дополнительный этап, если настроены разрешения. GitHub Actions schedule не гарантирует точное время запуска.
+План автоматизации: GitHub Actions в Воркспейсе, запуск вручную и по расписанию каждый час; обнаружение публичных репозиториев ProstoStone, обход Git trees с проверкой truncated, сравнение SHA, запись JSON и отчёта. При ошибке сохранять последний успешный инвентарь и явно сообщать об ошибке. Автоматизация не должна изменять оригиналы. Межрепозиторные события — дополнительный этап, если настроены разрешения. GitHub Actions schedule не гарантирует точное время запуска.
 
 
 <!-- en -->
-WS maintains a complete file inventory of public ecosystem repositories and a separate semantic registry of works, articles and their representations. The inventory does not replace the semantic registry.
+The Workspace maintains a complete file inventory of public ecosystem repositories and a separate semantic registry of works, articles and their representations. The inventory does not replace the semantic registry.
 
 Inventory entries include repository, branch, path, SHA, size, GitHub link and scan date. Public URLs are recorded separately and are not considered verified merely from paths. Semantic entries associate stable work or article identifiers with language, format, version, file role and dependencies.
 
@@ -814,7 +814,7 @@ Roles: canonical, rendition, mirror, derived, reference, commentary. When updati
 
 Adding, moving or deleting files or incorporating a project requires updating the semantic registry and verifying the inventory. Automated scanning discovers repositories and files, flags changes and removed paths, and preserves unverified relationship status. Newly discovered repositories require scope confirmation. Private repositories are excluded from scanning; secrets must not be published.
 
-Automation plan: hourly scheduled and manual GitHub Actions in WS; discover public ProstoStone repositories, traverse Git trees and check truncation, compare SHAs, write JSON and reports. On failure, the last successful inventory is preserved and errors are reported. Automation must not modify primary works. Cross-repository events are a later option subject to permissions. Scheduled runs are not guaranteed to execute at exact times.
+Automation plan: hourly scheduled and manual GitHub Actions in the Workspace; discover public ProstoStone repositories, traverse Git trees and check truncation, compare SHAs, write JSON and reports. On failure, the last successful inventory is preserved and errors are reported. Automation must not modify primary works. Cross-repository events are a later option subject to permissions. Scheduled runs are not guaranteed to execute at exact times.
 
 ---
 
@@ -845,10 +845,10 @@ The standard applies in both directions to author works, independent research, e
 <!-- both -->
 
 <!-- ru -->
-Соответствия основаны на пяти тезисах действующих RU/EN текстов МЯ. Они обязательны при передаче именно авторских понятий, но не навязываются другим философским системам.
+Соответствия основаны на пяти тезисах действующих RU/EN текстов «Модели явления». Они обязательны при передаче именно авторских понятий, но не навязываются другим философским системам.
 
 <!-- en -->
-Equivalents follow the five theses in the current RU/EN MoP texts. They apply to the author's concepts, not automatically to other philosophical systems.
+Equivalents follow the five theses in the current Russian and English editions of the Model of the Phenomenon. They apply to the author's concepts, not automatically to other philosophical systems.
 
 <!-- both -->
 - явление ↔ phenomenon
@@ -930,10 +930,10 @@ Primary texts: https://prostostone.github.io/Monophenomenalism/corpus.json
 <!-- both -->
 
 <!-- ru -->
-Терминология других авторов сохраняется в собственном контексте. При сопоставлении различаются терминологическое соответствие, смысловое сходство и тождество понятий. Цитаты из МЯ, МФ и РК сверяются с соответствующей официальной языковой редакцией; при расхождении указывается использованная версия. Перевод не является редактурой аргумента, ответом на критику или исправлением позиции исследователя.
+Терминология других авторов сохраняется в собственном контексте. При сопоставлении различаются терминологическое соответствие, смысловое сходство и тождество понятий. Цитаты из «Модели явления», «Монофеноменализма» и «Рабочей карты» сверяются с соответствующей официальной языковой редакцией; при расхождении указывается использованная версия. Перевод не является редактурой аргумента, ответом на критику или исправлением позиции исследователя.
 
 <!-- en -->
-Other authors' terminology is preserved in its own context. Terminological correspondence, semantic similarity and conceptual identity remain distinct. Quotations from MoP, MPh and WM are checked against the corresponding official language edition; discrepancies identify the edition used. Translation is not argument editing, a response to criticism or correction of the researcher's position.
+Other authors' terminology is preserved in its own context. Terminological correspondence, semantic similarity and conceptual identity remain distinct. Quotations from the Model of the Phenomenon, Monophenomenalism and the Working Map are checked against the corresponding official language edition; discrepancies identify the edition used. Translation is not argument editing, a response to criticism or correction of the researcher's position.
 
 <!-- ru -->
 ## Расширение словаря

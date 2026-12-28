@@ -23,10 +23,10 @@ The standard applies in both directions to author works, independent research, e
 <!-- both -->
 
 <!-- ru -->
-Соответствия основаны на пяти тезисах действующих RU/EN текстов МЯ. Они обязательны при передаче именно авторских понятий, но не навязываются другим философским системам.
+Соответствия основаны на пяти тезисах действующих RU/EN текстов «Модели явления». Они обязательны при передаче именно авторских понятий, но не навязываются другим философским системам.
 
 <!-- en -->
-Equivalents follow the five theses in the current RU/EN MoP texts. They apply to the author's concepts, not automatically to other philosophical systems.
+Equivalents follow the five theses in the current Russian and English editions of the Model of the Phenomenon. They apply to the author's concepts, not automatically to other philosophical systems.
 
 <!-- both -->
 - явление ↔ phenomenon
@@ -108,10 +108,10 @@ Primary texts: https://prostostone.github.io/Monophenomenalism/corpus.json
 <!-- both -->
 
 <!-- ru -->
-Терминология других авторов сохраняется в собственном контексте. При сопоставлении различаются терминологическое соответствие, смысловое сходство и тождество понятий. Цитаты из МЯ, МФ и РК сверяются с соответствующей официальной языковой редакцией; при расхождении указывается использованная версия. Перевод не является редактурой аргумента, ответом на критику или исправлением позиции исследователя.
+Терминология других авторов сохраняется в собственном контексте. При сопоставлении различаются терминологическое соответствие, смысловое сходство и тождество понятий. Цитаты из «Модели явления», «Монофеноменализма» и «Рабочей карты» сверяются с соответствующей официальной языковой редакцией; при расхождении указывается использованная версия. Перевод не является редактурой аргумента, ответом на критику или исправлением позиции исследователя.
 
 <!-- en -->
-Other authors' terminology is preserved in its own context. Terminological correspondence, semantic similarity and conceptual identity remain distinct. Quotations from MoP, MPh and WM are checked against the corresponding official language edition; discrepancies identify the edition used. Translation is not argument editing, a response to criticism or correction of the researcher's position.
+Other authors' terminology is preserved in its own context. Terminological correspondence, semantic similarity and conceptual identity remain distinct. Quotations from the Model of the Phenomenon, Monophenomenalism and the Working Map are checked against the corresponding official language edition; discrepancies identify the edition used. Translation is not argument editing, a response to criticism or correction of the researcher's position.
 
 <!-- ru -->
 ## Расширение словаря
