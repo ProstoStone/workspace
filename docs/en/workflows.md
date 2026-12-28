@@ -13,4 +13,4 @@ Identify the target, strongest formulation, grounds, reply and residual problem.
 Reproduce the problem, identify its cause, fix the source and check dependent pages. Never claim a test passed without running it.
 
 ## New project
-Identify role, languages, repository, URL, sources and dependencies. Update the root catalog and ecosystem registry after publication approval.
+Identify role, languages, repository, URL, sources and dependencies. Update the root catalog and workspace registry after publication approval.
