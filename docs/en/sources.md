@@ -23,4 +23,4 @@ HTML: https://prostostone.github.io/Monophenomenalism/working_map_en-1.html
 PDF: https://prostostone.github.io/Monophenomenalism/working_map_en.pdf
 Reading edition: https://prostostone.github.io/yavlenie/en/works/working-map/
 
-Rules: read the complete relevant edition first. Cite section and version; do not substitute summaries for originals. Working Map is a guide, not additional theses. Report edition discrepancies rather than silently correcting them.
+Rules: read the complete relevant edition first. Cite section and version; do not substitute summaries for originals. Working Map is a guide, not additional theses. We report edition discrepancies rather than silently correcting them.
