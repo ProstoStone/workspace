@@ -4,7 +4,7 @@
 
 Monophenomenalism / Workspace is an open, continuously maintained guide to working with and developing Roman Dudnikov's Monophenomenalism and Model of the Phenomenon ecosystem. It serves developers, researchers, AI agents, search crawlers and other automated systems studying, maintaining or extending the project.
 
-It is a single professional entry point for contributors intending to work with the ecosystem: to develop, research, maintain and extend it. Workspace is intended for practical project work, not as an introduction to the philosophy. Separate public websites provide accessible explanations and interactive materials for that purpose. It should contain technical documentation, instructions, maps, links, file addresses, data formats, component dependencies, working rules and decision records. Contributors should be able to locate materials, identify authoritative sources, determine the impact of changes and verify results independently.
+It is a single professional entry point for contributors intending to work with the ecosystem: to develop, research, maintain and extend it. Workspace is intended for practical project work, not as an introduction to the philosophy. We separate public websites provide accessible explanations and interactive materials for that purpose. It should contain technical documentation, instructions, maps, links, file addresses, data formats, component dependencies, working rules and decision records. Contributors should be able to locate materials, identify authoritative sources, determine the impact of changes and verify results independently.
 
 This repository is not a separate philosophical work. Primary works govern philosophical content; documentation does not replace them. The five theses form the author-controlled core; explanations, research, criticism and technical tools are distinct surrounding layers.
 
@@ -19,13 +19,13 @@ This list is both a content specification and a development plan. A section's ex
 
 ### 2. Philosophical core and semantic architecture
 - Exact five theses, author definitions and bilingual terminology.
-- Distinguish starting position, model, implications, examples, explanations, research and criticism.
+- We distinguish starting position, model, implications, examples, explanations, research and criticism.
 - Interpretation and modification boundaries; distinguish author statements from AI conclusions.
 
 ### 3. Project and repository map
 - Root portal, primary library, Phenomenon, Semantic Map, Second Reading, Everyday Things, search, objections catalog and map, and this documentation.
 - For each: purpose, content ownership, repository, branch, public URLs, languages, status, entry points, directories and key files.
-- Distinguish projects, websites, repositories and nested applications; Semantic Map resides in the root repository.
+- We distinguish projects, websites, repositories and nested applications; Semantic Map resides in the root repository.
 - Map navigational, semantic and technical relationships without confusing them with philosophical deduction.
 
 ### 4. Technical architecture and data
@@ -61,15 +61,15 @@ This list is both a content specification and a development plan. A section's ex
 - Machine-readable registries, schemas and relationships; shared sources for the website and AI documentation.
 - Verification dates and evidence, unverified or stale status, decision history.
 - Automated link, RU/EN consistency and derived-file freshness checks.
-- Update affected documentation when the ecosystem changes; documentation is never permanently complete.
+- We update affected documentation when the ecosystem changes; documentation is never permanently complete.
 
 ## Getting to work
 
-Read AGENTS.md, then Primary sources, Philosophical core and Architecture. Locate the target repository in registry/repositories.json. Inspect current sources, dependencies and language editions before changes. Verify results and update affected documentation afterward.
+We read AGENTS.md, then Primary sources, Philosophical core and Architecture. We locate the target repository in registry/repositories.json. We inspect current sources, dependencies and language editions before changes. We verify results and update affected documentation afterward.
 
 ## Plan status
 
-Basic sections and a registry exist. Full file-level inventory, data schemas, dependency mapping, public URL verification and automatic synchronization remain to be completed. Use this list as a checklist; mark items complete only after verifying the corresponding material.
+Basic sections and a registry exist. Full file-level inventory, data schemas, dependency mapping, public URL verification and automatic synchronization remain to be completed. We use this list as a checklist; mark items complete only after verifying the corresponding material.
 
 ## Abbreviations
 WS (ВС) always means Workspace, not the entire ecosystem.
