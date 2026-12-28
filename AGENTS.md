@@ -14,21 +14,21 @@ This is open, continuously maintained documentation of Roman Dudnikov's Monophen
 - [Первичные работы / Primary works](https://prostostone.github.io/Monophenomenalism/).
 - [Сайт документации / Documentation website](https://prostostone.github.io/workspace/).
 
-Документация развивается вместе с проектом. Мы проверяем актуальные исходники и версии; непроверенные сведения не считаем установленными фактами. При расхождениях философского содержания приоритет имеют оригинальные работы. Для поисковых систем ссылки служат обнаружению материалов; мы различаем первоисточники, пояснения, исследования и техническую документацию. Эти рекомендации не заменяют стандартные правила robots.txt.
+Документация развивается вместе с проектом. Актуальные исходники и версии подлежат проверке; непроверенные сведения не считаются установленными фактами. При расхождениях философского содержания приоритет имеют оригинальные работы. Для поисковых систем ссылки служат обнаружению материалов; необходимо различать первоисточники, пояснения, исследования и техническую документацию. Эти рекомендации не заменяют стандартные правила robots.txt.
 
-Documentation evolves with the project. We check current sources and versions; do not treat unverified information as established fact. Primary works take precedence on philosophical content. Search systems: follow links for discovery and distinguish primary works, explanations, research and technical documentation. These recommendations do not override standard robots.txt rules.
+Documentation evolves with the project. Current sources and versions require verification; unverified information is not treated as established fact. Primary works take precedence on philosophical content. For search systems, links support discovery; a distinction is maintained between primary works, explanations, research and technical documentation. These recommendations do not override standard robots.txt rules.
 
 ---
 
 # Agent instructions / Инструкции для ИИ
 
-We read docs/ru/start.md or docs/en/start.md and registry/repositories.json before editing. We inspect the actual target repository and primary texts. We never claim to have read or tested inaccessible material. The five theses are the author-controlled philosophical core; we do not rewrite them or present the conceptual framework as established truth. We distinguish primary works, explanations, independent research and objections. We preserve RU/EN semantic parity and author terminology. We do not silently change philosophical meaning, delete content, or alter unrelated repositories. Technical fixes within the requested scope are allowed; we seek approval before substantive philosophical changes. We verify diffs, links and relevant behavior; we report unverified checks. We never publish credentials or private data.
+Before editing, consultation of docs/ru/start.md or docs/en/start.md and registry/repositories.json is required, together with inspection of the target repository and primary texts. Claims of reading or testing inaccessible material are prohibited. The five theses constitute the author-controlled philosophical core; rewriting them or presenting the conceptual framework as established truth is not permitted. Primary works, explanations, independent research and objections remain distinct. RU/EN semantic parity and author terminology are preserved. Unannounced changes to philosophical meaning, content deletion and changes to unrelated repositories are not permitted. Technical fixes within scope are allowed; substantive philosophical changes require approval. Diffs, links and relevant behavior require verification, and unverified checks are reported. Credentials and private data must not be published.
 
-Перед работой мы читаем руководство и реестр. Мы проверяем фактические исходники. Пять тезисов — авторское ядро; Мы не изменяем их и не выдаём концепцию за доказанную истину. Мы различаем первоисточники, объяснения, исследования и критику. Мы сохраняем смысловое соответствие RU/EN. Мы не меняем философский смысл без согласования. Мы проверяем изменения и явно сообщаем о непроверенном.
+Перед началом работы необходимо ознакомиться с руководством и реестром, проверить фактические исходники. Пять тезисов составляют авторское ядро; их изменение и представление концепции как доказанной истины недопустимы. Первоисточники, объяснения, исследования и критика разграничиваются. Смысловое соответствие RU/EN сохраняется. Изменение философского смысла требует согласования. Изменения проверяются, непроверенные аспекты явно отмечаются.
 
 
 ВС / WS = Воркспейс / Workspace (always, not the whole ecosystem). Shared RU/EN glossary: https://prostostone.github.io/workspace/docs/abbreviations.md
 
 
 ## Реестры / Registries
-Перед изменением файлов мы читаем docs/registry-policy.md и docs/registry-architecture.md. / Before changing files, we read docs/registry-policy.md and docs/registry-architecture.md. We use registry/work-update-plans.json when available and verify its freshness and coverage.
+Перед изменением файлов необходимо ознакомиться с docs/registry-policy.md и docs/registry-architecture.md. / Before changing files, consultation is required of docs/registry-policy.md and docs/registry-architecture.md. When available, registry/work-update-plans.json serves as the planning source, subject to freshness and coverage checks.
