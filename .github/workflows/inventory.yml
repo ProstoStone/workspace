@@ -49,7 +49,11 @@ jobs:
               continue
             fi
             python scripts/materials.py
-            python scripts/reconcile.py
+            if ! python scripts/reconcile.py; then
+              echo "Incomplete work plan; retrying the same refresh"
+              sleep 3
+              continue
+            fi
             git add registry/materials.json
             if test -f registry/dependencies.json; then git add registry/dependencies.json; fi
             git add llms-full.txt registry/files.json registry/inventory-changes.json registry/work-update-plans.json

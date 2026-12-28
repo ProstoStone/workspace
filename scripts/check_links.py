@@ -17,6 +17,9 @@ try:
         corpus = json.load(response)
     for work in corpus["works"]:
         for edition in work["editions"]:
+            urls.update(edition.get("htmlParts", []))
+            if edition.get("fullHtml"):
+                urls.add(edition["fullHtml"])
             if edition.get("doi"):
                 urls.add("https://doi.org/" + edition["doi"])
         for archive in work["archiveLinks"]:

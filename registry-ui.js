@@ -9,7 +9,7 @@ async function renderRegistry(root, kind, lang, load, node, link) {
  const jsonLink=data?link(source,tr('Скачать JSON','Download JSON')):null; if(jsonLink)jsonLink.download='';
  if(kind==='files'&&!data)return;
  const fallback=kind==='works'&&!data?await read('registry/works.json'):null;
- if(fallback)root.append(node('p',tr('Показаны сведения каталога без проверки наличия файлов.','Catalog entries shown without file existence verification.')),link('registry/works.json','JSON'));
+ if(fallback)root.append(node('p',tr('Показаны непроверенные ручные записи; HTML-версии библиотеки добавляются при успешной сверке.','Unverified curated entries; library HTML editions are added on successful reconciliation.')),link('registry/works.json','JSON'));
  const rows=kind==='files'?data.files:(data||fallback).works.flatMap(w=>w.representations.map(f=>({...f,work:w[lang],workId:w.id})));
  const input=node('input','');input.type='search';input.placeholder=tr('Поиск по файлам и названиям','Search paths and titles');input.setAttribute('aria-label',input.placeholder);
  const select=node('select','');select.setAttribute('aria-label',tr('Репозиторий или произведение','Repository or work'));const field=kind==='files'?'repository':'work';for(const v of ['',...new Set(rows.map(f=>f[field]))]){const o=node('option',v||tr('Все','All'));o.value=v;select.append(o)}
@@ -43,7 +43,7 @@ async function renderRegistry(root, kind, lang, load, node, link) {
        toggle.disabled=true;
        note.textContent=tr('Загрузка…','Loading…');
        try{
-         const [works,catalog]=await Promise.all(['registry/works.json','registry/materials.json'].map(read));
+         const [works,catalog]=await Promise.all([read('registry/work-update-plans.json').catch(()=>read('registry/works.json')),read('registry/materials.json')]);
          const extra=await Promise.all(['registry/repositories.json','registry/dependencies.json'].map(read)).catch(()=>[]);
          relations=connections(works,catalog,lang,data,...extra);
          note.textContent=!extra.length?tr('Технические связи пока недоступны.','Static references unavailable.'):tr('Раскройте связи для сверки версий, сборки и языковых пар. Показаны только связи из реестров.','Expand connections to review editions, builds and language pairs. Only registered connections are shown.');
@@ -121,7 +121,7 @@ function connections({works},{materials},lang='en',inventory,sites,refs){
 if(typeof module!=='undefined' && require.main===module){
  const input=process.argv[2];
  if(!input)throw Error('Expected ProstoStone/repository/path');
- const map=connections(require('./registry/works.json'),require('./registry/materials.json'),'en',
+ const map=connections(require(require('fs').existsSync(__dirname+'/registry/work-update-plans.json')?'./registry/work-update-plans.json':'./registry/works.json'),require('./registry/materials.json'),'en',
    require('./registry/files.json'),require('./registry/repositories.json'),
    require('fs').existsSync(__dirname+'/registry/dependencies.json')?require('./registry/dependencies.json'):null);
  console.log(JSON.stringify(map.get(input)||[],null,2));
