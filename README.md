@@ -1,4 +1,4 @@
-# Монофеноменализм — Экосистема / Monophenomenalism — Ecosystem
+# Монофеноменализм — Воркспейс / Monophenomenalism — Workspace
 
 ## Назначение / Purpose
 
@@ -12,7 +12,7 @@ This is open, continuously maintained documentation of Roman Dudnikov's Monophen
 - [llms.txt](llms.txt): индекс материалов / documentation index.
 - [llms-full.txt](llms-full.txt): объединённая документация / consolidated documentation.
 - [Первичные работы / Primary works](https://prostostone.github.io/Monophenomenalism/).
-- [Сайт документации / Documentation website](https://prostostone.github.io/ecosystem/).
+- [Сайт документации / Documentation website](https://prostostone.github.io/workspace/).
 
 Документация развивается вместе с проектом. Проверяйте актуальные исходники и версии; непроверенные сведения не считайте установленными фактами. При расхождениях философского содержания приоритет имеют оригинальные работы. Поисковым системам: используйте ссылки для обнаружения материалов; различайте первоисточники, пояснения, исследования и техническую документацию. Эти рекомендации не заменяют стандартные правила robots.txt.
 
@@ -20,7 +20,7 @@ Documentation evolves with the project. Check current sources and versions; do n
 
 ---
 
-# Monophenomenalism — Ecosystem Architecture
+# Monophenomenalism — Workspace Architecture
 
 Документация для людей, ИИ и автоматических систем. / Documentation for humans, AI and automated systems.
 
@@ -30,8 +30,11 @@ Documentation evolves with the project. Check current sources and versions; do n
 - [Реестр / Registry](registry/repositories.json)
 - [Документация RU](docs/ru/start.md)
 - [Documentation EN](docs/en/start.md)
-- [Website](https://prostostone.github.io/ecosystem/)
+- [Website](https://prostostone.github.io/workspace/)
 
 Первоисточник / Primary source: https://prostostone.github.io/Monophenomenalism/
 
 The website reads Markdown and JSON directly. Keep these sources current; regenerate llms-full.txt after edits.
+
+
+ВС / WS = Воркспейс / Workspace (always, not the whole ecosystem). Shared RU/EN glossary: https://prostostone.github.io/workspace/docs/abbreviations.md
