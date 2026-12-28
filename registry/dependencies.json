@@ -3431,6 +3431,54 @@
   "sha": "9300de88ee54e9c4bb0d8f430bbd78cab9cdb5f6",
   "refs": []
  },
+ "/Monophenomenalism/corpus.json": {
+  "sha": "52daa197026e814045d2bd1c2afb1b71dbe4c249",
+  "refs": [
+   "/Monophenomenalism/Model of the Phenomenon. English Translation. Draft v2.pdf",
+   "/Monophenomenalism/Monophenomenalism. English Translation. Draft v1.pdf",
+   "/Monophenomenalism/ai_guide_en.txt",
+   "/Monophenomenalism/ai_guide_ru.txt",
+   "/Monophenomenalism/index.html",
+   "/Monophenomenalism/llms.txt",
+   "/Monophenomenalism/model-1.html",
+   "/Monophenomenalism/model-2.html",
+   "/Monophenomenalism/model-3.html",
+   "/Monophenomenalism/model.html",
+   "/Monophenomenalism/model.pdf",
+   "/Monophenomenalism/model_en-1.html",
+   "/Monophenomenalism/model_en-2.html",
+   "/Monophenomenalism/model_en-3.html",
+   "/Monophenomenalism/model_en.html",
+   "/Monophenomenalism/model_en.txt",
+   "/Monophenomenalism/model_ru.txt",
+   "/Monophenomenalism/monophenomenalism-1.html",
+   "/Monophenomenalism/monophenomenalism-2.html",
+   "/Monophenomenalism/monophenomenalism-3.html",
+   "/Monophenomenalism/monophenomenalism.html",
+   "/Monophenomenalism/monophenomenalism.pdf",
+   "/Monophenomenalism/monophenomenalism_en-1.html",
+   "/Monophenomenalism/monophenomenalism_en-2.html",
+   "/Monophenomenalism/monophenomenalism_en-3.html",
+   "/Monophenomenalism/monophenomenalism_en.html",
+   "/Monophenomenalism/monophenomenalism_en.txt",
+   "/Monophenomenalism/monophenomenalism_ru.txt",
+   "/Monophenomenalism/philarchive.html",
+   "/Monophenomenalism/preprints.html",
+   "/Monophenomenalism/working_map-1.html",
+   "/Monophenomenalism/working_map-2.html",
+   "/Monophenomenalism/working_map-3.html",
+   "/Monophenomenalism/working_map.pdf",
+   "/Monophenomenalism/working_map_en-1.html",
+   "/Monophenomenalism/working_map_en-2.html",
+   "/Monophenomenalism/working_map_en-3.html",
+   "/Monophenomenalism/working_map_en.pdf",
+   "/Monophenomenalism/working_map_en.txt",
+   "/Monophenomenalism/working_map_ru.txt",
+   "/Monophenomenalism/zenodo.html",
+   "/projects/catalog.json"
+  ],
+  "parser_version": 1
+ },
  "/Monophenomenalism/download.html": {
   "sha": "90ef32e6926b319bcfd618925caf29932dba0098",
   "refs": [
@@ -3496,7 +3544,7 @@
   "refs": []
  },
  "/Monophenomenalism/model-1.html": {
-  "sha": "08824d09865b9c4caa8f9114c5b32969e13e6c3b",
+  "sha": "dc64f819c2e57054dac1813ddc1ccf7d46fbf9eb",
   "refs": [
    "/Monophenomenalism/ai_guide_ru.txt",
    "/Monophenomenalism/index.html",
@@ -3534,7 +3582,7 @@
   ]
  },
  "/Monophenomenalism/model-3.html": {
-  "sha": "ad0789dfc121b3e744a9c11733b8d8c24c3b26ef",
+  "sha": "b1d8aec631b6744dbf79f47023de7ae465199617",
   "refs": [
    "/Monophenomenalism/ai_guide_ru.txt",
    "/Monophenomenalism/index.html",
@@ -3565,7 +3613,7 @@
   ]
  },
  "/Monophenomenalism/model_en-1.html": {
-  "sha": "943ed36851a3ce9162f2d2e63e9165dd6ec90c51",
+  "sha": "310793e4c3436d8cfb032ea640488c2a1605593f",
   "refs": [
    "/Monophenomenalism/ai_guide_en.txt",
    "/Monophenomenalism/index.html",
@@ -3603,7 +3651,7 @@
   ]
  },
  "/Monophenomenalism/model_en-3.html": {
-  "sha": "b6dcf012672bd0ef1b2aa4508c29a537446abaa3",
+  "sha": "da51480c218501d6e25e8b336f5e5298b73071f7",
   "refs": [
    "/Monophenomenalism/ai_guide_en.txt",
    "/Monophenomenalism/index.html",
@@ -4138,6 +4186,130 @@
    "/yavlenie/index.html"
   ]
  },
+ "/map/map-data-en.json": {
+  "sha": "ecb1059d0ed988f57b08014bfcfa7495901b87f7",
+  "refs": [
+   "/Monophenomenalism/model-1.html",
+   "/Monophenomenalism/model-2.html",
+   "/Monophenomenalism/model-3.html",
+   "/Monophenomenalism/model_en-1.html",
+   "/Monophenomenalism/model_en-2.html",
+   "/Monophenomenalism/model_en-3.html",
+   "/Monophenomenalism/monophenomenalism-1.html",
+   "/Monophenomenalism/monophenomenalism-2.html",
+   "/Monophenomenalism/monophenomenalism-3.html",
+   "/Monophenomenalism/monophenomenalism_en-1.html",
+   "/Monophenomenalism/monophenomenalism_en-2.html",
+   "/Monophenomenalism/monophenomenalism_en-3.html",
+   "/Monophenomenalism/working_map-1.html",
+   "/Monophenomenalism/working_map-2.html",
+   "/Monophenomenalism/working_map-3.html",
+   "/Monophenomenalism/working_map_en-1.html",
+   "/Monophenomenalism/working_map_en-2.html",
+   "/Monophenomenalism/working_map_en-3.html",
+   "/yavlenie/advaita-monophenomenalism/index.html",
+   "/yavlenie/after-ubermensch/index.html",
+   "/yavlenie/bol-ne-vydumka/index.html",
+   "/yavlenie/buddhism-monophenomenalism/index.html",
+   "/yavlenie/daoism-monophenomenalism/index.html",
+   "/yavlenie/en/advaita-monophenomenalism/index.html",
+   "/yavlenie/en/after-ubermensch/index.html",
+   "/yavlenie/en/bol-ne-vydumka/index.html",
+   "/yavlenie/en/buddhism-monophenomenalism/index.html",
+   "/yavlenie/en/daoism-monophenomenalism/index.html",
+   "/yavlenie/en/fear/index.html",
+   "/yavlenie/en/freedom/index.html",
+   "/yavlenie/en/glossary/index.html",
+   "/yavlenie/en/gradient/index.html",
+   "/yavlenie/en/mistakes/index.html",
+   "/yavlenie/en/monophenomenalism-boundaries/index.html",
+   "/yavlenie/en/nihilism-without-verdict/index.html",
+   "/yavlenie/en/odno-ne-znachit-odinakovo/index.html",
+   "/yavlenie/en/start/index.html",
+   "/yavlenie/en/weightlessness/index.html",
+   "/yavlenie/en/ya-mir-drugie/index.html",
+   "/yavlenie/en/ya-ne-nuzhno-ustranyat/index.html",
+   "/yavlenie/en/yavlenie-chto-znachit-eto-slovo/index.html",
+   "/yavlenie/en/zen-monophenomenalism/index.html",
+   "/yavlenie/fear/index.html",
+   "/yavlenie/freedom/index.html",
+   "/yavlenie/glossary/index.html",
+   "/yavlenie/gradient/index.html",
+   "/yavlenie/mistakes/index.html",
+   "/yavlenie/monophenomenalism-boundaries/index.html",
+   "/yavlenie/nihilism-without-verdict/index.html",
+   "/yavlenie/odno-ne-znachit-odinakovo/index.html",
+   "/yavlenie/start/index.html",
+   "/yavlenie/weightlessness/index.html",
+   "/yavlenie/ya-mir-drugie/index.html",
+   "/yavlenie/ya-ne-nuzhno-ustranyat/index.html",
+   "/yavlenie/yavlenie-chto-znachit-eto-slovo/index.html",
+   "/yavlenie/zen-monophenomenalism/index.html"
+  ],
+  "parser_version": 1
+ },
+ "/map/map-data.json": {
+  "sha": "bed25876b6926676cf1b08079b65576f3e880321",
+  "refs": [
+   "/Monophenomenalism/model-1.html",
+   "/Monophenomenalism/model-2.html",
+   "/Monophenomenalism/model-3.html",
+   "/Monophenomenalism/model_en-1.html",
+   "/Monophenomenalism/model_en-2.html",
+   "/Monophenomenalism/model_en-3.html",
+   "/Monophenomenalism/monophenomenalism-1.html",
+   "/Monophenomenalism/monophenomenalism-2.html",
+   "/Monophenomenalism/monophenomenalism-3.html",
+   "/Monophenomenalism/monophenomenalism_en-1.html",
+   "/Monophenomenalism/monophenomenalism_en-2.html",
+   "/Monophenomenalism/monophenomenalism_en-3.html",
+   "/Monophenomenalism/working_map-1.html",
+   "/Monophenomenalism/working_map-2.html",
+   "/Monophenomenalism/working_map-3.html",
+   "/Monophenomenalism/working_map_en-1.html",
+   "/Monophenomenalism/working_map_en-2.html",
+   "/Monophenomenalism/working_map_en-3.html",
+   "/yavlenie/advaita-monophenomenalism/index.html",
+   "/yavlenie/after-ubermensch/index.html",
+   "/yavlenie/bol-ne-vydumka/index.html",
+   "/yavlenie/buddhism-monophenomenalism/index.html",
+   "/yavlenie/daoism-monophenomenalism/index.html",
+   "/yavlenie/en/advaita-monophenomenalism/index.html",
+   "/yavlenie/en/after-ubermensch/index.html",
+   "/yavlenie/en/bol-ne-vydumka/index.html",
+   "/yavlenie/en/buddhism-monophenomenalism/index.html",
+   "/yavlenie/en/daoism-monophenomenalism/index.html",
+   "/yavlenie/en/fear/index.html",
+   "/yavlenie/en/freedom/index.html",
+   "/yavlenie/en/glossary/index.html",
+   "/yavlenie/en/gradient/index.html",
+   "/yavlenie/en/mistakes/index.html",
+   "/yavlenie/en/monophenomenalism-boundaries/index.html",
+   "/yavlenie/en/nihilism-without-verdict/index.html",
+   "/yavlenie/en/odno-ne-znachit-odinakovo/index.html",
+   "/yavlenie/en/start/index.html",
+   "/yavlenie/en/weightlessness/index.html",
+   "/yavlenie/en/ya-mir-drugie/index.html",
+   "/yavlenie/en/ya-ne-nuzhno-ustranyat/index.html",
+   "/yavlenie/en/yavlenie-chto-znachit-eto-slovo/index.html",
+   "/yavlenie/en/zen-monophenomenalism/index.html",
+   "/yavlenie/fear/index.html",
+   "/yavlenie/freedom/index.html",
+   "/yavlenie/glossary/index.html",
+   "/yavlenie/gradient/index.html",
+   "/yavlenie/mistakes/index.html",
+   "/yavlenie/monophenomenalism-boundaries/index.html",
+   "/yavlenie/nihilism-without-verdict/index.html",
+   "/yavlenie/odno-ne-znachit-odinakovo/index.html",
+   "/yavlenie/start/index.html",
+   "/yavlenie/weightlessness/index.html",
+   "/yavlenie/ya-mir-drugie/index.html",
+   "/yavlenie/ya-ne-nuzhno-ustranyat/index.html",
+   "/yavlenie/yavlenie-chto-znachit-eto-slovo/index.html",
+   "/yavlenie/zen-monophenomenalism/index.html"
+  ],
+  "parser_version": 1
+ },
  "/map/stardust.css": {
   "sha": "0896e1be196efd821b02395c56a3e27c61a6a4f4",
   "refs": []
@@ -4479,6 +4651,85 @@
    "/search/app.mjs"
   ]
  },
+ "/projects/catalog.json": {
+  "sha": "bc4a8421dfdc057d2e2fb0a31e52d17eb45b2c7d",
+  "refs": [
+   "/Justresearch/en/index.html",
+   "/Justresearch/en/llms.txt",
+   "/Justresearch/index.html",
+   "/Justresearch/llms.txt",
+   "/Monophenomenalism/Model of the Phenomenon. English Translation. Draft v2.pdf",
+   "/Monophenomenalism/Monophenomenalism. English Translation. Draft v1.pdf",
+   "/Monophenomenalism/corpus.json",
+   "/Monophenomenalism/index.html",
+   "/Monophenomenalism/llms.txt",
+   "/Monophenomenalism/model-1.html",
+   "/Monophenomenalism/model.pdf",
+   "/Monophenomenalism/model_en-1.html",
+   "/Monophenomenalism/model_en.txt",
+   "/Monophenomenalism/model_ru.txt",
+   "/Monophenomenalism/monophenomenalism-1.html",
+   "/Monophenomenalism/monophenomenalism.pdf",
+   "/Monophenomenalism/monophenomenalism_en-1.html",
+   "/Monophenomenalism/monophenomenalism_en.txt",
+   "/Monophenomenalism/monophenomenalism_ru.txt",
+   "/Monophenomenalism/philarchive.html",
+   "/Monophenomenalism/preprints.html",
+   "/Monophenomenalism/working_map-1.html",
+   "/Monophenomenalism/working_map.pdf",
+   "/Monophenomenalism/working_map_en-1.html",
+   "/Monophenomenalism/working_map_en.pdf",
+   "/Monophenomenalism/working_map_en.txt",
+   "/Monophenomenalism/working_map_ru.txt",
+   "/Monophenomenalism/zenodo.html",
+   "/ai_guide_en.txt",
+   "/ai_guide_ru.txt",
+   "/en/index.html",
+   "/index.html",
+   "/llms.txt",
+   "/map/ai_guide_en.txt",
+   "/map/ai_guide_ru.txt",
+   "/map/en.html",
+   "/map/index.html",
+   "/map/llms-en.txt",
+   "/map/llms.txt",
+   "/map/map-data-en.json",
+   "/map/map-data.json",
+   "/map/text/en/index.html",
+   "/map/text/index.html",
+   "/mapobjections/catalog.js",
+   "/mapobjections/en/catalog.js",
+   "/mapobjections/en/index.html",
+   "/mapobjections/index.html",
+   "/objections/en/index.html",
+   "/objections/index.html",
+   "/search/index.html",
+   "/search/llms.txt",
+   "/search/questions-en.html",
+   "/search/questions-ru.html",
+   "/second-reading/ai_guide_en.txt",
+   "/second-reading/ai_guide_ru.txt",
+   "/second-reading/en/index.html",
+   "/second-reading/en/llms.txt",
+   "/second-reading/index.html",
+   "/second-reading/llms.txt",
+   "/workspace/index.html",
+   "/workspace/llms.txt",
+   "/yavlenie/ai_guide.txt",
+   "/yavlenie/en/ai_guide.txt",
+   "/yavlenie/en/index.html",
+   "/yavlenie/en/llms.txt",
+   "/yavlenie/en/works/model/index.html",
+   "/yavlenie/en/works/monophenomenalism/index.html",
+   "/yavlenie/en/works/working-map/index.html",
+   "/yavlenie/index.html",
+   "/yavlenie/llms.txt",
+   "/yavlenie/works/model/index.html",
+   "/yavlenie/works/monophenomenalism/index.html",
+   "/yavlenie/works/working-map/index.html"
+  ],
+  "parser_version": 1
+ },
  "/projects/index.html": {
   "sha": "4065e7ba63c81feeaab0c5d4fb03d0bd84b5ff17",
   "refs": [
@@ -4507,7 +4758,7 @@
   ]
  },
  "/search/data/criticism-en.json": {
-  "sha": "12428a14a268375ac1d90b139908a85bdf141e1a",
+  "sha": "5c2fd5f297bbd79a4cc9c500590069c55548395d",
   "refs": [
    "/mapobjections/en/index.html",
    "/objections/en/index.html"
@@ -4515,7 +4766,7 @@
   "parser_version": 1
  },
  "/search/data/criticism-ru.json": {
-  "sha": "9f4fc5c43e17d31e744759e9fcf174febc0be6f4",
+  "sha": "42b692988d4617287ff9e656fe6bb0d997b865d5",
   "refs": [
    "/mapobjections/index.html",
    "/objections/index.html"
@@ -4523,7 +4774,7 @@
   "parser_version": 1
  },
  "/search/data/en.json": {
-  "sha": "1f0c82e0977d82e6ab4895edb46ddecd57c25510",
+  "sha": "bbbca625ef575303028aad4f3b8101c9babb2e2e",
   "refs": [
    "/Monophenomenalism/model_en-1.html",
    "/Monophenomenalism/model_en-2.html",
@@ -4556,7 +4807,7 @@
   "refs": []
  },
  "/search/data/ru.json": {
-  "sha": "a48c78df76db8f2b62976e0b1bbbf78f47f2f223",
+  "sha": "bfaad674746a5f5fd5eeffc70a9050cce53d04a4",
   "refs": [
    "/Monophenomenalism/model-1.html",
    "/Monophenomenalism/model-2.html",
@@ -4880,7 +5131,7 @@
   "refs": []
  },
  "/search/questions-en.html": {
-  "sha": "69b2856f8f9c8ab8d01c72e83dae03c68a3bf717",
+  "sha": "d702ee5e22a56e8b6f2394ee180a0451ba250eae",
   "refs": [
    "/Justresearch/en/01.html",
    "/Justresearch/en/02.html",
@@ -5028,7 +5279,7 @@
   ]
  },
  "/search/questions-ru.html": {
-  "sha": "d754fad32fb776dadaaf658c631b528f8ef9d7df",
+  "sha": "0b8c5ba830141e141ef97e27a4319568f0b73947",
   "refs": [
    "/Justresearch/01.html",
    "/Justresearch/02.html",
