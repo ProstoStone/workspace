@@ -1,0 +1,57 @@
+# Словарь сокращений / Abbreviation glossary
+
+Единый словарь RU/EN для диалогов, документации и задач ИИ. ВС и WS всегда означают Воркспейс, а не всю экосистему. МФ / MP обозначает философскую позицию, а не автоматически весь проект. Остальные сокращения ниже — рабочие обозначения; при неоднозначности используйте полное название.
+
+Shared RU/EN glossary for chats, documentation and AI tasks. ВС and WS always mean Workspace, not the entire ecosystem. МФ / MP denotes the philosophical position, not automatically the whole project. Other abbreviations below are working conventions; use full names when ambiguous.
+
+## МФ / MP — Монофеноменализм / Monophenomenalism
+https://prostostone.github.io/Monophenomenalism/monophenomenalism-1.html
+https://prostostone.github.io/Monophenomenalism/monophenomenalism_en-1.html
+
+## МЯ / MPo — Модель явления / Model of the Phenomenon
+https://prostostone.github.io/Monophenomenalism/model-1.html
+https://prostostone.github.io/Monophenomenalism/model_en-1.html
+
+## РК / WM — Рабочая карта / Working Map
+https://prostostone.github.io/Monophenomenalism/working_map-1.html
+https://prostostone.github.io/Monophenomenalism/working_map_en-1.html
+
+## ВС / WS — Воркспейс / Workspace
+https://prostostone.github.io/workspace/
+https://github.com/ProstoStone/workspace
+
+## КК / CC — Каталог критики / Criticism Catalog
+https://github.com/ProstoStone/objections
+https://prostostone.github.io/mapobjections/
+Публичное представление — карта возражений; содержимое отдельного репозитория требует проверки. / Public presentation: Map of Objections; separate repository contents require verification.
+
+## ОД / ET — Обычное дело / Everyday Things
+https://prostostone.github.io/Justresearch/
+
+## ВЧ / SR — Второе чтение / Second Reading
+https://prostostone.github.io/second-reading/
+
+## КС / SM — Карта смыслов / Semantic Map
+https://prostostone.github.io/map/
+
+## КВ / MO — Карта возражений / Map of Objections
+https://prostostone.github.io/mapobjections/
+
+## Я / P — Явление / Phenomenon
+https://prostostone.github.io/yavlenie/
+
+## ЗВ / AQ — Задай вопрос / Ask a Question
+https://prostostone.github.io/search/
+
+## ГС / HP — Главный сайт / Home Portal
+https://prostostone.github.io/
+
+## ЧП / SE — Чувственное переживание / Sensory experiencing
+## Р / D — Различение / Distinction
+## К / C — Концепция / Concept
+## О / E — Опыт / Experience
+## С / S — Структурирование / Structuring
+Термины / Terms: https://prostostone.github.io/Monophenomenalism/model_ru.txt
+https://prostostone.github.io/Monophenomenalism/model_en.txt
+
+MPo intentionally distinguishes Model of the Phenomenon from MP (Monophenomenalism). Однобуквенные сокращения терминов использовать только в явно заданном контексте. / Single-letter term abbreviations require explicit context.
