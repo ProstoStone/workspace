@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "scanned_at": "2026-12-28T11:07:29.868986+00:00",
+  "scanned_at": "2026-12-28T11:10:41.710364+00:00",
   "projects": [
     {
       "repository": "ProstoStone/Justresearch",
@@ -5588,8 +5588,8 @@
       "repository": "ProstoStone/workspace",
       "branch": "main",
       "path": ".github/workflows/inventory.yml",
-      "sha": "879dedf2cc8361c123dbfdc984b1f6a443366066",
-      "size": 1928,
+      "sha": "749d2c87271869e76cd217348fc86b8575eb7622",
+      "size": 1770,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/.github/workflows/inventory.yml",
       "public_url": null
     },
@@ -5795,8 +5795,8 @@
       "repository": "ProstoStone/workspace",
       "branch": "main",
       "path": "index.html",
-      "sha": "2aa09744690a6ab054de8e35c932ab4c1d39d38a",
-      "size": 9820,
+      "sha": "acbb6a4febeb7fd0e6ffa9af10dcc804eac1e6c2",
+      "size": 10070,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/index.html",
       "public_url": null
     },
@@ -5813,8 +5813,8 @@
       "repository": "ProstoStone/workspace",
       "branch": "main",
       "path": "registry-ui.js",
-      "sha": "bc7857f9b5c30677af34c8e2208243185f9baf6d",
-      "size": 4743,
+      "sha": "ad299bc76d87f1c67c797c07740072a4059bb0f6",
+      "size": 7141,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/registry-ui.js",
       "public_url": null
     },

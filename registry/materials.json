@@ -1,0 +1,2426 @@
+{
+  "schema": 1,
+  "scope": "Filename-derived pairs; titles, generated URLs and semantic parity are not verified.",
+  "materials": [
+    {
+      "id": "Justresearch:01",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "01.html",
+          "sha": "51aae9f76f29870efc40387cce9a4b6314467368",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/01.html",
+          "public_url": "https://prostostone.github.io/Justresearch/01.html"
+        },
+        "en": {
+          "path": "en/01.html",
+          "sha": "956fd2215826788e0c4bf3e8fa3e936e9c9a36be",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/01.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/01.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "Justresearch:02",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "02.html",
+          "sha": "79de0954c90b710ea90dba015da5439431b2d137",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/02.html",
+          "public_url": "https://prostostone.github.io/Justresearch/02.html"
+        },
+        "en": {
+          "path": "en/02.html",
+          "sha": "d2cde31b96d8e9687fc3ba30315fa6b5d5bd3f76",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/02.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/02.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "Justresearch:03",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "03.html",
+          "sha": "7d3fd3cc69cf210f6fbef3b885b0c7e1b2ace98e",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/03.html",
+          "public_url": "https://prostostone.github.io/Justresearch/03.html"
+        },
+        "en": {
+          "path": "en/03.html",
+          "sha": "68e9055188ef8ce20c8687278863f2365b5b8785",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/03.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/03.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "Justresearch:04",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "04.html",
+          "sha": "604143c6fff0d4976e7e5ef262b5c9888660dd06",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/04.html",
+          "public_url": "https://prostostone.github.io/Justresearch/04.html"
+        },
+        "en": {
+          "path": "en/04.html",
+          "sha": "ac9805cb7c54fe0178c1867ed34a784fdca4b5e6",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/04.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/04.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "Justresearch:05",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "05.html",
+          "sha": "47a0c05376567318363dbffada747a25952ea2c0",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/05.html",
+          "public_url": "https://prostostone.github.io/Justresearch/05.html"
+        },
+        "en": {
+          "path": "en/05.html",
+          "sha": "6cc4c259949a427019f41fa23622362a99f5cea6",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/05.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/05.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "Justresearch:06",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "06.html",
+          "sha": "712e36b6c2ad2507fdeef10e870406f38eab7d6e",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/06.html",
+          "public_url": "https://prostostone.github.io/Justresearch/06.html"
+        },
+        "en": {
+          "path": "en/06.html",
+          "sha": "a732e8fdad8cb4263cd4ab9468694acbc0837cf3",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/06.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/06.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "Justresearch:07",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "07.html",
+          "sha": "5d259c717fdd09513114a19bbf0d90e539da5832",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/07.html",
+          "public_url": "https://prostostone.github.io/Justresearch/07.html"
+        },
+        "en": {
+          "path": "en/07.html",
+          "sha": "7eed89556449ab27a2f2d854be2c1c7248828cee",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/07.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/07.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "Justresearch:08",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "08.html",
+          "sha": "7b83ff061377247fae8672622c5f52c5466ec2c5",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/08.html",
+          "public_url": "https://prostostone.github.io/Justresearch/08.html"
+        },
+        "en": {
+          "path": "en/08.html",
+          "sha": "dbf8348742e4b39edbc23db996b77950c41414a8",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/08.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/08.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "Justresearch:09",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "09.html",
+          "sha": "d59476b068d8c55ef178093559e4461fae7943cf",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/09.html",
+          "public_url": "https://prostostone.github.io/Justresearch/09.html"
+        },
+        "en": {
+          "path": "en/09.html",
+          "sha": "3fcddf14e306458227cd0e1aad62f4380ae4a40d",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/09.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/09.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "Justresearch:10",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "10.html",
+          "sha": "a19d2ccf7efe051189b366ed49bbd6426bc44016",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/10.html",
+          "public_url": "https://prostostone.github.io/Justresearch/10.html"
+        },
+        "en": {
+          "path": "en/10.html",
+          "sha": "931f53f595553307d6af99580f05564c3666bc06",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/10.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/10.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "Justresearch:11",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "11.html",
+          "sha": "f1bddb010cd473438f4377cb9286b76faf32688c",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/11.html",
+          "public_url": "https://prostostone.github.io/Justresearch/11.html"
+        },
+        "en": {
+          "path": "en/11.html",
+          "sha": "35c0bdb275eff905c3f3f379d9f5243ebe7b95f6",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/11.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/11.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "Justresearch:12",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "12.html",
+          "sha": "39b4d66dec0ed3cb675abe635bb53556ac857e87",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/12.html",
+          "public_url": "https://prostostone.github.io/Justresearch/12.html"
+        },
+        "en": {
+          "path": "en/12.html",
+          "sha": "ac9b5a39581eeff8ae7bc3612d83812903e6f1d2",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/12.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/12.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "Justresearch:13",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "13.html",
+          "sha": "8d2e766a02fa2ae9d0a5096b8afdac03122f6309",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/13.html",
+          "public_url": "https://prostostone.github.io/Justresearch/13.html"
+        },
+        "en": {
+          "path": "en/13.html",
+          "sha": "5d31559fea6a120ab0615a0f3d7215e468a01a64",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/13.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/13.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "Justresearch:14",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "14.html",
+          "sha": "1c76089b405c4032060c8797efe86da86cbfa500",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/14.html",
+          "public_url": "https://prostostone.github.io/Justresearch/14.html"
+        },
+        "en": {
+          "path": "en/14.html",
+          "sha": "54f895f7c1488069df064b0a5f860b42ddf46377",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/14.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/14.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "Justresearch:15",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "15.html",
+          "sha": "36a4365aefee2e5a8b3ba0f242693448401c5e75",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/15.html",
+          "public_url": "https://prostostone.github.io/Justresearch/15.html"
+        },
+        "en": {
+          "path": "en/15.html",
+          "sha": "0bb615d9ca39f76e146a68f6df70f19b3d55932f",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/15.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/15.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "Justresearch:16",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "16.html",
+          "sha": "40aee37afb069c2856a9adc40454f40f130e56e6",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/16.html",
+          "public_url": "https://prostostone.github.io/Justresearch/16.html"
+        },
+        "en": {
+          "path": "en/16.html",
+          "sha": "e9681ce352697206d48ff4c964529aa96efdaf83",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/16.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/16.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "Justresearch:17",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "17.html",
+          "sha": "7ca12b919379481d0e6bdad170fce8e606d6b96a",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/17.html",
+          "public_url": "https://prostostone.github.io/Justresearch/17.html"
+        },
+        "en": {
+          "path": "en/17.html",
+          "sha": "8ab8900bd4a6c37973e77e32ecdd342e00b81e7f",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/17.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/17.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "Justresearch:18",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "18.html",
+          "sha": "564f30c0ac83d429b81a794d2bf7b57ccc8322dc",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/18.html",
+          "public_url": "https://prostostone.github.io/Justresearch/18.html"
+        },
+        "en": {
+          "path": "en/18.html",
+          "sha": "2753c508eacceb9cfb74346808cb153d0fed4098",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/18.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/18.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "Justresearch:19",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "19.html",
+          "sha": "ca4ae3aef3293b409f46ab12f94832291daa3b17",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/19.html",
+          "public_url": "https://prostostone.github.io/Justresearch/19.html"
+        },
+        "en": {
+          "path": "en/19.html",
+          "sha": "be62af6eb16195d53c1cd73717650c275225d00a",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/19.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/19.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "Justresearch:20",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "20.html",
+          "sha": "c93fc85213ba91e021e018378aee5477a0e2419f",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/20.html",
+          "public_url": "https://prostostone.github.io/Justresearch/20.html"
+        },
+        "en": {
+          "path": "en/20.html",
+          "sha": "038acc9e3841f4c74dc2cb580cbb937bab3c539b",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/20.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/20.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "Justresearch:21",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "21.html",
+          "sha": "da3c6a2962c3424c69b1ee788ec28385ff433a72",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/21.html",
+          "public_url": "https://prostostone.github.io/Justresearch/21.html"
+        },
+        "en": {
+          "path": "en/21.html",
+          "sha": "af991762d04c414a945abfd192d0b0c8222b29f4",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/21.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/21.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "Justresearch:22",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "22.html",
+          "sha": "594fded0bdb07f16ebfef9b4ac5476eca6139373",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/22.html",
+          "public_url": "https://prostostone.github.io/Justresearch/22.html"
+        },
+        "en": {
+          "path": "en/22.html",
+          "sha": "39d2c2b5ac8fc6895623a79f4d247435e52f7b99",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/22.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/22.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "Justresearch:23",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "23.html",
+          "sha": "4de736a1d4bd7693ecd0e9dc04cce45b63682995",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/23.html",
+          "public_url": "https://prostostone.github.io/Justresearch/23.html"
+        },
+        "en": {
+          "path": "en/23.html",
+          "sha": "ee8f324bc92a8e58f8a12811ca703fe201bdef97",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/23.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/23.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "Justresearch:24",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "24.html",
+          "sha": "8226ad8123e3893c308c8a70305cb99f2415846b",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/24.html",
+          "public_url": "https://prostostone.github.io/Justresearch/24.html"
+        },
+        "en": {
+          "path": "en/24.html",
+          "sha": "98cdece6d527b0581f7ff7d7f40e3cda0537cea0",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/24.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/24.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "Justresearch:25",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "25.html",
+          "sha": "6252a14c9d505bce2380789408de459f95209a18",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/25.html",
+          "public_url": "https://prostostone.github.io/Justresearch/25.html"
+        },
+        "en": {
+          "path": "en/25.html",
+          "sha": "f27483cce2c47a4a99b166c431ffccbad49e8a11",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/25.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/25.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "Justresearch:26",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "26.html",
+          "sha": "a73a1bd7d6bcabd02eb96e2f378b82d1cebff0a4",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/26.html",
+          "public_url": "https://prostostone.github.io/Justresearch/26.html"
+        },
+        "en": {
+          "path": "en/26.html",
+          "sha": "2c48c7ad804a4107f52463fa46a1733614272a0d",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/26.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/26.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "Justresearch:27",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "27.html",
+          "sha": "2e61545b9c465ba63165e178a5cb53e022e20538",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/27.html",
+          "public_url": "https://prostostone.github.io/Justresearch/27.html"
+        },
+        "en": {
+          "path": "en/27.html",
+          "sha": "57db9bd89be420e0f442f38ebd04ed59ac004480",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/27.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/27.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "Justresearch:28",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "28.html",
+          "sha": "8d770a18e4a4589a33dc7d7ef7aabe0f8485ce2f",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/28.html",
+          "public_url": "https://prostostone.github.io/Justresearch/28.html"
+        },
+        "en": {
+          "path": "en/28.html",
+          "sha": "23bd410f26388787d3b08ca08612307473443658",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/28.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/28.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "Justresearch:29",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "29.html",
+          "sha": "5634851fe19b2d48aab9bb5af20fd10616200c18",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/29.html",
+          "public_url": "https://prostostone.github.io/Justresearch/29.html"
+        },
+        "en": {
+          "path": "en/29.html",
+          "sha": "fbfccb834c56c027074ea12644b2517918a5071e",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/29.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/29.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "Justresearch:30",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "30.html",
+          "sha": "c758eec7b85743c80697b8b490d103e84cec968c",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/30.html",
+          "public_url": "https://prostostone.github.io/Justresearch/30.html"
+        },
+        "en": {
+          "path": "en/30.html",
+          "sha": "1c86108c9714c3324d6be55818771c90197b40d5",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/30.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/30.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "Justresearch:31",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "31.html",
+          "sha": "c4a219d4771f469639541deed6b4c04f6922cbdf",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/31.html",
+          "public_url": "https://prostostone.github.io/Justresearch/31.html"
+        },
+        "en": {
+          "path": "en/31.html",
+          "sha": "630dccf0a36824160d0f97dd484e4bd34e66c1d5",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/31.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/31.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "Justresearch:32",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "32.html",
+          "sha": "188b6ac8a1c4bae6e81a2f0b93d3d8acc466f736",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/32.html",
+          "public_url": "https://prostostone.github.io/Justresearch/32.html"
+        },
+        "en": {
+          "path": "en/32.html",
+          "sha": "1b5f34121fe98e970f84ffd0031b1b92a4edaced",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/32.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/32.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "Justresearch:33",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "33.html",
+          "sha": "82f567202cc37439cfcba391a2d180e3c32ad4d9",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/33.html",
+          "public_url": "https://prostostone.github.io/Justresearch/33.html"
+        },
+        "en": {
+          "path": "en/33.html",
+          "sha": "8fe0866fba8a9b7af5a3d399d628c2d2f8ada9d4",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/33.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/33.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "Justresearch:34",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "34.html",
+          "sha": "cd575d6cf8a5cd42a4ec58d3a85599a22c71d554",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/34.html",
+          "public_url": "https://prostostone.github.io/Justresearch/34.html"
+        },
+        "en": {
+          "path": "en/34.html",
+          "sha": "bc2c9a97e1b800cd7c98c91f45d06990b29414f2",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/34.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/34.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "Justresearch:35",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "35.html",
+          "sha": "5a34cafd389cd853c68a89163d6d1883f2ca26c5",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/35.html",
+          "public_url": "https://prostostone.github.io/Justresearch/35.html"
+        },
+        "en": {
+          "path": "en/35.html",
+          "sha": "6e63f203807ac3449336b39de05f29eca0e54489",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/35.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/35.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "Justresearch:36",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "36.html",
+          "sha": "cbec0d2bd97ff31c4c5e24d2fbc51547cd986629",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/36.html",
+          "public_url": "https://prostostone.github.io/Justresearch/36.html"
+        },
+        "en": {
+          "path": "en/36.html",
+          "sha": "e7f6ac8df3dd87a95f4db797827b95f5954907e1",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/36.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/36.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "Justresearch:37",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "37.html",
+          "sha": "4e2d145b856701762cdd59a9faa810d55d3c76e0",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/37.html",
+          "public_url": "https://prostostone.github.io/Justresearch/37.html"
+        },
+        "en": {
+          "path": "en/37.html",
+          "sha": "0660ada0fd468870063c96e3c2cbd3e8eafdda76",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/37.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/37.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "Justresearch:38",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "38.html",
+          "sha": "8db7cb208a81feb50cb841c33c39d03a5e5fa50e",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/38.html",
+          "public_url": "https://prostostone.github.io/Justresearch/38.html"
+        },
+        "en": {
+          "path": "en/38.html",
+          "sha": "b332008c1ccc0e3ffc49eb92029ed14186d10248",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/38.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/38.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "Justresearch:39",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "39.html",
+          "sha": "17ee89467f91aec76731ebb6ca7c1f390b6b61fd",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/39.html",
+          "public_url": "https://prostostone.github.io/Justresearch/39.html"
+        },
+        "en": {
+          "path": "en/39.html",
+          "sha": "d9f2353dd15d02f536ffde26a905692e4f107f15",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/39.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/39.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "Justresearch:40",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "40.html",
+          "sha": "b4b25027727ef3abe723a9d8f500913168786a37",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/40.html",
+          "public_url": "https://prostostone.github.io/Justresearch/40.html"
+        },
+        "en": {
+          "path": "en/40.html",
+          "sha": "c17cbd9cdb2f01aeceaef81b4182bf11b232bfd7",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/40.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/40.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "Justresearch:41",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "41.html",
+          "sha": "5a801fd819c297fb7778fe32571a9c70126fdf2a",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/41.html",
+          "public_url": "https://prostostone.github.io/Justresearch/41.html"
+        },
+        "en": {
+          "path": "en/41.html",
+          "sha": "fd8bb5332fb06bd7b76461541426af48e9ab7362",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/41.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/41.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "Justresearch:42",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "42.html",
+          "sha": "bc27f557a0e36050132dbabf63d345704c9c3bfa",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/42.html",
+          "public_url": "https://prostostone.github.io/Justresearch/42.html"
+        },
+        "en": {
+          "path": "en/42.html",
+          "sha": "8a7ba1c29e6dcb0eb34f82a7866c58d7da7b0617",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/42.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/42.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "Justresearch:43",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "43.html",
+          "sha": "9811e3361e97122435bac67462ad89262416a1cd",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/43.html",
+          "public_url": "https://prostostone.github.io/Justresearch/43.html"
+        },
+        "en": {
+          "path": "en/43.html",
+          "sha": "056560c04ad357639e7e7a7cc114a9f2693e2b31",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/43.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/43.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "Justresearch:44",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "44.html",
+          "sha": "bf382e305a292bcbd4af26d58c6bc7675a282fff",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/44.html",
+          "public_url": "https://prostostone.github.io/Justresearch/44.html"
+        },
+        "en": {
+          "path": "en/44.html",
+          "sha": "af7fa8ed1a42d5ad7434071650675f579da34fc1",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/44.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/44.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "Justresearch:45",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "45.html",
+          "sha": "1c9b6a490d1659c7d8472d22cb7243de955a0760",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/45.html",
+          "public_url": "https://prostostone.github.io/Justresearch/45.html"
+        },
+        "en": {
+          "path": "en/45.html",
+          "sha": "1bfc862eabf0f8d11ad36ec84fc4b481b320bec6",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/45.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/45.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "Justresearch:46",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "46.html",
+          "sha": "3a1ea7be37a30708edf62cbcea06f5503081c756",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/46.html",
+          "public_url": "https://prostostone.github.io/Justresearch/46.html"
+        },
+        "en": {
+          "path": "en/46.html",
+          "sha": "6f273edc50b3589bbe6a6089af1ae1f7db62a032",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/46.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/46.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "Justresearch:47",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "47.html",
+          "sha": "616652c1453bff1b2c033829dae9b0feee20e662",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/47.html",
+          "public_url": "https://prostostone.github.io/Justresearch/47.html"
+        },
+        "en": {
+          "path": "en/47.html",
+          "sha": "0780c8076e9f5f64444d76964c50c0e05395d3eb",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/47.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/47.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "Justresearch:48",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "48.html",
+          "sha": "8a2ef34bb04267ee4bc544264acd5f18e2fdf5b5",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/48.html",
+          "public_url": "https://prostostone.github.io/Justresearch/48.html"
+        },
+        "en": {
+          "path": "en/48.html",
+          "sha": "640fe0524cff4d45050ff3facd76bca5337332dc",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/48.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/48.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "Justresearch:49",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "49.html",
+          "sha": "b8e142c741e132d74568884602f99e634254a6d0",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/49.html",
+          "public_url": "https://prostostone.github.io/Justresearch/49.html"
+        },
+        "en": {
+          "path": "en/49.html",
+          "sha": "510ca5d90536ebd0be0ec2a0e228ebf4fa77969d",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/49.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/49.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "Justresearch:50",
+      "project": "Justresearch",
+      "kind": "research",
+      "editions": {
+        "ru": {
+          "path": "50.html",
+          "sha": "55d1e9fa45fe4fb88fc3c997299937f89de1d12f",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/50.html",
+          "public_url": "https://prostostone.github.io/Justresearch/50.html"
+        },
+        "en": {
+          "path": "en/50.html",
+          "sha": "d8597660398a8256ec2402fd8d7dc9d72844b8fb",
+          "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/50.html",
+          "public_url": "https://prostostone.github.io/Justresearch/en/50.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:01",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "01.html",
+          "sha": "722b5ee888394b7aea1f06de4652d3aed5b1a27d",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/01.html",
+          "public_url": "https://prostostone.github.io/second-reading/01.html"
+        },
+        "en": {
+          "path": "en/01.html",
+          "sha": "310fdf950ea7bd1748a98427b6543ceca92df51e",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/01.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/01.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:02",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "02.html",
+          "sha": "f403732d6a503988123c92568500bbb8b078aebb",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/02.html",
+          "public_url": "https://prostostone.github.io/second-reading/02.html"
+        },
+        "en": {
+          "path": "en/02.html",
+          "sha": "236172a0adeaa0b7c5e5b16c57051c7358a48a07",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/02.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/02.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:03",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "03.html",
+          "sha": "a2aa16c1fdf1cfb343de051ef50389d311592a63",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/03.html",
+          "public_url": "https://prostostone.github.io/second-reading/03.html"
+        },
+        "en": {
+          "path": "en/03.html",
+          "sha": "87be5b443dda38873d196af2cdfa5a58c064710b",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/03.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/03.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:04",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "04.html",
+          "sha": "fd4e4466c02454e5b475f761e05e1b59e6132f72",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/04.html",
+          "public_url": "https://prostostone.github.io/second-reading/04.html"
+        },
+        "en": {
+          "path": "en/04.html",
+          "sha": "8501fd11070206d0379be3eedd074c8fb7cc5b56",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/04.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/04.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:05",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "05.html",
+          "sha": "8379c36d49e27740cd17b43e697b37c4f593e9d7",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/05.html",
+          "public_url": "https://prostostone.github.io/second-reading/05.html"
+        },
+        "en": {
+          "path": "en/05.html",
+          "sha": "c26991e25ef50791f928a905507cbd0a42781813",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/05.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/05.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:06",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "06.html",
+          "sha": "62edc65028071e42c7d1218ba7b57579c6cc06b9",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/06.html",
+          "public_url": "https://prostostone.github.io/second-reading/06.html"
+        },
+        "en": {
+          "path": "en/06.html",
+          "sha": "1cb5898e754e1eb07dd883210dad0c8aa1685230",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/06.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/06.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:07",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "07.html",
+          "sha": "617a905f3181ba4d88896868115da8d9f36e221f",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/07.html",
+          "public_url": "https://prostostone.github.io/second-reading/07.html"
+        },
+        "en": {
+          "path": "en/07.html",
+          "sha": "f9cd9336c2e2281baf429414b361eb787276e415",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/07.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/07.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:08",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "08.html",
+          "sha": "96b887b32726a47d7d2e9e446338b44f7908cd98",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/08.html",
+          "public_url": "https://prostostone.github.io/second-reading/08.html"
+        },
+        "en": {
+          "path": "en/08.html",
+          "sha": "5eb860bdc5de2ca6eaef9e146e6ba90aedfa845d",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/08.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/08.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:09",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "09.html",
+          "sha": "6935fbf5bd50529ac72d2197a603835c86bdadbc",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/09.html",
+          "public_url": "https://prostostone.github.io/second-reading/09.html"
+        },
+        "en": {
+          "path": "en/09.html",
+          "sha": "e061ddf09c32042ba2bf2ff96e4f2cdd32ebbae1",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/09.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/09.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:10",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "10.html",
+          "sha": "10212e216175e0f5045ecbcb14c4fcaaba825c35",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/10.html",
+          "public_url": "https://prostostone.github.io/second-reading/10.html"
+        },
+        "en": {
+          "path": "en/10.html",
+          "sha": "e17b99489df3eb7de245a29645ea9555fe0935e8",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/10.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/10.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:11",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "11.html",
+          "sha": "ab2217c4be0a0e300b9b650fc8049ea6874973ea",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/11.html",
+          "public_url": "https://prostostone.github.io/second-reading/11.html"
+        },
+        "en": {
+          "path": "en/11.html",
+          "sha": "753efcf5e06896f8d385a6b4eba129de22d51559",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/11.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/11.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:12",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "12.html",
+          "sha": "b94cbfd902c5f944bd5c0952ae46448117eb1f22",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/12.html",
+          "public_url": "https://prostostone.github.io/second-reading/12.html"
+        },
+        "en": {
+          "path": "en/12.html",
+          "sha": "9eedad7800f05305df7197f04da319260e2bb04a",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/12.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/12.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:13",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "13.html",
+          "sha": "d74f8a17e4ad36aba6be2db33a6d21b6dc62018e",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/13.html",
+          "public_url": "https://prostostone.github.io/second-reading/13.html"
+        },
+        "en": {
+          "path": "en/13.html",
+          "sha": "b402a5f013f4065cc915a889216500a9be5bef1e",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/13.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/13.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:14",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "14.html",
+          "sha": "ad05bfd11dfa14c5cecc3804a3f60a403406847e",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/14.html",
+          "public_url": "https://prostostone.github.io/second-reading/14.html"
+        },
+        "en": {
+          "path": "en/14.html",
+          "sha": "2c2f6d51774c5f5d6df2c902f59f281c7ee8c220",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/14.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/14.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:15",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "15.html",
+          "sha": "c985c60d3d3a6598b7a06d43a40a0c937af1c1a5",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/15.html",
+          "public_url": "https://prostostone.github.io/second-reading/15.html"
+        },
+        "en": {
+          "path": "en/15.html",
+          "sha": "001ae81ff8ee927608e2eb5acafc6cfd6c75451d",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/15.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/15.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:16",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "16.html",
+          "sha": "f8dc378cdb18ffd23899ae2337e06cec71d4c8f4",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/16.html",
+          "public_url": "https://prostostone.github.io/second-reading/16.html"
+        },
+        "en": {
+          "path": "en/16.html",
+          "sha": "5d7ba3d5602dea6f320b9aea32985de3e19bdbda",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/16.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/16.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:17",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "17.html",
+          "sha": "3bcb85ef564d7eafb0b165ce9f0af85fec5533a7",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/17.html",
+          "public_url": "https://prostostone.github.io/second-reading/17.html"
+        },
+        "en": {
+          "path": "en/17.html",
+          "sha": "1f744bfb33a775872aa3f5d8e95bdd55ab7c846f",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/17.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/17.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:18",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "18.html",
+          "sha": "236b956ee7d1612d189d32d1e363a5afaccfba36",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/18.html",
+          "public_url": "https://prostostone.github.io/second-reading/18.html"
+        },
+        "en": {
+          "path": "en/18.html",
+          "sha": "f222b1574b0d21a58afdc52412ddbc694bf4e5e1",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/18.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/18.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:19",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "19.html",
+          "sha": "e47bc05864b64e973acb4da410eecd2681a4e12a",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/19.html",
+          "public_url": "https://prostostone.github.io/second-reading/19.html"
+        },
+        "en": {
+          "path": "en/19.html",
+          "sha": "a148cb62803fb564c5af963c1fb3083a2b7a0db3",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/19.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/19.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:20",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "20.html",
+          "sha": "366d3c7f76aff7f9886f85b64b0b538b742f8865",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/20.html",
+          "public_url": "https://prostostone.github.io/second-reading/20.html"
+        },
+        "en": {
+          "path": "en/20.html",
+          "sha": "15bfd5d704c3e35a2b937d2695d91a1ab81207d3",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/20.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/20.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:21",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "21.html",
+          "sha": "df7789ac27c979866b40c85f657cce91500b91f4",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/21.html",
+          "public_url": "https://prostostone.github.io/second-reading/21.html"
+        },
+        "en": {
+          "path": "en/21.html",
+          "sha": "f154669ffece3432e0e9a8a406aa920404708cca",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/21.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/21.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:22",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "22.html",
+          "sha": "3f6f4c09cfb060328c47f94579097f164c8a912e",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/22.html",
+          "public_url": "https://prostostone.github.io/second-reading/22.html"
+        },
+        "en": {
+          "path": "en/22.html",
+          "sha": "25c84b6f1ac2f8229db7e444c420cccfac9340ae",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/22.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/22.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:23",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "23.html",
+          "sha": "e2770f2186d37c7254455ba01bf66ce36f9a43d8",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/23.html",
+          "public_url": "https://prostostone.github.io/second-reading/23.html"
+        },
+        "en": {
+          "path": "en/23.html",
+          "sha": "a0694f2a3ca084049c8abd0e88822bc890df05bd",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/23.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/23.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:24",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "24.html",
+          "sha": "1a420f40bbf483c0828138cd583be9997e57495c",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/24.html",
+          "public_url": "https://prostostone.github.io/second-reading/24.html"
+        },
+        "en": {
+          "path": "en/24.html",
+          "sha": "45deb97048862bd54c74a6e8bc94a2e1424351ec",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/24.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/24.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:25",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "25.html",
+          "sha": "69c38819ea54becf20e0898e9009d1c2f145e3d6",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/25.html",
+          "public_url": "https://prostostone.github.io/second-reading/25.html"
+        },
+        "en": {
+          "path": "en/25.html",
+          "sha": "1a373c79e5eae1ae32c3996293405b09138e2e6e",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/25.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/25.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:26",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "26.html",
+          "sha": "f5c64dc9bb9c52e91d953c31465e65290343cb32",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/26.html",
+          "public_url": "https://prostostone.github.io/second-reading/26.html"
+        },
+        "en": {
+          "path": "en/26.html",
+          "sha": "23004b87486aa8cffb53da5ff41ec911c7f4b15c",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/26.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/26.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:27",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "27.html",
+          "sha": "42f80c13b78faee017c63682b86ecb07e58b4cb3",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/27.html",
+          "public_url": "https://prostostone.github.io/second-reading/27.html"
+        },
+        "en": {
+          "path": "en/27.html",
+          "sha": "ddfbe7e0cb9fcd32c264d0eaea53e61eef4c08ac",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/27.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/27.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:28",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "28.html",
+          "sha": "2a29e94b007620f8fcf2abcc60a87bc4cb02080b",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/28.html",
+          "public_url": "https://prostostone.github.io/second-reading/28.html"
+        },
+        "en": {
+          "path": "en/28.html",
+          "sha": "c0b5e0e0359eeb82e61a68e5b2cc57ddaa6d2053",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/28.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/28.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:29",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "29.html",
+          "sha": "03e56c978aced9d8bbdc65401ed8bead218723eb",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/29.html",
+          "public_url": "https://prostostone.github.io/second-reading/29.html"
+        },
+        "en": {
+          "path": "en/29.html",
+          "sha": "1978fd0b27b4f7870c371004e2e9d40ff913a921",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/29.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/29.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:30",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "30.html",
+          "sha": "e73a3f4c2f316126fbf120bb8ebb67bdce724327",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/30.html",
+          "public_url": "https://prostostone.github.io/second-reading/30.html"
+        },
+        "en": {
+          "path": "en/30.html",
+          "sha": "7af46bd079122c539e5eb1c64b509b27a9f2b414",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/30.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/30.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:31",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "31.html",
+          "sha": "75b96edcdd912bfff7271aa2562776f123b5dcb1",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/31.html",
+          "public_url": "https://prostostone.github.io/second-reading/31.html"
+        },
+        "en": {
+          "path": "en/31.html",
+          "sha": "c0cff60079e9c6adddbe81f8f3f03c3e895c8114",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/31.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/31.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:32",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "32.html",
+          "sha": "bce4af25b1580ec3ae123a7fa23f318d361dab51",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/32.html",
+          "public_url": "https://prostostone.github.io/second-reading/32.html"
+        },
+        "en": {
+          "path": "en/32.html",
+          "sha": "d95d119af3743b52244c517ec3d7ececf348bf0b",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/32.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/32.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:33",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "33.html",
+          "sha": "addbf48b6fe1958cf1afc52d6d1a88667387d9cf",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/33.html",
+          "public_url": "https://prostostone.github.io/second-reading/33.html"
+        },
+        "en": {
+          "path": "en/33.html",
+          "sha": "0c2ea30a4b41d8a5247fd30f555fe4476e15acd6",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/33.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/33.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:34",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "34.html",
+          "sha": "a3e30723478a629dae8770b4a1afedde0730ca23",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/34.html",
+          "public_url": "https://prostostone.github.io/second-reading/34.html"
+        },
+        "en": {
+          "path": "en/34.html",
+          "sha": "36cacac979bc9cd5a498f43a10ce864b12d9c8f5",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/34.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/34.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:35",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "35.html",
+          "sha": "9508a0b072dc2d1f292dbca2d2900d599a094346",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/35.html",
+          "public_url": "https://prostostone.github.io/second-reading/35.html"
+        },
+        "en": {
+          "path": "en/35.html",
+          "sha": "7ddb33876a6c971d6fe6649bd4f69b17878e8833",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/35.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/35.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:36",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "36.html",
+          "sha": "d873e4c7c2c71e42aa5aedb754fbf945c165d081",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/36.html",
+          "public_url": "https://prostostone.github.io/second-reading/36.html"
+        },
+        "en": {
+          "path": "en/36.html",
+          "sha": "fe3478929d803b1791787b810ebfc12c6c9654f3",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/36.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/36.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:37",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "37.html",
+          "sha": "e92b1a34faadf1b8ac2d22d880fa3d179e4ae0d3",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/37.html",
+          "public_url": "https://prostostone.github.io/second-reading/37.html"
+        },
+        "en": {
+          "path": "en/37.html",
+          "sha": "c91da87ebc2792ee5272773622e18a02580a82e0",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/37.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/37.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:38",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "38.html",
+          "sha": "3c224b1e199296f6b7a3d723ae0eba63a3114b4e",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/38.html",
+          "public_url": "https://prostostone.github.io/second-reading/38.html"
+        },
+        "en": {
+          "path": "en/38.html",
+          "sha": "ab34a3dabe310d4811369b5c37bfafc434865923",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/38.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/38.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:39",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "39.html",
+          "sha": "c0a2279ab3374b5dbb5defc66d902251537d8fdd",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/39.html",
+          "public_url": "https://prostostone.github.io/second-reading/39.html"
+        },
+        "en": {
+          "path": "en/39.html",
+          "sha": "e9c30718bdd3512ab310ce81bba6af3960361699",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/39.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/39.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:40",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "40.html",
+          "sha": "c66ad127327b2889be6fb7b4292689433d96c520",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/40.html",
+          "public_url": "https://prostostone.github.io/second-reading/40.html"
+        },
+        "en": {
+          "path": "en/40.html",
+          "sha": "2f9eb8c0ad303d9feb66cf2fcc0d11c0bd3c94ac",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/40.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/40.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:41",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "41.html",
+          "sha": "e0058e7c1f3cfb6b93a07ea843eca86166d7c8eb",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/41.html",
+          "public_url": "https://prostostone.github.io/second-reading/41.html"
+        },
+        "en": {
+          "path": "en/41.html",
+          "sha": "5740d61bda56bd1e2550cf9dd05b275c464f2081",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/41.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/41.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:42",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "42.html",
+          "sha": "0ae44786eacdc9df5e275209935f114a8ba9ec8f",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/42.html",
+          "public_url": "https://prostostone.github.io/second-reading/42.html"
+        },
+        "en": {
+          "path": "en/42.html",
+          "sha": "6e662966e21de9abe2a6d7792edc20d48d71fe63",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/42.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/42.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:43",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "43.html",
+          "sha": "c2ce38251b0842ebb6aaf1be2fbacfac6fb4e95f",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/43.html",
+          "public_url": "https://prostostone.github.io/second-reading/43.html"
+        },
+        "en": {
+          "path": "en/43.html",
+          "sha": "9c56579a13adf520195dc80e2cc0ce80968b512f",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/43.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/43.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:44",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "44.html",
+          "sha": "fc0de95827a392bcbbc7ee09a09ea2c9fed86f70",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/44.html",
+          "public_url": "https://prostostone.github.io/second-reading/44.html"
+        },
+        "en": {
+          "path": "en/44.html",
+          "sha": "17a5073f3a96eb6469a6da3cad672f204c06e2cb",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/44.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/44.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:45",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "45.html",
+          "sha": "3efd484e60b6f09d42c980f9b0d6b7896be0e0bb",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/45.html",
+          "public_url": "https://prostostone.github.io/second-reading/45.html"
+        },
+        "en": {
+          "path": "en/45.html",
+          "sha": "9b9978bde6d639b473dbcaedef95ae638b73ec43",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/45.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/45.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:46",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "46.html",
+          "sha": "1709ea84795a5485b6cf715b3572639dfee84afd",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/46.html",
+          "public_url": "https://prostostone.github.io/second-reading/46.html"
+        },
+        "en": {
+          "path": "en/46.html",
+          "sha": "628ed975fc0b7f269803f7942a58ea73a4310bd5",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/46.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/46.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:47",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "47.html",
+          "sha": "1402661feaf90bad636fd0ad1384ecdbdb19e1a6",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/47.html",
+          "public_url": "https://prostostone.github.io/second-reading/47.html"
+        },
+        "en": {
+          "path": "en/47.html",
+          "sha": "fd2227f9ccd9827242c30eea3cfbeb99c0a35027",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/47.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/47.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:48",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "48.html",
+          "sha": "67ecad29adb8b535e35855d3cef0790fbbc5cde8",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/48.html",
+          "public_url": "https://prostostone.github.io/second-reading/48.html"
+        },
+        "en": {
+          "path": "en/48.html",
+          "sha": "7d7b01058e98d28caece700f5fad9c7cd720bc8e",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/48.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/48.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:49",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "49.html",
+          "sha": "6660c59926bd237dbbd33c9033c9790becba8246",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/49.html",
+          "public_url": "https://prostostone.github.io/second-reading/49.html"
+        },
+        "en": {
+          "path": "en/49.html",
+          "sha": "8f8d9316b543c2808efb38119edb121725118a8c",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/49.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/49.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:50",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "50.html",
+          "sha": "34bf15ca07de2fbba20e0f282adb3ddb1b289943",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/50.html",
+          "public_url": "https://prostostone.github.io/second-reading/50.html"
+        },
+        "en": {
+          "path": "en/50.html",
+          "sha": "968875a1cb1875763a3aeecb8eeccb9a0c9c9824",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/50.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/50.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "second-reading:51",
+      "project": "second-reading",
+      "kind": "episode",
+      "editions": {
+        "ru": {
+          "path": "51.html",
+          "sha": "16d7ccf6c32405a60027deb279317a96f51a8fec",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/51.html",
+          "public_url": "https://prostostone.github.io/second-reading/51.html"
+        },
+        "en": {
+          "path": "en/51.html",
+          "sha": "a12425b03816be6a5ef8f80c5343f3d46945d9d5",
+          "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/51.html",
+          "public_url": "https://prostostone.github.io/second-reading/en/51.html"
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "yavlenie:about",
+      "project": "yavlenie",
+      "kind": "content",
+      "editions": {
+        "ru": {
+          "path": "content/about.md",
+          "sha": "a4c1783c0545c11b7b7be589e9351fa8653de21c",
+          "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/about.md",
+          "public_url": null
+        },
+        "en": {
+          "path": "content/en/about.md",
+          "sha": "63de51d2119dbda17d9d5fe142580feae4ce5730",
+          "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/about.md",
+          "public_url": null
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "yavlenie:advaita-monophenomenalism",
+      "project": "yavlenie",
+      "kind": "content",
+      "editions": {
+        "ru": {
+          "path": "content/advaita-monophenomenalism.md",
+          "sha": "a95de9d07f1a16b63461b60bb53b98d9e39c24fe",
+          "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/advaita-monophenomenalism.md",
+          "public_url": null
+        },
+        "en": {
+          "path": "content/en/advaita-monophenomenalism.md",
+          "sha": "184faf3856bac03417ffae1cfadefc4e9f6b129e",
+          "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/advaita-monophenomenalism.md",
+          "public_url": null
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "yavlenie:after-ubermensch",
+      "project": "yavlenie",
+      "kind": "content",
+      "editions": {
+        "ru": {
+          "path": "content/after-ubermensch.md",
+          "sha": "1d6835d5b5394738dabf284f602f938438a8e035",
+          "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/after-ubermensch.md",
+          "public_url": null
+        },
+        "en": {
+          "path": "content/en/after-ubermensch.md",
+          "sha": "8c7f34c80cceca15f8946fda21233cc2109577de",
+          "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/after-ubermensch.md",
+          "public_url": null
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "yavlenie:bol-ne-vydumka",
+      "project": "yavlenie",
+      "kind": "content",
+      "editions": {
+        "ru": {
+          "path": "content/bol-ne-vydumka.md",
+          "sha": "758fc92cf5dd3386861bbcb61954111823711933",
+          "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/bol-ne-vydumka.md",
+          "public_url": null
+        },
+        "en": {
+          "path": "content/en/bol-ne-vydumka.md",
+          "sha": "8feeb27959fa5c8bb6933591a7c7f311d4c23e81",
+          "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/bol-ne-vydumka.md",
+          "public_url": null
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "yavlenie:buddhism-monophenomenalism",
+      "project": "yavlenie",
+      "kind": "content",
+      "editions": {
+        "ru": {
+          "path": "content/buddhism-monophenomenalism.md",
+          "sha": "e408ca98e40218a588e1883d3cff7a59fb8ba8f3",
+          "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/buddhism-monophenomenalism.md",
+          "public_url": null
+        },
+        "en": {
+          "path": "content/en/buddhism-monophenomenalism.md",
+          "sha": "2b091497cda7e6fe211a4f5eddf6f2548e7a3a26",
+          "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/buddhism-monophenomenalism.md",
+          "public_url": null
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "yavlenie:daoism-monophenomenalism",
+      "project": "yavlenie",
+      "kind": "content",
+      "editions": {
+        "ru": {
+          "path": "content/daoism-monophenomenalism.md",
+          "sha": "6a5935f5e250fbbbc2d94870f0deb03e1424da41",
+          "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/daoism-monophenomenalism.md",
+          "public_url": null
+        },
+        "en": {
+          "path": "content/en/daoism-monophenomenalism.md",
+          "sha": "95c8e0225dcf6d0b2ae9ebc3eb9f5c0ce7098952",
+          "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/daoism-monophenomenalism.md",
+          "public_url": null
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "yavlenie:fear",
+      "project": "yavlenie",
+      "kind": "content",
+      "editions": {
+        "en": {
+          "path": "content/en/fear.md",
+          "sha": "5f98be3ad7ea8b93c4e7301cae58717128ea75f0",
+          "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/fear.md",
+          "public_url": null
+        },
+        "ru": {
+          "path": "content/fear.md",
+          "sha": "b8068386261f84162f7b01d5b170adf1bf6462ef",
+          "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/fear.md",
+          "public_url": null
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "yavlenie:freedom",
+      "project": "yavlenie",
+      "kind": "content",
+      "editions": {
+        "en": {
+          "path": "content/en/freedom.md",
+          "sha": "8ee793189eddbd9e33192adc3a8fe8ca93e5a641",
+          "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/freedom.md",
+          "public_url": null
+        },
+        "ru": {
+          "path": "content/freedom.md",
+          "sha": "fdc1149219d67a7d49d6b6a40548e12314ccee68",
+          "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/freedom.md",
+          "public_url": null
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "yavlenie:glossary",
+      "project": "yavlenie",
+      "kind": "content",
+      "editions": {
+        "en": {
+          "path": "content/en/glossary.md",
+          "sha": "09788e3ea5a1c59a2a35448d84d6804bf70c2216",
+          "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/glossary.md",
+          "public_url": null
+        },
+        "ru": {
+          "path": "content/glossary.md",
+          "sha": "3c96a928e21810569ce36ece2065c6ff4165ed84",
+          "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/glossary.md",
+          "public_url": null
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "yavlenie:gradient",
+      "project": "yavlenie",
+      "kind": "content",
+      "editions": {
+        "en": {
+          "path": "content/en/gradient.md",
+          "sha": "0f3e014f5d8e20db51236c62069706a72a53fb25",
+          "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/gradient.md",
+          "public_url": null
+        },
+        "ru": {
+          "path": "content/gradient.md",
+          "sha": "37e1a71ad1feff33534755986a7f8face465a2ca",
+          "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/gradient.md",
+          "public_url": null
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "yavlenie:mistakes",
+      "project": "yavlenie",
+      "kind": "content",
+      "editions": {
+        "en": {
+          "path": "content/en/mistakes.md",
+          "sha": "b5fe740eb53069ff5998a129437d38b5d4ec64b5",
+          "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/mistakes.md",
+          "public_url": null
+        },
+        "ru": {
+          "path": "content/mistakes.md",
+          "sha": "5fcdebbd891362cfb0b3010121126ae3a8f352fc",
+          "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/mistakes.md",
+          "public_url": null
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "yavlenie:monophenomenalism-boundaries",
+      "project": "yavlenie",
+      "kind": "content",
+      "editions": {
+        "en": {
+          "path": "content/en/monophenomenalism-boundaries.md",
+          "sha": "d6f7d38065b63b94add8b448c8cf73edda673e7c",
+          "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/monophenomenalism-boundaries.md",
+          "public_url": null
+        },
+        "ru": {
+          "path": "content/monophenomenalism-boundaries.md",
+          "sha": "953828732909b34d6630a6512a6b25373ccf6b29",
+          "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/monophenomenalism-boundaries.md",
+          "public_url": null
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "yavlenie:nihilism-without-verdict",
+      "project": "yavlenie",
+      "kind": "content",
+      "editions": {
+        "en": {
+          "path": "content/en/nihilism-without-verdict.md",
+          "sha": "d78966c5fd96bd281c72d07092bfeaa6fb275834",
+          "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/nihilism-without-verdict.md",
+          "public_url": null
+        },
+        "ru": {
+          "path": "content/nihilism-without-verdict.md",
+          "sha": "b365937e3eca42eafea259dc0730574f523c40ac",
+          "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/nihilism-without-verdict.md",
+          "public_url": null
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "yavlenie:odno-ne-znachit-odinakovo",
+      "project": "yavlenie",
+      "kind": "content",
+      "editions": {
+        "en": {
+          "path": "content/en/odno-ne-znachit-odinakovo.md",
+          "sha": "5a39b23bd38bdaf5180e4d95a148a5c6661df54e",
+          "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/odno-ne-znachit-odinakovo.md",
+          "public_url": null
+        },
+        "ru": {
+          "path": "content/odno-ne-znachit-odinakovo.md",
+          "sha": "6c006d0c28da26610ec3b597b11e9b4f66a25d86",
+          "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/odno-ne-znachit-odinakovo.md",
+          "public_url": null
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "yavlenie:start",
+      "project": "yavlenie",
+      "kind": "content",
+      "editions": {
+        "en": {
+          "path": "content/en/start.md",
+          "sha": "a1685917ef54c0fb8a530937df793eaa1c4f18e9",
+          "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/start.md",
+          "public_url": null
+        },
+        "ru": {
+          "path": "content/start.md",
+          "sha": "7fae6c27c19e8ddf699315058faa81c48f4097e2",
+          "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/start.md",
+          "public_url": null
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "yavlenie:weightlessness",
+      "project": "yavlenie",
+      "kind": "content",
+      "editions": {
+        "en": {
+          "path": "content/en/weightlessness.md",
+          "sha": "50057337439e628c2f8dd201413b9930d19abf34",
+          "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/weightlessness.md",
+          "public_url": null
+        },
+        "ru": {
+          "path": "content/weightlessness.md",
+          "sha": "94b1861d4e073707ad6e70fe57f089b520280cfa",
+          "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/weightlessness.md",
+          "public_url": null
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "yavlenie:ya-mir-drugie",
+      "project": "yavlenie",
+      "kind": "content",
+      "editions": {
+        "en": {
+          "path": "content/en/ya-mir-drugie.md",
+          "sha": "d7aea1ed9543abc018d70b15139707effd66df06",
+          "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/ya-mir-drugie.md",
+          "public_url": null
+        },
+        "ru": {
+          "path": "content/ya-mir-drugie.md",
+          "sha": "6fe3cd7d70a201b6e1e7ea8b9574b49f7de5b562",
+          "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/ya-mir-drugie.md",
+          "public_url": null
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "yavlenie:ya-ne-nuzhno-ustranyat",
+      "project": "yavlenie",
+      "kind": "content",
+      "editions": {
+        "en": {
+          "path": "content/en/ya-ne-nuzhno-ustranyat.md",
+          "sha": "0888981d7e096e459f82d691ee2d8574e526699c",
+          "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/ya-ne-nuzhno-ustranyat.md",
+          "public_url": null
+        },
+        "ru": {
+          "path": "content/ya-ne-nuzhno-ustranyat.md",
+          "sha": "622904da37ce6395c2caf868162f4a7a7ba7f588",
+          "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/ya-ne-nuzhno-ustranyat.md",
+          "public_url": null
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "yavlenie:yavlenie-chto-znachit-eto-slovo",
+      "project": "yavlenie",
+      "kind": "content",
+      "editions": {
+        "en": {
+          "path": "content/en/yavlenie-chto-znachit-eto-slovo.md",
+          "sha": "75120195a71aeda34b052c6251d1477ee67ed6ff",
+          "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/yavlenie-chto-znachit-eto-slovo.md",
+          "public_url": null
+        },
+        "ru": {
+          "path": "content/yavlenie-chto-znachit-eto-slovo.md",
+          "sha": "41150bc1548a20759025e06063baa351bbaa05c8",
+          "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/yavlenie-chto-znachit-eto-slovo.md",
+          "public_url": null
+        }
+      },
+      "missing_languages": []
+    },
+    {
+      "id": "yavlenie:zen-monophenomenalism",
+      "project": "yavlenie",
+      "kind": "content",
+      "editions": {
+        "en": {
+          "path": "content/en/zen-monophenomenalism.md",
+          "sha": "1142d4b5721cb4dd775d150941f2b75f62d4f0a6",
+          "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/zen-monophenomenalism.md",
+          "public_url": null
+        },
+        "ru": {
+          "path": "content/zen-monophenomenalism.md",
+          "sha": "ed83f18306ce9cd2b6e72cbc00ac063b39a0a17b",
+          "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/zen-monophenomenalism.md",
+          "public_url": null
+        }
+      },
+      "missing_languages": []
+    }
+  ]
+}
