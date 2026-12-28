@@ -20,6 +20,8 @@ https://prostostone.github.io/Monophenomenalism/working_map_en-1.html
 https://prostostone.github.io/workspace/
 https://github.com/ProstoStone/workspace
 
+## ЭС — экосистема / ecosystem
+
 ## КК / CC — Каталог критики / Criticism Catalog
 https://github.com/ProstoStone/objections
 https://prostostone.github.io/mapobjections/
@@ -48,4 +50,4 @@ https://prostostone.github.io/
 Термины / Terms: https://prostostone.github.io/Monophenomenalism/model_ru.txt
 https://prostostone.github.io/Monophenomenalism/model_en.txt
 
-MPh and MoP distinguish Monophenomenalism and Model of the Phenomenon. MP is not used as an abbreviation. Однобуквенные сокращения запрещены. Сокращения образуются из двух и более слов; МФ / MPh — исключение для составного слова. Название «Явление» / Phenomenon пишется полностью. / Single-letter abbreviations are prohibited. Abbreviations are formed from two or more words; МФ / MPh is an exception for a compound word. Write «Явление» / Phenomenon in full.
+MPh and MoP distinguish Monophenomenalism and Model of the Phenomenon. MP is not used as an abbreviation. Однобуквенные сокращения запрещены. Сокращения образуются из двух и более слов; МФ / MPh и ЭС — исключения. Название «Явление» / Phenomenon пишется полностью. / Single-letter abbreviations are prohibited. Abbreviations are formed from two or more words; МФ / MPh and ЭС are exceptions. Write «Явление» / Phenomenon in full.
