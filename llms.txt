@@ -15,3 +15,7 @@
 - [Consolidated documentation](https://prostostone.github.io/workspace/llms-full.txt)
 
 Individual guides and registries are preferred for targeted tasks; the consolidated document is optional. Inventory and publication statuses do not establish content or version parity.
+
+- [Author and publications (RU)](https://prostostone.github.io/workspace/docs/ru/author.md)
+- [Author and publications (EN)](https://prostostone.github.io/workspace/docs/en/author.md)
+- [Canonical publication records and DOI](https://prostostone.github.io/Monophenomenalism/corpus.json)
