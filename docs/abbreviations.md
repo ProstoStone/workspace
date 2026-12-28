@@ -24,8 +24,9 @@ https://github.com/ProstoStone/workspace
 
 ## КК / CC — Каталог критики / Criticism Catalog
 https://github.com/ProstoStone/objections
-https://prostostone.github.io/mapobjections/
-Публичное представление — карта возражений; содержимое отдельного репозитория требует проверки. / Public presentation: Map of Objections; separate repository contents require verification.
+https://prostostone.github.io/objections/
+https://prostostone.github.io/objections/en/
+
 
 ## ОД / ET — Обычное дело / Everyday Things
 https://prostostone.github.io/Justresearch/
@@ -34,9 +35,11 @@ https://prostostone.github.io/Justresearch/
 https://prostostone.github.io/second-reading/
 
 ## КС / SM — Карта смыслов / Semantic Map
+Карта С — карта смысла / Map S — Semantic Map.
 https://prostostone.github.io/map/
 
 ## КВ / MO — Карта возражений / Map of Objections
+Карта К — карта критики / Map C — Criticism Map.
 https://prostostone.github.io/mapobjections/
 
 
