@@ -1,0 +1,36 @@
+# Устройство реестров / Registry architecture
+
+## RU
+
+Назначение: дать разработчику и ИИ готовый перечень известных файлов и зависимостей перед изменением произведения. Это инструмент планирования, не автоматическая замена текстов.
+
+Источники и файлы:
+- registry/repositories.json — зарегистрированные проекты и их адреса.
+- registry/works.json — редактируемый смысловой реестр: идентификатор работы, язык, формат, роль, URL, путь, действие и связанные проекты. Начальные записи получены из projects/catalog.json главного сайта.
+- scripts/inventory.py — сканирует публичные репозитории ProstoStone, их основные ветки и деревья файлов. Новые проекты отмечает pending_review.
+- registry/files.json — генерируемый инвентарь; SHA, путь, ветка, размер, GitHub URL. Публичный URL не выводится автоматически из пути.
+- registry/inventory-changes.json — изменения относительно предыдущего успешного снимка.
+- scripts/reconcile.py — сопоставляет repository + path из works.json с files.json.
+- registry/work-update-plans.json — генерируемые планы по произведениям, включая найденные и отсутствующие пути.
+- .github/workflows/inventory.yml — ручной и ежечасный запуск сканера и сверки; публикация результатов коммитом.
+
+Порядок работы при обновлении МЯ: открыть work-update-plans.json, выбрать id model, проверить дату инвентаря и все inventory_status. found означает только существование пути, не совпадение версии. not_found требует исследования, не удаления записи. Проверить оригиналы, язык, версию и содержимое. Выполнить replace для оригиналов, rebuild_or_replace для представлений, verify_and_sync для читательских копий; review_not_replace для связанных проектов. Не изменять независимые исследования автоматически. После изменений обновить works.json и запустить сверку. Проверить опубликованные страницы и содержание.
+
+При добавлении нового представления внести запись в works.json. При добавлении нового проекта подтвердить его назначение в repositories.json. Не редактировать генерируемые JSON вручную. Для ручного запуска открыть https://github.com/ProstoStone/workspace/actions и выбрать Refresh ecosystem inventory / Run workflow. При сбое проверить журнал запуска; не считать старый снимок актуальным. Расписание приблизительное. Первый запуск ещё не подтверждён. Полнота смысловых связей и публичные URL требуют отдельной проверки.
+
+## EN
+
+Purpose: provide developers and AI with known files and dependencies before changing a work. This is a planning tool, not an automatic text replacement mechanism.
+
+- registry/repositories.json — registered projects.
+- registry/works.json — editable semantic registry: stable work ID, language, format, role, URL, path, action and related projects. Initially derived from the root projects/catalog.json.
+- scripts/inventory.py — scans public ProstoStone repositories, default branches and file trees; new projects are pending_review.
+- registry/files.json — generated inventory: SHA, path, branch, size and GitHub URL; public URLs are not inferred.
+- registry/inventory-changes.json — changes since the previous successful snapshot.
+- scripts/reconcile.py — matches repository + path from works.json against files.json.
+- registry/work-update-plans.json — generated plans with found and missing paths.
+- .github/workflows/inventory.yml — hourly and manual scan and reconciliation, publishing results by commit.
+
+To update MoP, select model in work-update-plans.json. Check inventory date and statuses. found confirms path existence only, not version parity; investigate not_found rather than deleting records. Verify language, version and content. Follow replace for originals, rebuild_or_replace for renditions, verify_and_sync for reading copies and review_not_replace for related projects. Never automatically rewrite independent research. Update works.json, rerun reconciliation and verify published pages and content.
+
+Register new representations in works.json and confirm new project scope in repositories.json. Do not edit generated JSON manually. Run Refresh ecosystem inventory manually from https://github.com/ProstoStone/workspace/actions. On failure inspect logs and treat old snapshots as stale. Scheduling is approximate. First execution is not yet confirmed; semantic coverage and public URLs need separate verification.
