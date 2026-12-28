@@ -48,16 +48,37 @@ class Page(HTMLParser):
             self.refs.extend(styles(text))
 
 
-# Only explicit URL fields from the published search data schemas.
+# Only explicit URL fields and the exact criticism ID-to-link mapping from search.
 SEARCH_FILES = {
     '/search/data/ru.json', '/search/data/en.json', '/search/data/extra.json',
     '/search/data/supplement-ru.json', '/search/data/supplement-en.json',
 }
+CRITICISM_TARGETS = {
+    '/search/data/criticism-ru.json': '/objections/',
+    '/search/data/criticism-en.json': '/objections/en/',
+}
+SEARCH_FILES.update(CRITICISM_TARGETS)
 LIBRARY_BASE = 'https://prostostone.github.io/Monophenomenalism/'
 
 
 def search_refs(path, text):
     data = json.loads(text)
+    if path in CRITICISM_TARGETS:
+        # criticism.mjs builds result URLs from a three-digit ID, not text fields.
+        if not isinstance(data, list):
+            raise ValueError('Unexpected criticism index schema')
+        seen = set()
+        for row in data:
+            if (not isinstance(row, list) or len(row) not in (4, 5)
+                    or not isinstance(row[0], str) or not re.fullmatch(r'[0-9]{3}', row[0])
+                    or row[0] == '000' or row[0] in seen
+                    or not all(isinstance(value, str) for value in row[1:3])
+                    or not all(isinstance(value, list) and all(isinstance(item, str) for item in value)
+                               for value in row[3:])):
+                raise ValueError('Unexpected criticism index row')
+            seen.add(row[0])
+            yield CRITICISM_TARGETS[path] + '#cr-' + row[0]
+        return
     if path.endswith('/extra.json'):
         groups = ((data[lang], 1) for lang in ('ru', 'en'))
     elif '/supplement-' in path:
@@ -89,7 +110,8 @@ def links(path, text):
             continue
         url = urlsplit(urljoin(base, ref))
         if url.hostname == 'prostostone.github.io':
-            if path in SEARCH_FILES and '/supplement-' not in path and not url.path.startswith('/Monophenomenalism/'):
+            if (path in SEARCH_FILES and path not in CRITICISM_TARGETS and '/supplement-' not in path
+                    and not url.path.startswith('/Monophenomenalism/')):
                 continue
             target = unquote(url.path)
             result.add(target + 'index.html' if target.endswith('/') else target)

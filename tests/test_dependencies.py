@@ -40,6 +40,26 @@ class SearchDependencyTests(unittest.TestCase):
         self.assertEqual(links('/search/data/supplement-en.json', json.dumps(data)),
                          ['/Justresearch/en/01.html', '/yavlenie/en/start/index.html'])
 
+    def test_criticism_indexes_map_ids_to_their_language_catalogue(self):
+        rows = [
+            ['001', 'A title', 'keywords', ['https://ignore.example/'], ['text']],
+            ['002', 'Other title', 'keywords', ['not-a-link.html'], []],
+        ]
+        for lang, target in (('ru', '/objections/index.html'), ('en', '/objections/en/index.html')):
+            index = '/search/data/criticism-' + lang + '.json'
+            self.assertIn(index, SEARCH_FILES)
+            self.assertEqual(links(index, json.dumps(rows)), [target])
+            self.assertEqual(links(index, '[]'), [])
+
+    def test_criticism_index_rejects_unexpected_schema(self):
+        index = '/search/data/criticism-ru.json'
+        row = ['001', 'title', 'keywords', []]
+        for data in ({'docs': [row]}, [['001']], [[1, 'title', 'keywords', []]],
+                     [['001/path', 'title', 'keywords', []]], [row, row],
+                     [['001', 'title', 'keywords', 'not an array']]):
+            with self.subTest(data=data), self.assertRaises(ValueError):
+                links(index, json.dumps(data))
+
     def test_notes_and_query_fixtures_are_not_index_sources(self):
         self.assertNotIn('/search/data/notes.json', SEARCH_FILES)
         self.assertNotIn('/search/tests/query-cases.json', SEARCH_FILES)
@@ -85,6 +105,17 @@ class SnapshotTests(unittest.TestCase):
         with patch('scripts.dependencies.urlopen', return_value=io.BytesIO(b'wrong')):
             with self.assertRaisesRegex(RuntimeError, 'Incomplete dependency scan'):
                 scan(self.files)
+        self.assertEqual(self.out.read_bytes(), before)
+
+    def test_malformed_criticism_index_keeps_previous_snapshot(self):
+        before = self.out.read_bytes()
+        raw = b'[["not-an-id", "title", "keywords", []]]'
+        sha = hashlib.sha1(b'blob %d\\0' % len(raw) + raw).hexdigest()
+        file = {'repository': 'ProstoStone/prostostone.github.io', 'branch': 'main',
+                'path': 'search/data/criticism-ru.json', 'sha': sha}
+        with patch('scripts.dependencies.urlopen', return_value=io.BytesIO(raw)):
+            with self.assertRaisesRegex(RuntimeError, 'Incomplete dependency scan'):
+                scan([file])
         self.assertEqual(self.out.read_bytes(), before)
 
     def test_successful_retry_replaces_edges_and_deletions_are_removed(self):
