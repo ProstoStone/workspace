@@ -3448,7 +3448,7 @@
   "refs": []
  },
  "/Monophenomenalism/index.html": {
-  "sha": "96b820c8e17551389299e894310ac9aa619bb159",
+  "sha": "1f8c4813e5bf0533216e22a516de397c9d8f6993",
   "refs": [
    "/Monophenomenalism/Model of the Phenomenon. English Translation. Draft v2.pdf",
    "/Monophenomenalism/Monophenomenalism. English Translation. Draft v1.pdf",
@@ -3456,6 +3456,7 @@
    "/Monophenomenalism/model-1.html",
    "/Monophenomenalism/model.pdf",
    "/Monophenomenalism/model_en-1.html",
+   "/Monophenomenalism/model_en-2.html",
    "/Monophenomenalism/model_en.txt",
    "/Monophenomenalism/model_full.txt",
    "/Monophenomenalism/model_ru.txt",
@@ -4234,24 +4235,43 @@
   "refs": []
  },
  "/mapobjections/catalog.js": {
-  "sha": "e6245f4cef7b9dd32c98cafb81ec952ae5fea97c",
+  "sha": "5ed47f8ac4c999ba811ffa39e762d9e5cf3031d5",
   "refs": []
  },
+ "/mapobjections/en/catalog.js": {
+  "sha": "cf973fc156c31787529e043228f53b06a6e6dff2",
+  "refs": []
+ },
+ "/mapobjections/en/index.html": {
+  "sha": "cc27839aff811a4f7574ef45315cf29de3835e2b",
+  "refs": [
+   "/mapobjections/assets/sky.webp",
+   "/mapobjections/en/catalog.js",
+   "/mapobjections/index.html",
+   "/mapobjections/map.js",
+   "/mapobjections/style.css",
+   "/objections/en/index.html",
+   "/objections/index.html"
+  ]
+ },
  "/mapobjections/index.html": {
-  "sha": "31651d872e7a286a7d239df811789f042542f127",
+  "sha": "b8b4e83b47a7f2b399a44202ed5c9bac35d5de3c",
   "refs": [
    "/mapobjections/assets/sky.webp",
    "/mapobjections/catalog.js",
+   "/mapobjections/en/index.html",
    "/mapobjections/map.js",
-   "/mapobjections/style.css"
+   "/mapobjections/style.css",
+   "/objections/en/index.html",
+   "/objections/index.html"
   ]
  },
  "/mapobjections/map.js": {
-  "sha": "36386de50c14c3435cb8a7acd3bd617a35e44aa0",
+  "sha": "d4b7300bf54da48720df72136375b681413676ea",
   "refs": []
  },
  "/mapobjections/style.css": {
-  "sha": "649bde452c67cb5673767fbf9e2bb70776284b22",
+  "sha": "6add1d6c85326327b36f6e4a9e313d9e7b4bd0da",
   "refs": [
    "/mapobjections/assets/bold.woff",
    "/mapobjections/assets/book.woff"
@@ -4424,13 +4444,35 @@
   ]
  },
  "/search/app.mjs": {
-  "sha": "b9d7e080d7e02cbbf3f7fe48e43b3a59a23ae83b",
+  "sha": "3322c4d8bc0d73a2d25dd75263d62b3f7e73c08e",
   "refs": [
+   "/search/criticism.mjs",
+   "/search/data/criticism-en.json",
+   "/search/data/criticism-ru.json",
    "/search/data/supplement-en.json",
    "/search/data/supplement-ru.json",
    "/search/mount.mjs",
    "/search/reader-query.mjs",
    "/search/supplement.mjs"
+  ]
+ },
+ "/search/criticism.mjs": {
+  "sha": "068887e5afb9fd839925dfad303eb437026d6820",
+  "refs": [
+   "/search/normalize.mjs",
+   "/search/supplement.mjs"
+  ]
+ },
+ "/search/data/criticism-en.json": {
+  "sha": "51fb0424e4dc875c4610efb2b884c5a5f7eeca1c",
+  "refs": [
+   "/objections/en/index.html"
+  ]
+ },
+ "/search/data/criticism-ru.json": {
+  "sha": "9e8ea2702142251def160719d8642f12eb0e961e",
+  "refs": [
+   "/objections/index.html"
   ]
  },
  "/search/data/en.json": {
@@ -4748,7 +4790,7 @@
   "refs": []
  },
  "/search/index.html": {
-  "sha": "1393c84000facc51014865c707c252522000820b",
+  "sha": "2c34b6b496cc328b26fd73799983fcc55dc17448",
   "refs": [
    "/Monophenomenalism/texts.html",
    "/search/app.mjs",
@@ -4760,7 +4802,7 @@
   ]
  },
  "/search/mount.mjs": {
-  "sha": "1aa4f06a28876516cb9dcfabe9c49bbb4fc804c9",
+  "sha": "b46718ed7f2adbb9dd4730bfe10d42e4b5beb9a9",
   "refs": [
    "/search/data/en.json",
    "/search/data/ru.json",
@@ -4781,7 +4823,7 @@
   ]
  },
  "/search/projects.mjs": {
-  "sha": "e5ac12e48b12a9367f60e558437b294a27d2570a",
+  "sha": "0efd0980d9f8649805b51d200aa11047941b4771",
   "refs": [
    "/search/data/project-catalog.mjs"
   ]
@@ -12126,11 +12168,14 @@
   "refs": []
  },
  "/workspace/index.html": {
-  "sha": "87472e72efc475fb96db0f1f8b553e2dde33240f",
+  "sha": "1c7c7b40eaa9debb28413189917c2b1285d56274",
   "refs": [
    "/index.html",
    "/portal-return.js",
+   "/workspace/docs/en/start.md",
+   "/workspace/docs/ru/start.md",
    "/workspace/favicon.svg",
+   "/workspace/llms.txt",
    "/workspace/registry-ui.js"
   ]
  },
