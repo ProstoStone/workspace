@@ -57,6 +57,12 @@ CRITICISM_TARGETS = {
     '/search/data/criticism-ru.json': '/objections/',
     '/search/data/criticism-en.json': '/objections/en/',
 }
+CRITICISM_MAP_TARGETS = {
+    '/search/data/criticism-ru.json': '/mapobjections/',
+    '/search/data/criticism-en.json': '/mapobjections/en/',
+}
+# Invalidate cached records made before the six-field index supported map URLs.
+CRITICISM_PARSER_VERSION = 1
 SEARCH_FILES.update(CRITICISM_TARGETS)
 LIBRARY_BASE = 'https://prostostone.github.io/Monophenomenalism/'
 MAP_CATALOGUE_TARGETS = {
@@ -75,15 +81,20 @@ def search_refs(path, text):
             raise ValueError('Unexpected criticism index schema')
         seen = set()
         for row in data:
-            if (not isinstance(row, list) or len(row) not in (4, 5)
+            if (not isinstance(row, list) or len(row) not in (4, 5, 6)
                     or not isinstance(row[0], str) or not re.fullmatch(r'[0-9]{3}', row[0])
                     or row[0] == '000' or row[0] in seen
                     or not all(isinstance(value, str) for value in row[1:3])
                     or not all(isinstance(value, list) and all(isinstance(item, str) for item in value)
-                               for value in row[3:])):
+                               for value in row[3:])
+                    or (len(row) == 6 and len(row[5]) != 2)):
                 raise ValueError('Unexpected criticism index row')
             seen.add(row[0])
-            yield CRITICISM_TARGETS[path] + '#cr-' + row[0]
+            if len(row) == 6:
+                yield CRITICISM_TARGETS[path] + '#list/cr-' + row[0]
+                yield CRITICISM_MAP_TARGETS[path] + '#read-CR-' + row[0]
+            else:
+                yield CRITICISM_TARGETS[path] + '#cr-' + row[0]
         return
     if path.endswith('/extra.json'):
         groups = ((data[lang], 1) for lang in ('ru', 'en'))
@@ -180,7 +191,8 @@ def scan(files):
         f = paths[path]
         sha = f['sha']
         cached = old.get(path, {})
-        parser_version = MAP_CATALOGUE_PARSER_VERSION if path in MAP_CATALOGUE_TARGETS else None
+        parser_version = (MAP_CATALOGUE_PARSER_VERSION if path in MAP_CATALOGUE_TARGETS
+                          else CRITICISM_PARSER_VERSION if path in CRITICISM_TARGETS else None)
         if cached.get('sha') == sha and cached.get('parser_version') == parser_version:
             return path, cached
         url = 'https://raw.githubusercontent.com/{}/{}/{}'.format(
