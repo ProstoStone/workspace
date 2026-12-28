@@ -47,10 +47,10 @@
     },
     {
       "name": "objections",
-      "ru": "Каталог возражений",
-      "en": "Objections catalog",
+      "ru": "Каталог критики",
+      "en": "Catalog of Criticism",
       "repository": "https://github.com/ProstoStone/objections",
-      "website": null
+      "website": "https://prostostone.github.io/objections/"
     },
     {
       "name": "mapobjections",

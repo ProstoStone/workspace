@@ -6,7 +6,7 @@ on:
       - 'scripts/**'
       - 'docs/**'
       - 'AGENTS.md'
-      - 'tests/test_reconcile.py'
+      - 'tests/**'
       - 'registry/works.json'
       - 'registry/repositories.json'
       - '.github/workflows/inventory.yml'
@@ -30,8 +30,8 @@ jobs:
       - name: Check registered public links
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         run: python scripts/check_links.py
-      - name: Test generated representations
-        run: python -m unittest discover -s tests -p 'test_reconcile.py'
+      - name: Test registry checks
+        run: python -m unittest discover -s tests -p 'test_*.py'
       - name: Generate and publish current snapshot
         run: |
           git config user.name "github-actions[bot]"

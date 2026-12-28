@@ -48,9 +48,35 @@ class Page(HTMLParser):
             self.refs.extend(styles(text))
 
 
+# Only explicit URL fields from the published search data schemas.
+SEARCH_FILES = {
+    '/search/data/ru.json', '/search/data/en.json', '/search/data/extra.json',
+    '/search/data/supplement-ru.json', '/search/data/supplement-en.json',
+}
+LIBRARY_BASE = 'https://prostostone.github.io/Monophenomenalism/'
+
+
+def search_refs(path, text):
+    data = json.loads(text)
+    if path.endswith('/extra.json'):
+        groups = ((data[lang], 1) for lang in ('ru', 'en'))
+    elif '/supplement-' in path:
+        groups = ((data['docs'], 2),)
+    else:
+        groups = ((data['sections'], 2), (data['faq'], 1))
+    for rows, column in groups:
+        for row in rows:
+            ref = row[column]
+            if isinstance(ref, str):
+                yield ref
+
+
 def links(path, text):
     base = 'https://prostostone.github.io' + path
-    if path.endswith('.html'):
+    if path in SEARCH_FILES:
+        base = 'https://prostostone.github.io/' if '/supplement-' in path else LIBRARY_BASE
+        refs = search_refs(path, text)
+    elif path.endswith('.html'):
         page = Page()
         page.feed(text)
         base = urljoin(base, page.base)
@@ -63,6 +89,8 @@ def links(path, text):
             continue
         url = urlsplit(urljoin(base, ref))
         if url.hostname == 'prostostone.github.io':
+            if path in SEARCH_FILES and '/supplement-' not in path and not url.path.startswith('/Monophenomenalism/'):
+                continue
             target = unquote(url.path)
             result.add(target + 'index.html' if target.endswith('/') else target)
     return sorted(result - {path})
@@ -92,7 +120,7 @@ def scan(files):
             print('::warning::Static references unavailable', path, type(err).__name__)
             return path, None
 
-    sources = sorted(p for p in paths if p.endswith(('.html','.js','.mjs','.css'))
+    sources = sorted(p for p in paths if (p in SEARCH_FILES or p.endswith(('.html','.js','.mjs','.css')))
                      and '/tests/' not in p and '/templates/' not in p)
     with ThreadPoolExecutor(max_workers=6) as pool:
         records = dict(pool.map(read, sources))
