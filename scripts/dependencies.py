@@ -59,6 +59,12 @@ CRITICISM_TARGETS = {
 }
 SEARCH_FILES.update(CRITICISM_TARGETS)
 LIBRARY_BASE = 'https://prostostone.github.io/Monophenomenalism/'
+MAP_CATALOGUE_TARGETS = {
+    '/mapobjections/catalog.js': '/objections/',
+    '/mapobjections/en/catalog.js': '/objections/en/',
+}
+# Invalidate the previous generic-JS cache for these two files only.
+MAP_CATALOGUE_PARSER_VERSION = 1
 
 
 def search_refs(path, text):
@@ -92,11 +98,56 @@ def search_refs(path, text):
                 yield ref
 
 
+def map_catalogue_refs(path, text):
+    # The published catalogue is two JSON literals assigned in JavaScript.
+    # Parse those literals only; never execute the script or scrape prose for URLs.
+    decoder = json.JSONDecoder()
+    match = re.match(r'\s*const\s+mapCatalogue\s*=\s*', text)
+    if not match:
+        raise ValueError('Unexpected map catalogue declaration')
+    catalogue, end = decoder.raw_decode(text, match.end())
+    match = re.match(r'\s*;\s*mapCatalogue\.items\s*=\s*', text[end:])
+    if not match:
+        raise ValueError('Unexpected map catalogue items declaration')
+    items, end = decoder.raw_decode(text, end + match.end())
+    if not re.fullmatch(r'\s*;\s*', text[end:]):
+        raise ValueError('Unexpected map catalogue suffix')
+
+    if (not isinstance(catalogue, dict) or not isinstance(catalogue.get('sources'), list)
+            or not catalogue['sources'] or not isinstance(items, list) or not items):
+        raise ValueError('Unexpected map catalogue schema')
+    for row in catalogue['sources']:
+        if (not isinstance(row, list) or len(row) != 3
+                or not all(isinstance(value, str) for value in row)):
+            raise ValueError('Unexpected map catalogue source')
+        url = urlsplit(row[1])
+        if url.scheme not in ('http', 'https') or not url.netloc:
+            raise ValueError('Unexpected map catalogue reader URL')
+        # row[2] is a pinned external source, not a local file dependency.
+        yield row[1]
+
+    seen = set()
+    for item in items:
+        if not isinstance(item, dict):
+            raise ValueError('Unexpected map catalogue item')
+        ident = item.get('id')
+        if type(ident) is not int or ident <= 0 or ident in seen:
+            raise ValueError('Unexpected map catalogue ID')
+        seen.add(ident)
+        expected = ('https://prostostone.github.io' + MAP_CATALOGUE_TARGETS[path]
+                    + '#list/cr-' + f'{ident:03d}')
+        if item.get('article') != expected:
+            raise ValueError('Unexpected map catalogue article URL')
+        yield item['article']
+
+
 def links(path, text):
     base = 'https://prostostone.github.io' + path
     if path in SEARCH_FILES:
         base = 'https://prostostone.github.io/' if '/supplement-' in path else LIBRARY_BASE
         refs = search_refs(path, text)
+    elif path in MAP_CATALOGUE_TARGETS:
+        refs = map_catalogue_refs(path, text)
     elif path.endswith('.html'):
         page = Page()
         page.feed(text)
@@ -128,8 +179,10 @@ def scan(files):
     def read(path):
         f = paths[path]
         sha = f['sha']
-        if old.get(path, {}).get('sha') == sha:
-            return path, old[path]
+        cached = old.get(path, {})
+        parser_version = MAP_CATALOGUE_PARSER_VERSION if path in MAP_CATALOGUE_TARGETS else None
+        if cached.get('sha') == sha and cached.get('parser_version') == parser_version:
+            return path, cached
         url = 'https://raw.githubusercontent.com/{}/{}/{}'.format(
             f['repository'], quote(f['branch'], safe=''), quote(f['path']))
         try:
@@ -137,7 +190,10 @@ def scan(files):
                 raw = response.read()
             if hashlib.sha1(b'blob %d\0' % len(raw) + raw).hexdigest() != sha:
                 raise ValueError('snapshot mismatch')
-            return path, dict(sha=sha, refs=links(path, raw.decode('utf-8')))
+            record = dict(sha=sha, refs=links(path, raw.decode('utf-8')))
+            if parser_version is not None:
+                record['parser_version'] = parser_version
+            return path, record
         except (OSError, ValueError) as err:
             print('::warning::Static references unavailable', path, type(err).__name__)
             return path, None

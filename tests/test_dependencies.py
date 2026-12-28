@@ -7,7 +7,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from scripts.dependencies import links, SEARCH_FILES, scan
+from scripts.dependencies import links, SEARCH_FILES, scan, MAP_CATALOGUE_PARSER_VERSION
 
 
 class SearchDependencyTests(unittest.TestCase):
@@ -69,6 +69,52 @@ class SearchDependencyTests(unittest.TestCase):
                          ['/Monophenomenalism/model_en-2.html'])
 
 
+def map_catalogue(sources, items):
+    return ('const mapCatalogue = ' + json.dumps({'sources': sources}) + ';\n'
+            'mapCatalogue.items = ' + json.dumps(items) + ';\n')
+
+
+class MapCatalogueTests(unittest.TestCase):
+    def test_explicit_references_only_and_language_correct_articles(self):
+        for language, suffix, target in (('ru', '', '/objections/'), ('en', '/en', '/objections/en/')):
+            with self.subTest(language=language):
+                root = 'https://prostostone.github.io'
+                library = '/Monophenomenalism/model' + ('_en' if language == 'en' else '') + '-2.html'
+                path = '/mapobjections' + suffix + '/catalog.js'
+                sources = [
+                    ['Title', root + library + '#consequence-1-1', 'https://github.com/proof'],
+                    ['Title', root + library + '#consequence-1-2', root + '/ignore-pinned.html'],
+                    ['Pinned source', 'https://github.com/proof', ''],
+                    ['Further reading', root + '/Justresearch' + suffix + '/', ''],
+                ]
+                items = [
+                    {'id': ident, 'article': root + target + '#list/cr-' + f'{ident:03d}',
+                     'a': root + '/ignore-prose.html'} for ident in (1, 2)
+                ]
+                self.assertEqual(links(path, map_catalogue(sources, items)),
+                                 sorted([library, '/Justresearch' + suffix + '/index.html', target + 'index.html']))
+
+    def test_unexpected_schema_and_wrong_article_fail_closed(self):
+        path = '/mapobjections/catalog.js'
+        sources = [['Title', 'https://prostostone.github.io/work.html', '']]
+        item = {'id': 1, 'article': 'https://prostostone.github.io/objections/#list/cr-001'}
+        inputs = [
+            'const mapCatalogue = {};',
+            map_catalogue([], [item]),
+            map_catalogue([['Title']], [item]),
+            map_catalogue(sources, []),
+            map_catalogue(sources, [item, item]),
+            map_catalogue(sources, [{'article': item['article']}]),
+            map_catalogue(sources, [{'id': True, 'article': item['article']}]),
+            map_catalogue(sources, [{'id': 2, 'article': item['article']}]),
+            map_catalogue(sources, [{'id': 1}]),
+            map_catalogue(sources, [{'id': 1, 'article': item['article'].replace('/objections/', '/objections/en/')}]),
+            map_catalogue(sources, [item]) + 'runCode();',
+        ]
+        for malformed in inputs:
+            with self.subTest(malformed=malformed), self.assertRaises(ValueError):
+                links(path, malformed)
+
 
 class SnapshotTests(unittest.TestCase):
     def setUp(self):
@@ -113,6 +159,37 @@ class SnapshotTests(unittest.TestCase):
         sha = hashlib.sha1(b'blob %d\\0' % len(raw) + raw).hexdigest()
         file = {'repository': 'ProstoStone/prostostone.github.io', 'branch': 'main',
                 'path': 'search/data/criticism-ru.json', 'sha': sha}
+        with patch('scripts.dependencies.urlopen', return_value=io.BytesIO(raw)):
+            with self.assertRaisesRegex(RuntimeError, 'Incomplete dependency scan'):
+                scan([file])
+        self.assertEqual(self.out.read_bytes(), before)
+
+    def test_catalogue_cache_invalidates_only_old_parser_records(self):
+        path = '/mapobjections/catalog.js'
+        raw = map_catalogue(
+            [['Title', 'https://prostostone.github.io/work.html', '']],
+            [{'id': 1, 'article': 'https://prostostone.github.io/objections/#list/cr-001'}]
+        ).encode()
+        sha = hashlib.sha1(b'blob %d\0' % len(raw) + raw).hexdigest()
+        file = {'repository': 'ProstoStone/prostostone.github.io', 'branch': 'main',
+                'path': 'mapobjections/catalog.js', 'sha': sha}
+        self.out.write_text(json.dumps({path: {'sha': sha, 'refs': []}}))
+        with patch('scripts.dependencies.urlopen', return_value=io.BytesIO(raw)) as read:
+            scan([file])
+            read.assert_called_once()
+        expected = {'sha': sha, 'refs': ['/objections/index.html', '/work.html'],
+                    'parser_version': MAP_CATALOGUE_PARSER_VERSION}
+        self.assertEqual(json.loads(self.out.read_text())[path], expected)
+        with patch('scripts.dependencies.urlopen', side_effect=AssertionError('cache should be used')):
+            scan([file])
+        self.assertEqual(json.loads(self.out.read_text())[path], expected)
+
+    def test_bad_map_catalogue_keeps_previous_snapshot(self):
+        before = self.out.read_bytes()
+        raw = b'const mapCatalogue = {};'
+        sha = hashlib.sha1(b'blob %d\0' % len(raw) + raw).hexdigest()
+        file = {'repository': 'ProstoStone/prostostone.github.io', 'branch': 'main',
+                'path': 'mapobjections/en/catalog.js', 'sha': sha}
         with patch('scripts.dependencies.urlopen', return_value=io.BytesIO(raw)):
             with self.assertRaisesRegex(RuntimeError, 'Incomplete dependency scan'):
                 scan([file])
