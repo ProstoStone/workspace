@@ -60,11 +60,11 @@
       "website": "https://prostostone.github.io/mapobjections/"
     },
     {
-      "name": "ecosystem",
-      "ru": "Документация",
-      "en": "Documentation",
-      "repository": "https://github.com/ProstoStone/ecosystem",
-      "website": "https://prostostone.github.io/ecosystem/"
+      "name": "workspace",
+      "ru": "Воркспейс (ВС) — документация экосистемы",
+      "en": "Workspace (WS) — ecosystem documentation",
+      "repository": "https://github.com/ProstoStone/workspace",
+      "website": "https://prostostone.github.io/workspace/"
     }
   ]
 }
