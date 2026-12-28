@@ -31,3 +31,14 @@ test('Direct, prose and relative Markdown links remain usable',()=>{
   markdown('[Agent instructions](AGENTS.md). https://example.org/RU. See (https://example.org/EN).',root);
   assert.deepEqual(links(root),[['AGENTS.md','Agent instructions'],['https://example.org/RU','https://example.org/RU'],['https://example.org/EN','https://example.org/EN']]);
 });
+
+test('Website links use the root catalog for English and fall back safely',()=>{
+  const website = runInNewContext(js.slice(js.indexOf('function localizedWebsite('),js.indexOf('function inline('))+';localizedWebsite',{URL});
+  const catalog={home:'https://prostostone.github.io/',home_en:'https://prostostone.github.io/en/',projects:[{urls:{ru:'https://prostostone.github.io/objections/',en:'https://prostostone.github.io/objections/en/'}},{urls:{ru:'https://prostostone.github.io/mapobjections/'}}]};
+  assert.equal(website(catalog.home,'en',catalog),catalog.home_en);
+  assert.equal(website('https://prostostone.github.io/objections/','en',catalog),'https://prostostone.github.io/objections/en/');
+  assert.equal(website('https://prostostone.github.io/objections/','ru',catalog),'https://prostostone.github.io/objections/');
+  assert.equal(website('https://prostostone.github.io/mapobjections/','en',catalog),'https://prostostone.github.io/mapobjections/');
+  assert.equal(website(catalog.home,'en',null),catalog.home);
+  assert.equal(website(catalog.home,'en',{...catalog,home_en:'https://other.example/'}),catalog.home);
+});

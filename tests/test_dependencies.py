@@ -1,7 +1,13 @@
+import hashlib
+import io
 import json
+import os
+import tempfile
 import unittest
+from pathlib import Path
+from unittest.mock import patch
 
-from scripts.dependencies import links, SEARCH_FILES
+from scripts.dependencies import links, SEARCH_FILES, scan
 
 
 class SearchDependencyTests(unittest.TestCase):
@@ -41,6 +47,54 @@ class SearchDependencyTests(unittest.TestCase):
     def test_html_still_uses_document_base(self):
         self.assertEqual(links('/search/questions-en.html', '<a href="../Monophenomenalism/model_en-2.html#x">read</a>'),
                          ['/Monophenomenalism/model_en-2.html'])
+
+
+
+class SnapshotTests(unittest.TestCase):
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory()
+        self.previous_cwd = os.getcwd()
+        os.chdir(self.temp.name)
+        self.addCleanup(self.temp.cleanup)
+        self.addCleanup(os.chdir, self.previous_cwd)
+        Path('registry').mkdir()
+        Path('registry/repositories.json').write_text(json.dumps({
+            'repositories': [{'name': 'prostostone.github.io',
+                              'website': 'https://prostostone.github.io/'}]
+        }))
+        self.out = Path('registry/dependencies.json')
+        self.original = {'/a.html': {'sha': 'old', 'refs': ['/work.html']},
+                         '/b.html': {'sha': 'B', 'refs': ['/other.html']}}
+        self.out.write_text(json.dumps(self.original))
+        self.raw = b'<a href="new.html">new</a>'
+        self.sha = hashlib.sha1(b'blob %d\0' % len(self.raw) + self.raw).hexdigest()
+        self.files = [{'repository': 'ProstoStone/prostostone.github.io',
+                       'branch': 'main', 'path': 'a.html', 'sha': self.sha},
+                      {'repository': 'ProstoStone/prostostone.github.io',
+                       'branch': 'main', 'path': 'b.html', 'sha': 'B'}]
+
+    def test_partial_scan_keeps_previous_snapshot(self):
+        before = self.out.read_bytes()
+        with patch('scripts.dependencies.urlopen', side_effect=TimeoutError('temporary')):
+            with self.assertRaisesRegex(RuntimeError, 'Incomplete dependency scan'):
+                scan(self.files)
+        self.assertEqual(self.out.read_bytes(), before)
+
+    def test_mismatched_blob_keeps_previous_snapshot(self):
+        before = self.out.read_bytes()
+        with patch('scripts.dependencies.urlopen', return_value=io.BytesIO(b'wrong')):
+            with self.assertRaisesRegex(RuntimeError, 'Incomplete dependency scan'):
+                scan(self.files)
+        self.assertEqual(self.out.read_bytes(), before)
+
+    def test_successful_retry_replaces_edges_and_deletions_are_removed(self):
+        with patch('scripts.dependencies.urlopen', return_value=io.BytesIO(self.raw)):
+            scan(self.files)
+        self.assertEqual(json.loads(self.out.read_text())['/a.html']['refs'], ['/new.html'])
+        scan(self.files[1:])
+        self.assertEqual(set(json.loads(self.out.read_text())), {'/b.html'})
+        scan([])
+        self.assertEqual(json.loads(self.out.read_text()), {})
 
 
 if __name__ == '__main__':

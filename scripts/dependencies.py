@@ -124,7 +124,9 @@ def scan(files):
                      and '/tests/' not in p and '/templates/' not in p)
     with ThreadPoolExecutor(max_workers=6) as pool:
         records = dict(pool.map(read, sources))
-    result = {p:r for p,r in records.items() if r}
-    if result:
-        out.write_text(json.dumps(result, ensure_ascii=False, separators=(',', ':\u0020'), indent=1)+'\n')
-    print('Static references scanned:', len(result), 'of', len(sources))
+    failed = [p for p, record in records.items() if record is None]
+    if failed:
+        # Never publish a partial replacement; the existing workflow retries.
+        raise RuntimeError(f"Incomplete dependency scan ({len(failed)} of {len(sources)} unavailable); previous snapshot retained")
+    out.write_text(json.dumps(records, ensure_ascii=False, separators=(',', ':\u0020'), indent=1)+'\n')
+    print('Static references scanned:', len(records), 'of', len(sources))
