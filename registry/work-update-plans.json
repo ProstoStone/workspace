@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "inventory_scanned_at": "2026-12-28T20:55:05.315892+00:00",
+  "inventory_scanned_at": "2026-12-28T21:36:01.364615+00:00",
   "note": "Primary HTML renditions are derived from library corpus.json. Other entries are curated; found confirms a repository path, generated_sources_found confirms listed build inputs, and reachable confirms HTTP access. None establishes version or content parity. Review references separately.",
   "works": [
     {
