@@ -37,8 +37,6 @@ https://prostostone.github.io/map/
 ## КВ / MO — Карта возражений / Map of Objections
 https://prostostone.github.io/mapobjections/
 
-## Я / P — Явление / Phenomenon
-https://prostostone.github.io/yavlenie/
 
 ## ЗВ / AQ — Задай вопрос / Ask a Question
 https://prostostone.github.io/search/
@@ -47,11 +45,7 @@ https://prostostone.github.io/search/
 https://prostostone.github.io/
 
 ## ЧП / SE — Чувственное переживание / Sensory experiencing
-## Р / D — Различение / Distinction
-## К / C — Концепция / Concept
-## О / E — Опыт / Experience
-## С / S — Структурирование / Structuring
 Термины / Terms: https://prostostone.github.io/Monophenomenalism/model_ru.txt
 https://prostostone.github.io/Monophenomenalism/model_en.txt
 
-MPh and MoP distinguish Monophenomenalism and Model of the Phenomenon. MP is not used as an abbreviation. Однобуквенные сокращения терминов использовать только в явно заданном контексте. / Single-letter term abbreviations require explicit context.
+MPh and MoP distinguish Monophenomenalism and Model of the Phenomenon. MP is not used as an abbreviation. Однобуквенные сокращения запрещены. Сокращения образуются из двух и более слов; МФ / MPh — исключение для составного слова. Название «Явление» / Phenomenon пишется полностью. / Single-letter abbreviations are prohibited. Abbreviations are formed from two or more words; МФ / MPh is an exception for a compound word. Write «Явление» / Phenomenon in full.
