@@ -18,3 +18,16 @@ async function renderRegistry(root, kind, lang, load, node, link) {
  input.oninput=select.onchange=()=>{limit=100;draw()};more.onclick=()=>{limit+=100;draw()};const toolbar=node('div','');toolbar.className='registry-toolbar';toolbar.append(input,select);if(jsonLink)toolbar.append(jsonLink);status.className='registry-count';list.className='registry-list';more.className='registry-more';root.append(toolbar,status,list,more);draw();
  if(kind==='works'){for(const w of (data||fallback).works){const h=node('h2',w[lang]);root.append(h,node('p',tr('Связанные проекты: проверка, не автоматическая замена.','Related projects: review, not automatic replacement.')));for(const p of w.review||[]){const url=p.urls[lang]||p.urls.ru||p.urls.en;const line=node('p','');if(url)line.append(link(url,p[lang]));else line.textContent=p[lang];root.append(line)}}}
 }
+
+async function renderMaterials(root,lang,load,node,link){
+ const tr=(a,b)=>lang==='ru'?a:b;
+ root.append(node('h1',tr('Каталог материалов','Material catalog')));
+ let data;try{data=JSON.parse(await load('registry/materials.json'))}catch(e){root.append(node('p',tr('Каталог ещё не опубликован.','Catalog has not been published yet.')));return}
+ const input=node('input','');input.type='search';input.placeholder=tr('Поиск по идентификатору и пути','Search identifiers and paths');input.setAttribute('aria-label',input.placeholder);
+ const select=node('select','');select.setAttribute('aria-label',tr('Проект','Project'));
+ for(const v of ['',...new Set(data.materials.map(m=>m.project))]){const o=node('option',v||tr('Все проекты','All projects'));o.value=v;select.append(o)}
+ const toolbar=node('div','');toolbar.className='registry-toolbar';const download=link('registry/materials.json',tr('Скачать JSON','Download JSON'));download.download='';toolbar.append(input,select,download);
+ const status=node('p','');status.className='registry-count';const list=node('div','');list.className='registry-list';root.append(node('p',tr('Группировка по исходным файлам; смысловое соответствие переводов не проверено.','Grouped by source files; semantic translation parity is not verified.')),toolbar,status,list);
+ function draw(){const q=input.value.toLowerCase();const rows=data.materials.filter(m=>(!select.value||m.project===select.value)&&[m.id,...Object.values(m.editions).map(e=>e.path)].join(' ').toLowerCase().includes(q));status.textContent=tr('Найдено: ','Matches: ')+rows.length;list.replaceChildren();for(const m of rows){const row=node('div','');row.className='registry-row';row.append(node('strong',m.id));const links=node('div','');for(const l of ['ru','en']){const e=m.editions[l];if(links.childNodes.length)links.append(document.createTextNode(' · '));if(e){links.append(link(e.public_url||e.github_url,l.toUpperCase()));if(e.public_url)links.append(document.createTextNode(' ('),link(e.github_url,tr('исходник','source')),document.createTextNode(')'))}else links.append(node('span',l.toUpperCase()+tr(' — нет',' — missing')))}row.append(links);list.append(row)}}
+ input.oninput=select.onchange=draw;draw();
+}
