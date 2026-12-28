@@ -1,24 +1,15 @@
 {
-  "scanned_at": "2026-12-28T11:41:41.788783+00:00",
+  "scanned_at": "2026-12-28T11:42:09.857815+00:00",
   "added": [],
   "removed": [],
   "modified": [
     {
       "repository": "ProstoStone/workspace",
       "branch": "main",
-      "path": "index.html",
-      "sha": "536448760772a1dacdecb09a777a993f69d806c8",
-      "size": 10841,
-      "github_url": "https://github.com/ProstoStone/workspace/blob/main/index.html",
-      "public_url": null
-    },
-    {
-      "repository": "ProstoStone/workspace",
-      "branch": "main",
-      "path": "registry-ui.js",
-      "sha": "15b9162d6f9dd1fe7a857ec84948839cd7873c80",
-      "size": 11692,
-      "github_url": "https://github.com/ProstoStone/workspace/blob/main/registry-ui.js",
+      "path": "docs/registry-architecture.md",
+      "sha": "69fb56417d4c8ca2a6ab9b30eae261731202e1ee",
+      "size": 12831,
+      "github_url": "https://github.com/ProstoStone/workspace/blob/main/docs/registry-architecture.md",
       "public_url": null
     }
   ]

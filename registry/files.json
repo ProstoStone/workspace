@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "scanned_at": "2026-12-28T11:41:41.788783+00:00",
+  "scanned_at": "2026-12-28T11:42:09.857815+00:00",
   "projects": [
     {
       "repository": "ProstoStone/Justresearch",
@@ -5696,8 +5696,8 @@
       "repository": "ProstoStone/workspace",
       "branch": "main",
       "path": "docs/registry-architecture.md",
-      "sha": "6f38aeaca4bc3abea46b016cf5f8eff5e2f73183",
-      "size": 12418,
+      "sha": "69fb56417d4c8ca2a6ab9b30eae261731202e1ee",
+      "size": 12831,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/docs/registry-architecture.md",
       "public_url": null
     },
