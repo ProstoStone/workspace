@@ -44,8 +44,9 @@ async function renderRegistry(root, kind, lang, load, node, link) {
        note.textContent=tr('Загрузка…','Loading…');
        try{
          const [works,catalog]=await Promise.all(['registry/works.json','registry/materials.json'].map(read));
-         relations=connections(works,catalog,lang);
-         note.textContent=tr('Раскройте связи для сверки версий, сборки и языковых пар. Показаны только связи из реестров.','Expand connections to review editions, builds and language pairs. Only registered connections are shown.');
+         const extra=await Promise.all(['registry/repositories.json','registry/dependencies.json'].map(read)).catch(()=>[]);
+         relations=connections(works,catalog,lang,data,...extra);
+         note.textContent=!extra.length?tr('Технические связи пока недоступны.','Static references unavailable.'):tr('Раскройте связи для сверки версий, сборки и языковых пар. Показаны только связи из реестров.','Expand connections to review editions, builds and language pairs. Only registered connections are shown.');
        }catch{
          toggle.checked=false;
          note.textContent=tr('Не удалось загрузить связи.','Could not load connections.');
@@ -71,7 +72,7 @@ async function renderMaterials(root,lang,load,node,link){
  input.oninput=select.onchange=draw;draw();
 }
 
-function connections({works},{materials},lang='en'){
+function connections({works},{materials},lang='en',inventory,sites,refs){
  const index=new Map();
  function add(key,title,target){
    if(!index.has(key))index.set(key,[]);
@@ -99,12 +100,29 @@ function connections({works},{materials},lang='en'){
      if(pair)add('ProstoStone/'+material.project+'/'+edition.path,material.id+' · '+second.toUpperCase(),pair);
    }
  }
+ if(refs){
+   const roots=new Map(sites.repositories.filter(s=>s.website).map(s=>['ProstoStone/'+s.name,new URL(s.website).pathname]));
+   const paths=new Map(inventory.files.filter(f=>roots.has(f.repository)).map(f=>[roots.get(f.repository)+f.path,f]));
+   const key=f=>f.repository+'/'+f.path;
+   for(const [path,record] of Object.entries(refs)){
+     const source=paths.get(path);
+     if(!source || source.sha!==record.sha)continue;
+     for(const ref of record.refs){
+       const target=paths.get(ref);
+       if(!target)continue;
+       add(key(source),(lang==='ru'?'Ссылается на ':'References ')+target.repository,target);
+       add(key(target),(lang==='ru'?'Ссылка из ':'Referenced by ')+source.repository,source);
+     }
+   }
+ }
  return index;
 }
 
 if(typeof module!=='undefined' && require.main===module){
  const input=process.argv[2];
  if(!input)throw Error('Expected ProstoStone/repository/path');
- const map=connections(require('./registry/works.json'),require('./registry/materials.json'));
+ const map=connections(require('./registry/works.json'),require('./registry/materials.json'),'en',
+   require('./registry/files.json'),require('./registry/repositories.json'),
+   require('fs').existsSync(__dirname+'/registry/dependencies.json')?require('./registry/dependencies.json'):null);
  console.log(JSON.stringify(map.get(input)||[],null,2));
 }
