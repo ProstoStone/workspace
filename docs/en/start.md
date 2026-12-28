@@ -61,11 +61,11 @@ This list is both a content specification and a development plan. A section's ex
 - Machine-readable registries, schemas and relationships; shared sources for the website and AI documentation.
 - Verification dates and evidence, unverified or stale status, decision history.
 - Automated link, RU/EN consistency and derived-file freshness checks.
-- We update affected documentation when the ecosystem changes; documentation is never permanently complete.
+- Affected documentation is updated when the ecosystem changes; documentation is never permanently complete.
 
 ## Getting to work
 
-We read AGENTS.md, then Primary sources, Philosophical core and Architecture. We locate the target repository in registry/repositories.json. We inspect current sources, dependencies and language editions before changes. We verify results and update affected documentation afterward.
+Getting started requires consultation of AGENTS.md, Primary sources, Philosophical core and Architecture. The target repository is identified in registry/repositories.json. Current sources, dependencies and language editions require verification before changes. Results are verified and affected documentation is updated afterward.
 
 ## Plan status
 
