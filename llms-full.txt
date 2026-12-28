@@ -6,15 +6,29 @@ Consolidated documentation / Объединённая документация
 
 Source / Источник: AGENTS.md
 
-# Монофеноменализм — Воркспейс / Monophenomenalism — Workspace
+<!-- ru -->
+# Монофеноменализм — Воркспейс
+<!-- en -->
+# Monophenomenalism — Workspace
+<!-- both -->
 
-## Назначение / Purpose
+<!-- ru -->
+## Назначение
+<!-- en -->
+## Purpose
+<!-- both -->
 
+<!-- ru -->
 Это открытая, постоянно пополняемая документация экосистемы монофеноменализма и «Модели явления» Романа Дудникова. Она предназначена для ИИ, поисковых роботов, автоматических систем, разработчиков, исследователей и других участников проекта. Её задача — обеспечить самостоятельное понимание устройства проекта, поиск первоисточников и корректную работу без необходимости обращаться к автору за базовым контекстом. Это не самостоятельная философская работа и не замена оригиналам.
 
+<!-- en -->
 This is open, continuously maintained documentation of Roman Dudnikov's Monophenomenalism and Model of the Phenomenon ecosystem. It serves AI systems, search crawlers, automated systems, developers, researchers and other contributors. Its purpose is to enable independent understanding of the project, discovery of primary sources and correct participation without requiring basic context from the author. It is not a separate philosophical work or a substitute for the originals.
 
-## Начало работы / Getting started
+<!-- ru -->
+## Начало работы
+<!-- en -->
+## Getting started
+<!-- both -->
 
 - [AGENTS.md](AGENTS.md): инструкции для работы / contributor and agent instructions.
 - [llms.txt](llms.txt): индекс материалов / documentation index.
@@ -22,27 +36,49 @@ This is open, continuously maintained documentation of Roman Dudnikov's Monophen
 - [Первичные работы / Primary works](https://prostostone.github.io/Monophenomenalism/).
 - [Сайт документации / Documentation website](https://prostostone.github.io/workspace/).
 
+<!-- ru -->
 Документация развивается вместе с проектом. Актуальные исходники и версии подлежат проверке; непроверенные сведения не считаются установленными фактами. При расхождениях философского содержания приоритет имеют оригинальные работы. Для поисковых систем ссылки служат обнаружению материалов; необходимо различать первоисточники, пояснения, исследования и техническую документацию. Эти рекомендации не заменяют стандартные правила robots.txt.
 
+<!-- en -->
 Documentation evolves with the project. Current sources and versions require verification; unverified information is not treated as established fact. Primary works take precedence on philosophical content. For search systems, links support discovery; a distinction is maintained between primary works, explanations, research and technical documentation. These recommendations do not override standard robots.txt rules.
 
+<!-- both -->
 ---
 
-# Agent instructions / Инструкции для ИИ
+<!-- ru -->
+# Инструкции для ИИ
+<!-- en -->
+# Agent instructions
+<!-- both -->
 
+<!-- en -->
 Before editing, consultation of docs/ru/start.md or docs/en/start.md and registry/repositories.json is required, together with inspection of the target repository and, for philosophical content, the relevant primary texts. Claims of reading or testing inaccessible material are prohibited. The five theses constitute the author-controlled philosophical core; rewriting them or presenting the conceptual framework as established truth is not permitted. Primary works, explanations, independent research and objections remain distinct. RU/EN semantic parity and author terminology are preserved. Unannounced changes to philosophical meaning, content deletion and changes to unrelated repositories are not permitted. Technical fixes within scope are allowed; substantive philosophical changes require approval. Diffs, links and relevant behavior require verification, and unverified checks are reported. Credentials and private data must not be published.
 
+<!-- ru -->
 Перед началом работы необходимо ознакомиться с руководством и реестром, проверить фактические исходники. Пять тезисов составляют авторское ядро; их изменение и представление концепции как доказанной истины недопустимы. Первоисточники, объяснения, исследования и критика разграничиваются. Смысловое соответствие RU/EN сохраняется. Изменение философского смысла требует согласования. Изменения проверяются, непроверенные аспекты явно отмечаются.
 
 
+<!-- both -->
 ВС / WS = Воркспейс / Workspace (always, not the whole ecosystem). Shared RU/EN glossary: https://prostostone.github.io/workspace/docs/abbreviations.md
 
 
-## Реестры / Registries
-При работе с реестрами и представлениями произведений применяются docs/registry-policy.md и docs/registry-architecture.md. / Registry and work representation tasks follow docs/registry-policy.md and docs/registry-architecture.md. When available, registry/work-update-plans.json serves as the planning source, subject to freshness and coverage checks.
+<!-- ru -->
+## Реестры
+<!-- en -->
+## Registries
+<!-- both -->
+<!-- ru -->
+При работе с реестрами и представлениями произведений применяются docs/registry-policy.md и docs/registry-architecture.md. При наличии актуального плана используется registry/work-update-plans.json с проверкой свежести и охвата.
+<!-- en -->
+Registry and work representation tasks follow docs/registry-policy.md and docs/registry-architecture.md. When available, registry/work-update-plans.json serves as the planning source, subject to freshness and coverage checks.
 
-## Принципы развития ВС / Workspace development principles
+<!-- ru -->
+## Принципы развития ВС
+<!-- en -->
+## Workspace development principles
+<!-- both -->
 
+<!-- ru -->
 - Человеку — понятный интерфейс без визуального шума.
 - ИИ — точечный доступ к необходимой информации без избыточного контекста.
 - Системе — простая архитектура с минимумом зависимостей и вычислений.
@@ -51,6 +87,7 @@ Before editing, consultation of docs/ru/start.md or docs/en/start.md and registr
 
 Новые материалы, инструкции и функции оправданы конкретной пользой. Предпочтение отдаётся уточнению и упрощению существующих решений, а не накоплению новых сущностей. Избыточные и устаревшие сведения подлежат устранению без потери необходимого содержания.
 
+<!-- en -->
 - People: clear interfaces without visual noise.
 - AI: targeted access to necessary information without excessive context.
 - Systems: simple architecture with minimal dependencies and computation.
@@ -59,10 +96,16 @@ Before editing, consultation of docs/ru/start.md or docs/en/start.md and registr
 
 New materials, instructions and features require a concrete benefit. Refinement and simplification of existing solutions take precedence over adding new entities. Redundant and outdated information is removed without losing necessary content.
 
-## Параллельная работа / Concurrent contributions
+<!-- ru -->
+## Параллельная работа
+<!-- en -->
+## Concurrent contributions
+<!-- both -->
 
+<!-- ru -->
 Перед изменением проверяется актуальная версия целевого файла. Изменения других участников сохраняются; при конфликте требуется сверка, а не принудительная перезапись. Новые документы и структуры данных создаются только при отсутствии подходящего существующего источника. Для локальной задачи достаточно профильного раздела и необходимых реестров; чтение всего llms-full.txt не обязательно.
 
+<!-- en -->
 The current target file is checked before editing. Concurrent contributions are preserved; conflicts require reconciliation rather than forced overwrites. New documents and data structures are justified only when no suitable existing source exists. Targeted tasks require only the relevant guide and registries; reading all of llms-full.txt is optional.
 
 ---
@@ -632,10 +675,14 @@ MPh and MoP distinguish Monophenomenalism and Model of the Phenomenon. MP is not
 
 Source / Источник: docs/registry-architecture.md
 
-# Устройство реестров / Registry architecture
+<!-- ru -->
+# Устройство реестров
+<!-- en -->
+# Registry architecture
+<!-- both -->
 
-## RU
 
+<!-- ru -->
 Назначение: дать разработчику и ИИ готовый перечень известных файлов и зависимостей перед изменением произведения. Это инструмент планирования, не автоматическая замена текстов.
 
 Источники и файлы:
@@ -652,8 +699,8 @@ Source / Источник: docs/registry-architecture.md
 
 При добавлении нового представления вносится запись в works.json. При добавлении нового проекта его назначение подтверждается в repositories.json. Генерируемые JSON не редактируются вручную. Ручной запуск доступен на https://github.com/ProstoStone/workspace/actions через Refresh ecosystem inventory / Run workflow. При сбое проводится проверка журнала запуска; старый снимок считается устаревшим. Расписание приблизительное. Успешность выполнения и публикации определяется по журналу GitHub Actions и наличию согласованных снимков. Полнота смысловых связей и публичные URL требуют отдельной проверки.
 
-## EN
 
+<!-- en -->
 Purpose: provide developers and AI with known files and dependencies before changing a work. This is a planning tool, not an automatic text replacement mechanism.
 
 - registry/repositories.json — registered projects.
@@ -669,45 +716,79 @@ MoP updates use the model entry in work-update-plans.json. Inventory date and st
 
 New representations are registered in works.json; new project scope is confirmed in repositories.json. Generated JSON is not edited manually. Manual execution of Refresh ecosystem inventory is available at https://github.com/ProstoStone/workspace/actions. On failure, logs require inspection and old snapshots are treated as stale. Scheduling is approximate. Successful execution and publication are established by GitHub Actions logs and consistent snapshots. Semantic coverage and public URLs require separate verification.
 
-## Интерфейс реестров / Registry interface
+<!-- ru -->
+## Интерфейс реестров
+<!-- en -->
+## Registry interface
+<!-- both -->
 
-RU: registry-ui.js отображает реестр файлов и планы обновления в index.html. Интерфейс поддерживает поиск по путям и названиям, фильтры по репозиториям и произведениям, порционную выдачу и прямые ссылки на JSON. При отсутствии автоматического снимка планы показывают works.json с отметкой непроверенности. Workflow запускается также при изменении исходных реестров и скриптов. Публичный API сканирования не использует токен репозитория; действуют ограничения анонимных запросов GitHub.
+<!-- ru -->
+registry-ui.js отображает реестр файлов и планы обновления в index.html. Интерфейс поддерживает поиск по путям и названиям, фильтры по репозиториям и произведениям, порционную выдачу и прямые ссылки на JSON. При отсутствии автоматического снимка планы показывают works.json с отметкой непроверенности. Workflow запускается также при изменении исходных реестров и скриптов. Публичный API сканирования не использует токен репозитория; действуют ограничения анонимных запросов GitHub.
 
-EN: registry-ui.js renders file inventory and update plans in index.html. The interface supports path and title search, repository and work filters, incremental results and direct JSON links. Without an automated snapshot, plans display works.json as unverified. The workflow also runs when source registries or scripts change. Public API scanning uses unauthenticated requests and is subject to GitHub rate limits.
+<!-- en -->
+registry-ui.js renders file inventory and update plans in index.html. The interface supports path and title search, repository and work filters, incremental results and direct JSON links. Without an automated snapshot, plans display works.json as unverified. The workflow also runs when source registries or scripts change. Public API scanning uses unauthenticated requests and is subject to GitHub rate limits.
 
 
-## Генерируемые страницы / Generated pages
+<!-- ru -->
+## Генерируемые страницы
+<!-- en -->
+## Generated pages
+<!-- both -->
 
-RU: Читательские HTML-версии «Явления» создаются при сборке, поэтому их пути `works/.../index.html` или `en/works/.../index.html` отсутствуют в исходной ветке. Запись `publication_kind: generated` отдельно хранит `output_path`, `source_paths` (три части соответствующего языка), `generator_paths` и публичный `url`. Сверка проверяет наличие исходных файлов и сборочных зависимостей (`generated_sources_found` / `generated_sources_incomplete`), а доступность опубликованного HTML — отдельной HTTP-проверкой (`reachable` / `not_published` / `unverified`). Доступность не подтверждает совпадение содержания или версий. Генератор и тексты не изменяются этой проверкой.
+<!-- ru -->
+Читательские HTML-версии «Явления» создаются при сборке, поэтому их пути `works/.../index.html` или `en/works/.../index.html` отсутствуют в исходной ветке. Запись `publication_kind: generated` отдельно хранит `output_path`, `source_paths` (три части соответствующего языка), `generator_paths` и публичный `url`. Сверка проверяет наличие исходных файлов и сборочных зависимостей (`generated_sources_found` / `generated_sources_incomplete`), а доступность опубликованного HTML — отдельной HTTP-проверкой (`reachable` / `not_published` / `unverified`). Доступность не подтверждает совпадение содержания или версий. Генератор и тексты не изменяются этой проверкой.
 
-EN: Phenomenon reading editions are built from source files; their output paths do not exist in the source branch. A `publication_kind: generated` entry separates the output path, three language-specific source paths, generator dependencies and the public URL. Reconciliation checks source and build-input existence independently of the HTTP publication check. Reachability does not establish version or content parity. This check changes neither generators nor philosophical texts.
+<!-- en -->
+Phenomenon reading editions are built from source files; their output paths do not exist in the source branch. A `publication_kind: generated` entry separates the output path, three language-specific source paths, generator dependencies and the public URL. Reconciliation checks source and build-input existence independently of the HTTP publication check. Reachability does not establish version or content parity. This check changes neither generators nor philosophical texts.
 
-## Автоматические проверки / Automated checks
+<!-- ru -->
+## Автоматические проверки
+<!-- en -->
+## Automated checks
+<!-- both -->
 
+<!-- ru -->
 `scripts/docs_sync.py` собирает llms-full.txt из AGENTS.md и Markdown-документов ВС, сообщает об отсутствующих парах RU/EN. Проверка наличия не подтверждает смысловое соответствие. `scripts/check_links.py` при плановом или ручном запуске проверяет зарегистрированные публичные URL, внешние публикации и DOI. HTTP 404/410 отмечаются как недоступность, прочие ошибки — как неподтверждённая доступность. Проверки не изменяют первоисточники. Результаты доступны в журнале GitHub Actions; отдельные отчёты не создаются.
 
+<!-- en -->
 `scripts/docs_sync.py` builds llms-full.txt from AGENTS.md and WS Markdown documents and reports missing RU/EN pairs. Presence does not establish semantic parity. `scripts/check_links.py` checks registered public URLs, external deposits and DOIs on scheduled or manual runs. HTTP 404/410 indicate unavailability; other errors are unverified reachability. Checks do not modify primary sources. Results appear in GitHub Actions logs without separate reports.
 
-## Каталог материалов / Material catalog
+<!-- ru -->
+## Каталог материалов
+<!-- en -->
+## Material catalog
+<!-- both -->
 
+<!-- ru -->
 `registry/materials.json` формируется скриптом `scripts/materials.py` из реестра файлов. Нумерованные HTML-файлы Justresearch и second-reading, а также Markdown-файлы content/ и content/en/ проекта yavlenie группируются по идентификатору и языку. Ссылки на генерируемые страницы yavlenie не предполагаются по имени файла. Названия, смысловое соответствие, критика и прочие форматы пока не охвачены. Каталог не редактируется вручную.
 
+<!-- en -->
 `scripts/materials.py` derives `registry/materials.json` from the file inventory, grouping numbered HTML files in Justresearch and second-reading and Markdown content in yavlenie by identifier and language. Generated yavlenie URLs are not inferred. Titles, semantic parity, criticism and other formats are not yet covered. The catalog is not manually edited.
 
-## Связи файлов / File connections
+<!-- ru -->
+## Связи файлов
+<!-- en -->
+## File connections
+<!-- both -->
 
+<!-- ru -->
 В реестре включите «Только файлы со связями» и найдите файл. Для точечной проверки из корня ВС выполните `node registry-ui.js ProstoStone/yavlenie/build.py`. Результат включает известные страницы сборки, варианты работы или языковую пару по данным works.json и materials.json. Сканер сохраняет статические ссылки HTML, CSS и JS, а также явные адреса из поисковых JSON (основной индекс, extra и supplement) в registry/dependencies.json. Для проверки обратных ссылок используйте, например, ProstoStone/search/data/ru.json. Динамические адреса и генерируемые страницы могут отсутствовать.
 
+<!-- en -->
 In File inventory, enable “Only files with connections” and search for a file. From the workspace repository root, run `node registry-ui.js ProstoStone/yavlenie/build.py` to query a single path. Results cover build outputs, editions or language pairs recorded in works.json and materials.json. The scanner caches static HTML, CSS and JS references and explicit search JSON URLs (primary indexes, extra and supplement) in registry/dependencies.json. Try ProstoStone/search/data/ru.json for incoming references. Dynamic URLs and generated pages may be absent.
 
 ---
 
 Source / Источник: docs/registry-policy.md
 
-# Реестр файлов и связей / File and relationship registry
+<!-- ru -->
+# Реестр файлов и связей
+<!-- en -->
+# File and relationship registry
+<!-- both -->
 
-## RU
 
+<!-- ru -->
 ВС ведёт полный инвентарь файлов всех публичных репозиториев экосистемы и отдельный смысловой реестр произведений, статей и их представлений. Инвентарь не заменяет смысловой реестр.
 
 Каждая запись инвентаря содержит репозиторий, ветку, путь, SHA, размер, ссылку на GitHub и дату сканирования. Публичный URL фиксируется отдельно и не считается проверенным только на основании пути. Смысловой реестр связывает постоянный идентификатор произведения или статьи с языком, форматом, версией, ролью файла и зависимостями.
@@ -718,8 +799,8 @@ Source / Источник: docs/registry-policy.md
 
 План автоматизации: GitHub Actions в ВС, запуск вручную и по расписанию каждый час; обнаружение публичных репозиториев ProstoStone, обход Git trees с проверкой truncated, сравнение SHA, запись JSON и отчёта. При ошибке сохранять последний успешный инвентарь и явно сообщать об ошибке. Автоматизация не должна изменять оригиналы. Межрепозиторные события — дополнительный этап, если настроены разрешения. GitHub Actions schedule не гарантирует точное время запуска.
 
-## EN
 
+<!-- en -->
 WS maintains a complete file inventory of public ecosystem repositories and a separate semantic registry of works, articles and their representations. The inventory does not replace the semantic registry.
 
 Inventory entries include repository, branch, path, SHA, size, GitHub link and scan date. Public URLs are recorded separately and are not considered verified merely from paths. Semantic entries associate stable work or article identifiers with language, format, version, file role and dependencies.
@@ -734,20 +815,37 @@ Automation plan: hourly scheduled and manual GitHub Actions in WS; discover publ
 
 Source / Источник: docs/translation.md
 
-# Смысловой перевод RU ↔ EN / Semantic translation RU ↔ EN
+<!-- ru -->
+# Смысловой перевод RU ↔ EN
+<!-- en -->
+# Semantic translation RU ↔ EN
+<!-- both -->
 
-## Назначение / Purpose
+<!-- ru -->
+## Назначение
+<!-- en -->
+## Purpose
+<!-- both -->
 
+<!-- ru -->
 Стандарт применяется в обоих направлениях к авторским работам, независимым исследованиям, пояснениям и критике. Перевод сохраняет смысл исходного автора, а не приводит его позицию в соответствие с монофеноменализмом.
 
+<!-- en -->
 The standard applies in both directions to author works, independent research, explanations and criticism. Translation preserves the source author's meaning rather than aligning their position with monophenomenalism.
 
-## Терминологическое ядро / Core terminology
+<!-- ru -->
+## Терминологическое ядро
+<!-- en -->
+## Core terminology
+<!-- both -->
 
+<!-- ru -->
 Соответствия основаны на пяти тезисах действующих RU/EN текстов МЯ. Они обязательны при передаче именно авторских понятий, но не навязываются другим философским системам.
 
+<!-- en -->
 Equivalents follow the five theses in the current RU/EN MoP texts. They apply to the author's concepts, not automatically to other philosophical systems.
 
+<!-- both -->
 - явление ↔ phenomenon
 - чувственное переживание ↔ sensory experiencing
 - различение ↔ distinction
@@ -757,12 +855,23 @@ Equivalents follow the five theses in the current RU/EN MoP texts. They apply to
 - структурирование ↔ structuring
 - монофеноменализм ↔ monophenomenalism
 
+<!-- ru -->
 Полные формулировки пяти тезисов: https://prostostone.github.io/workspace/docs/ru/core.md и https://prostostone.github.io/workspace/docs/en/core.md
+<!-- en -->
+Full formulations of the five theses: https://prostostone.github.io/workspace/docs/en/core.md and https://prostostone.github.io/workspace/docs/ru/core.md
 
-Оригиналы / Primary texts: https://prostostone.github.io/Monophenomenalism/corpus.json
+<!-- ru -->
+Оригиналы: https://prostostone.github.io/Monophenomenalism/corpus.json
+<!-- en -->
+Primary texts: https://prostostone.github.io/Monophenomenalism/corpus.json
 
-## Смысловые ограничения / Semantic constraints
+<!-- ru -->
+## Смысловые ограничения
+<!-- en -->
+## Semantic constraints
+<!-- both -->
 
+<!-- ru -->
 - Sensory experiencing не заменяется автоматически на sensory experience: сохраняется различие между чувственным переживанием и опытом.
 - Distinction не предполагает самостоятельного деятеля, акта или сущности.
 - Concept не заменяется автоматически на conception, theory или idea.
@@ -770,6 +879,7 @@ Equivalents follow the five theses in the current RU/EN MoP texts. They apply to
 - Phenomenon не отождествляется автоматически с объектом, видимостью или явлением в терминологии другой философии.
 - Исходная позиция не превращается в доказанный вывод; возможность, необходимость, отрицание, условность и область действия утверждений сохраняются.
 
+<!-- en -->
 - Sensory experiencing is not automatically replaced by sensory experience: the distinction between sensory experiencing and experience is preserved.
 - Distinction does not imply an independent agent, act or entity.
 - Concept is not automatically replaced by conception, theory or idea.
@@ -777,23 +887,57 @@ Equivalents follow the five theses in the current RU/EN MoP texts. They apply to
 - Phenomenon is not automatically identified with an object, appearance or a term from another philosophy.
 - A starting position is not converted into a proven conclusion; modality, negation, conditionality and scope are preserved.
 
-## Порядок перевода / Translation workflow
+<!-- ru -->
+## Порядок перевода
+<!-- en -->
+## Translation workflow
+<!-- both -->
 
-1. Определение исходного текста, версии, автора и направления перевода. / Identify source, version, author and translation direction.
-2. Выделение терминов, определений, логических связей и неоднозначностей. / Identify terms, definitions, logical relations and ambiguities.
-3. Смысловой перевод полного текста с сохранением структуры, ссылок, цитат и атрибуции. / Translate the full text, preserving structure, references, quotations and attribution.
-4. Сопоставление оригинала и перевода по абзацам; обратный перевод сложных фрагментов как дополнительная проверка, не доказательство эквивалентности. / Compare source and translation paragraph by paragraph; back-translate difficult passages as an additional check, not proof of equivalence.
-5. Проверка терминологии, модальности, отрицаний, выводов, полноты и естественности языка. Английские заголовки — sentence case. / Check terminology, modality, negation, conclusions, completeness and natural language. English headings use sentence case.
-6. Неоднозначности фиксируются отдельно; изменения авторского смысла не вносятся молча. / Record ambiguities separately; never silently alter the author's meaning.
+<!-- ru -->
+1. Определение исходного текста, версии, автора и направления перевода.
+<!-- en -->
+1. Identify source, version, author and translation direction.
+<!-- ru -->
+2. Выделение терминов, определений, логических связей и неоднозначностей.
+<!-- en -->
+2. Identify terms, definitions, logical relations and ambiguities.
+<!-- ru -->
+3. Смысловой перевод полного текста с сохранением структуры, ссылок, цитат и атрибуции.
+<!-- en -->
+3. Translate the full text, preserving structure, references, quotations and attribution.
+<!-- ru -->
+4. Сопоставление оригинала и перевода по абзацам; обратный перевод сложных фрагментов как дополнительная проверка, не доказательство эквивалентности.
+<!-- en -->
+4. Compare source and translation paragraph by paragraph; back-translate difficult passages as an additional check, not proof of equivalence.
+<!-- ru -->
+5. Проверка терминологии, модальности, отрицаний, выводов, полноты и естественности языка. Английские заголовки — sentence case.
+<!-- en -->
+5. Check terminology, modality, negation, conclusions, completeness and natural language. English headings use sentence case.
+<!-- ru -->
+6. Неоднозначности фиксируются отдельно; изменения авторского смысла не вносятся молча.
+<!-- en -->
+6. Record ambiguities separately; never silently alter the author's meaning.
 
-## Независимые исследования / Independent research
+<!-- ru -->
+## Независимые исследования
+<!-- en -->
+## Independent research
+<!-- both -->
 
+<!-- ru -->
 Терминология других авторов сохраняется в собственном контексте. При сопоставлении различаются терминологическое соответствие, смысловое сходство и тождество понятий. Цитаты из МЯ, МФ и РК сверяются с соответствующей официальной языковой редакцией; при расхождении указывается использованная версия. Перевод не является редактурой аргумента, ответом на критику или исправлением позиции исследователя.
 
+<!-- en -->
 Other authors' terminology is preserved in its own context. Terminological correspondence, semantic similarity and conceptual identity remain distinct. Quotations from MoP, MPh and WM are checked against the corresponding official language edition; discrepancies identify the edition used. Translation is not argument editing, a response to criticism or correction of the researcher's position.
 
-## Расширение словаря / Glossary maintenance
+<!-- ru -->
+## Расширение словаря
+<!-- en -->
+## Glossary maintenance
+<!-- both -->
 
+<!-- ru -->
 Новые соответствия добавляются при реальной необходимости с указанием исходного контекста и статуса: авторское, рабочее или спорное. Изменение установленных авторских терминов требует согласования. Не создаются отдельные дублирующие словари для каждого проекта.
 
+<!-- en -->
 New equivalents are added when needed, with source context and status: author-established, provisional or disputed. Changes to established author terminology require approval. Separate duplicate glossaries are not created for each project.
