@@ -1,4 +1,4 @@
-import json, os, urllib.request, urllib.parse
+import json, os, urllib.request, urllib.parse, urllib.error
 from pathlib import Path
 from datetime import datetime, timezone
 
@@ -6,7 +6,7 @@ OWNER = "ProstoStone"
 ROOT = Path("registry")
 ROOT.mkdir(exist_ok=True)
 def get(path):
-    req = urllib.request.Request("https://api.github.com"+path, headers={"Accept":"application/vnd.github+json","Authorization":"Bearer "+os.environ["GH_TOKEN"],"User-Agent":"workspace-inventory","X-GitHub-Api-Version":"2022-11-28"})
+    req = urllib.request.Request("https://api.github.com"+path, headers={"Accept":"application/vnd.github+json","User-Agent":"workspace-inventory","X-GitHub-Api-Version":"2022-11-28"})
     with urllib.request.urlopen(req, timeout=60) as r:
         return json.load(r)
 def tree(repo, sha, prefix=""):
@@ -38,8 +38,11 @@ for r in sorted(repos,key=lambda x:x["name"].lower()):
     branch=r["default_branch"]
     project={"repository":name,"branch":branch,"scope":"registered" if r["name"].lower() in scope else "pending_review"}
     projects.append(project)
-    if r["size"]==0: continue
-    head=get("/repos/"+name+"/branches/"+urllib.parse.quote(branch,safe=""))
+    try:
+        head=get("/repos/"+name+"/branches/"+urllib.parse.quote(branch,safe=""))
+    except urllib.error.HTTPError as e:
+        if e.code in (404,409) and r["size"]==0: continue
+        raise
     for x in tree(name,head["commit"]["sha"]):
         p=x["path"]
         if name.lower()==OWNER.lower()+"/workspace" and p in ("registry/files.json","registry/inventory-changes.json","registry/work-update-plans.json"): continue
