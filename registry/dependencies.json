@@ -3987,7 +3987,7 @@
   ]
  },
  "/en/index.html": {
-  "sha": "028b20754089126787a8e2a0146573ec49771141",
+  "sha": "607bfdfc84257c75029e02ce95b8a3570837a89f",
   "refs": [
    "/Justresearch/en/index.html",
    "/Justresearch/index.html",
@@ -4004,6 +4004,7 @@
    "/llms.txt",
    "/map/en.html",
    "/map/index.html",
+   "/mapobjections/en/index.html",
    "/mapobjections/index.html",
    "/objections/en/index.html",
    "/objections/index.html",
@@ -4028,7 +4029,7 @@
   "refs": []
  },
  "/index.html": {
-  "sha": "6accbebb7116f0e52cf9fff734a76c767913f990",
+  "sha": "2595ad1b4e187d085c83d7b0955af3b76df8526a",
   "refs": [
    "/Justresearch/en/index.html",
    "/Justresearch/index.html",
@@ -4045,6 +4046,7 @@
    "/llms.txt",
    "/map/en.html",
    "/map/index.html",
+   "/mapobjections/en/index.html",
    "/mapobjections/index.html",
    "/objections/en/index.html",
    "/objections/index.html",
@@ -4236,11 +4238,52 @@
  },
  "/mapobjections/catalog.js": {
   "sha": "5ed47f8ac4c999ba811ffa39e762d9e5cf3031d5",
-  "refs": []
+  "refs": [
+   "/Justresearch/01.html",
+   "/Justresearch/50.html",
+   "/Justresearch/index.html",
+   "/Monophenomenalism/model-1.html",
+   "/Monophenomenalism/model-2.html",
+   "/Monophenomenalism/model-3.html",
+   "/Monophenomenalism/model_en-3.html",
+   "/Monophenomenalism/monophenomenalism-1.html",
+   "/Monophenomenalism/monophenomenalism-2.html",
+   "/Monophenomenalism/monophenomenalism-3.html",
+   "/Monophenomenalism/working_map-1.html",
+   "/Monophenomenalism/working_map-2.html",
+   "/Monophenomenalism/working_map-3.html",
+   "/objections/index.html",
+   "/second-reading/24.html",
+   "/second-reading/25.html",
+   "/second-reading/31.html",
+   "/second-reading/50.html",
+   "/second-reading/51.html"
+  ],
+  "parser_version": 1
  },
  "/mapobjections/en/catalog.js": {
   "sha": "cf973fc156c31787529e043228f53b06a6e6dff2",
-  "refs": []
+  "refs": [
+   "/Justresearch/en/01.html",
+   "/Justresearch/en/50.html",
+   "/Justresearch/en/index.html",
+   "/Monophenomenalism/model_en-1.html",
+   "/Monophenomenalism/model_en-2.html",
+   "/Monophenomenalism/model_en-3.html",
+   "/Monophenomenalism/monophenomenalism_en-1.html",
+   "/Monophenomenalism/monophenomenalism_en-2.html",
+   "/Monophenomenalism/monophenomenalism_en-3.html",
+   "/Monophenomenalism/working_map_en-1.html",
+   "/Monophenomenalism/working_map_en-2.html",
+   "/Monophenomenalism/working_map_en-3.html",
+   "/objections/en/index.html",
+   "/second-reading/en/24.html",
+   "/second-reading/en/25.html",
+   "/second-reading/en/31.html",
+   "/second-reading/en/50.html",
+   "/second-reading/en/51.html"
+  ],
+  "parser_version": 1
  },
  "/mapobjections/en/index.html": {
   "sha": "cc27839aff811a4f7574ef45315cf29de3835e2b",
