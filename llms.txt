@@ -10,6 +10,7 @@
 - [Registry architecture](https://prostostone.github.io/workspace/docs/registry-architecture.md)
 - [Repository registry](https://prostostone.github.io/workspace/registry/repositories.json)
 - [File inventory](https://prostostone.github.io/workspace/registry/files.json)
+- [File dependency graph](https://prostostone.github.io/workspace/registry/dependencies.json)
 - [Work registry](https://prostostone.github.io/workspace/registry/works.json)
 - [Work update plans](https://prostostone.github.io/workspace/registry/work-update-plans.json)
 - [Material catalog (RU/EN)](https://prostostone.github.io/workspace/registry/materials.json)

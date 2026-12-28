@@ -73,6 +73,105 @@ MAP_CATALOGUE_TARGETS = {
 MAP_CATALOGUE_PARSER_VERSION = 1
 
 
+# These published JSON sources contain known, explicit addressing fields.
+# They are not generic JSON URL crawls; descriptions, notes, edges and labels
+# cannot introduce dependencies.
+PROJECT_CATALOGUE = '/projects/catalog.json'
+PRIMARY_CORPUS = '/Monophenomenalism/corpus.json'
+SEMANTIC_MAPS = {'/map/map-data.json', '/map/map-data-en.json'}
+STRUCTURED_JSON_FILES = {PROJECT_CATALOGUE, PRIMARY_CORPUS} | SEMANTIC_MAPS
+STRUCTURED_JSON_PARSER_VERSION = 1
+
+
+def json_object(value, field):
+    if not isinstance(value, dict):
+        raise ValueError(f'Unexpected {field} object')
+    return value
+
+
+def json_rows(value, field):
+    if not isinstance(value, list) or not value:
+        raise ValueError(f'Unexpected {field} list')
+    for row in value:
+        yield json_object(row, field)
+
+
+def json_url(value, *, allow_empty=False):
+    if allow_empty and value == '':
+        return
+    if not isinstance(value, str) or re.search(r'\s', value):
+        raise ValueError('Unexpected URL field')
+    url = urlsplit(value)
+    if url.scheme not in ('http', 'https') or not url.netloc:
+        raise ValueError('Unexpected URL field')
+    yield value
+
+
+def json_url_fields(obj, fields, optional=()):
+    for field in fields:
+        if field in obj or field not in optional:
+            yield from json_url(obj.get(field))
+
+
+def project_catalogue_refs(data):
+    if type(data.get('schema_version')) is not int or data['schema_version'] != 1:
+        raise ValueError('Unexpected project catalogue schema')
+    yield from json_url_fields(data, ('home', 'home_en', 'catalog', 'root_index',
+                                      'primary_library', 'primary_index', 'primary_catalog'))
+    yield from json_url_fields(json_object(data.get('root_guides'), 'root guides'), ('ru', 'en'))
+    yield from json_url_fields(json_object(data.get('publication_catalogs'), 'publication catalogues'),
+                               ('preprints', 'zenodo', 'philarchive'))
+    for work in json_rows(data.get('works'), 'works'):
+        for field in ('urls', 'txt', 'pdf', 'local_reading_edition'):
+            yield from json_url_fields(json_object(work.get(field), field), ('ru', 'en'))
+    for project in json_rows(data.get('projects'), 'projects'):
+        yield from json_url_fields(json_object(project.get('urls'), 'project URLs'), ('ru', 'en'))
+        for field in ('llms', 'guides', 'text_urls', 'graph_data', 'data'):
+            if field in project:
+                yield from json_url_fields(json_object(project[field], field), ('ru', 'en'))
+
+
+def primary_corpus_refs(data):
+    if type(data.get('schemaVersion')) is not int or data['schemaVersion'] != 1:
+        raise ValueError('Unexpected primary corpus schema')
+    yield from json_url_fields(data, ('baseUrl', 'projectCatalog'))
+    yield from json_url_fields(json_object(data.get('sourceGuides'), 'source guides'), ('ru', 'en', 'index'))
+    yield from json_url_fields(json_object(data.get('publicationCatalogs'), 'publication catalogues'),
+                               ('preprints', 'zenodo', 'philarchive'))
+    for work in json_rows(data.get('works'), 'works'):
+        for edition in json_rows(work.get('editions'), 'editions'):
+            yield from json_url_fields(edition, ('fullText', 'pdf', 'fullHtml'), optional=('fullHtml',))
+            parts = edition.get('htmlParts')
+            if not isinstance(parts, list) or not parts:
+                raise ValueError('Unexpected htmlParts list')
+            for part in parts:
+                yield from json_url(part)
+        # External archive URLs and author metadata are not file dependencies.
+
+
+def semantic_map_refs(path, data):
+    seen = set()
+    for node in json_rows(data.get('nodes'), 'semantic map nodes'):
+        ident = node.get('id')
+        if not isinstance(ident, str) or not ident or ident in seen:
+            raise ValueError('Unexpected semantic map node ID')
+        seen.add(ident)
+        fields = ('page', 'en', 'ru') if path.endswith('-en.json') or 'ru' in node else ('page', 'en')
+        for field in fields:
+            # One map node is a linkless placeholder with empty URL strings.
+            yield from json_url(node.get(field), allow_empty=True)
+
+
+def structured_json_refs(path, text):
+    data = json_object(json.loads(text), 'structured JSON')
+    if path == PROJECT_CATALOGUE:
+        yield from project_catalogue_refs(data)
+    elif path == PRIMARY_CORPUS:
+        yield from primary_corpus_refs(data)
+    elif path in SEMANTIC_MAPS:
+        yield from semantic_map_refs(path, data)
+
+
 def search_refs(path, text):
     data = json.loads(text)
     if path in CRITICISM_TARGETS:
@@ -159,6 +258,8 @@ def links(path, text):
         refs = search_refs(path, text)
     elif path in MAP_CATALOGUE_TARGETS:
         refs = map_catalogue_refs(path, text)
+    elif path in STRUCTURED_JSON_FILES:
+        refs = structured_json_refs(path, text)
     elif path.endswith('.html'):
         page = Page()
         page.feed(text)
@@ -192,7 +293,8 @@ def scan(files):
         sha = f['sha']
         cached = old.get(path, {})
         parser_version = (MAP_CATALOGUE_PARSER_VERSION if path in MAP_CATALOGUE_TARGETS
-                          else CRITICISM_PARSER_VERSION if path in CRITICISM_TARGETS else None)
+                          else CRITICISM_PARSER_VERSION if path in CRITICISM_TARGETS
+                          else STRUCTURED_JSON_PARSER_VERSION if path in STRUCTURED_JSON_FILES else None)
         if cached.get('sha') == sha and cached.get('parser_version') == parser_version:
             return path, cached
         url = 'https://raw.githubusercontent.com/{}/{}/{}'.format(
@@ -210,7 +312,8 @@ def scan(files):
             print('::warning::Static references unavailable', path, type(err).__name__)
             return path, None
 
-    sources = sorted(p for p in paths if (p in SEARCH_FILES or p.endswith(('.html','.js','.mjs','.css')))
+    sources = sorted(p for p in paths if (p in SEARCH_FILES or p in STRUCTURED_JSON_FILES
+                                      or p.endswith(('.html','.js','.mjs','.css')))
                      and '/tests/' not in p and '/templates/' not in p)
     with ThreadPoolExecutor(max_workers=6) as pool:
         records = dict(pool.map(read, sources))

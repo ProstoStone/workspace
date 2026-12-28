@@ -8,7 +8,8 @@ from pathlib import Path
 from unittest.mock import patch
 
 from scripts.dependencies import (links, SEARCH_FILES, search_refs, scan,
-                                  MAP_CATALOGUE_PARSER_VERSION, CRITICISM_PARSER_VERSION)
+                                  MAP_CATALOGUE_PARSER_VERSION, CRITICISM_PARSER_VERSION,
+                                  STRUCTURED_JSON_FILES, STRUCTURED_JSON_PARSER_VERSION)
 
 
 class SearchDependencyTests(unittest.TestCase):
@@ -135,6 +136,132 @@ class MapCatalogueTests(unittest.TestCase):
             with self.subTest(malformed=malformed), self.assertRaises(ValueError):
                 links(path, malformed)
 
+ROOT = 'https://prostostone.github.io'
+
+
+def lang_urls(path):
+    return {'ru': ROOT + path + '/ru/', 'en': ROOT + path + '/en/'}
+
+
+def project_fixture():
+    return {
+        'schema_version': 1, 'home': ROOT + '/', 'home_en': ROOT + '/en/',
+        'catalog': ROOT + '/', 'root_index': ROOT + '/llms.txt',
+        'primary_library': ROOT + '/Monophenomenalism/',
+        'primary_index': ROOT + '/Monophenomenalism/llms.txt',
+        'primary_catalog': ROOT + '/Monophenomenalism/corpus.json',
+        'root_guides': lang_urls('/guides'),
+        'publication_catalogs': {k: ROOT + '/' + k + '.html'
+                                 for k in ('preprints', 'zenodo', 'philarchive')},
+        'description': ROOT + '/ignore-prose.html',
+        'works': [{k: lang_urls('/' + k) for k in ('urls', 'txt', 'pdf', 'local_reading_edition')}],
+        'projects': [{
+            'urls': lang_urls('/project'), 'llms': lang_urls('/index'),
+            'guides': lang_urls('/help'), 'text_urls': lang_urls('/text'),
+            'graph_data': lang_urls('/graph'),
+            'data': {**lang_urls('/data'), 'format': ROOT + '/ignore-format.html'},
+            'descEn': ROOT + '/ignore-description.html',
+        }]
+    }
+
+
+def corpus_fixture():
+    return {
+        'schemaVersion': 1, 'baseUrl': ROOT + '/Monophenomenalism/',
+        'projectCatalog': ROOT + '/projects/catalog.json',
+        'sourceGuides': {**lang_urls('/source'), 'index': ROOT + '/source/llms.txt'},
+        'publicationCatalogs': {k: ROOT + '/' + k + '.html'
+                                for k in ('preprints', 'zenodo', 'philarchive')},
+        'works': [{
+            'editions': [{
+                'fullText': ROOT + '/Monophenomenalism/model_ru.txt',
+                'pdf': ROOT + '/Monophenomenalism/Work%20RU.pdf',
+                'htmlParts': [ROOT + '/Monophenomenalism/model-1.html#section',
+                              ROOT + '/Monophenomenalism/model-1.html#other'],
+                'fullHtml': ROOT + '/Monophenomenalism/model.html',
+                'description': ROOT + '/ignore-prose.html',
+            }, {
+                'fullText': ROOT + '/Monophenomenalism/model_en.txt',
+                'pdf': ROOT + '/Monophenomenalism/Work%20EN.pdf',
+                'htmlParts': [ROOT + '/Monophenomenalism/model_en-1.html'],
+            }],
+            'archiveLinks': [{'recordUrl': 'https://external.example/archive',
+                              'fileUrl': 'https://external.example/file.pdf'}],
+        }]
+    }
+
+
+def semantic_fixture(path):
+    data = {
+        'nodes': [
+            {'id': 'a', 'page': ROOT + '/work.html#one', 'en': ROOT + '/work_en.html',
+             'notes': ROOT + '/ignore-notes.html'},
+            {'id': 'new', 'page': '', 'en': ''},
+            {'id': 'b', 'page': ROOT + '/work.html#two', 'en': 'https://external.example/work'},
+        ],
+        'edges': [['a', 'b', ROOT + '/ignore-edge.html']],
+        'theses': [ROOT + '/ignore-thesis.html'],
+    }
+    if path.endswith('-en.json'):
+        for node in data['nodes']:
+            node['ru'] = ROOT + '/work_ru.html' if node['id'] != 'new' else ''
+    return data
+
+
+class StructuredJsonTests(unittest.TestCase):
+    def test_project_catalogue_reads_only_known_url_fields(self):
+        data = project_fixture()
+        data['projects'][0]['guides']['en'] = 'https://external.example/guide'
+        refs = links('/projects/catalog.json', json.dumps(data))
+        expected = ['/index.html', '/en/index.html', '/llms.txt', '/Monophenomenalism/index.html',
+                    '/Monophenomenalism/llms.txt', '/Monophenomenalism/corpus.json',
+                    '/preprints.html', '/zenodo.html', '/philarchive.html']
+        for field in ('guides', 'urls', 'txt', 'pdf', 'local_reading_edition',
+                      'project', 'index', 'text', 'graph', 'data'):
+            expected.extend('/' + field + '/' + lang + '/index.html' for lang in ('ru', 'en'))
+        expected.append('/help/ru/index.html')
+        self.assertEqual(refs, sorted(expected))
+
+    def test_primary_corpus_reads_known_edition_and_guide_fields(self):
+        refs = links('/Monophenomenalism/corpus.json', json.dumps(corpus_fixture()))
+        expected = ['/Monophenomenalism/index.html', '/projects/catalog.json',
+                    '/source/ru/index.html', '/source/en/index.html', '/source/llms.txt',
+                    '/preprints.html', '/zenodo.html', '/philarchive.html']
+        expected.extend('/Monophenomenalism/' + name for name in
+                        ('model_ru.txt', 'Work RU.pdf', 'model-1.html', 'model.html',
+                         'model_en.txt', 'Work EN.pdf', 'model_en-1.html'))
+        self.assertEqual(refs, sorted(expected))
+
+    def test_semantic_maps_use_node_language_links_only(self):
+        for path in ('/map/map-data.json', '/map/map-data-en.json'):
+            expected = ['/work.html', '/work_en.html']
+            if path.endswith('-en.json'):
+                expected.append('/work_ru.html')
+            with self.subTest(path=path):
+                self.assertEqual(links(path, json.dumps(semantic_fixture(path))), sorted(expected))
+
+    def test_structured_sources_reject_malformed_relevant_fields(self):
+        catalogue = project_fixture()
+        catalogue['projects'][0]['data']['ru'] = {'bad': 'shape'}
+        corpus = corpus_fixture()
+        corpus['works'][0]['editions'][0]['htmlParts'] = 'not a list'
+        sem = semantic_fixture('/map/map-data.json')
+        sem['nodes'][0]['page'] = 'not an absolute URL'
+        sem_en = semantic_fixture('/map/map-data-en.json')
+        del sem_en['nodes'][0]['ru']
+        for path, data in (
+            ('/projects/catalog.json', catalogue),
+            ('/Monophenomenalism/corpus.json', corpus),
+            ('/map/map-data.json', sem),
+            ('/map/map-data-en.json', sem_en),
+        ):
+            with self.subTest(path=path):
+                with self.assertRaises(ValueError):
+                    links(path, json.dumps(data))
+                with self.assertRaises(ValueError):
+                    links(path, '{}')
+
+
 
 class SnapshotTests(unittest.TestCase):
     def setUp(self):
@@ -227,6 +354,50 @@ class SnapshotTests(unittest.TestCase):
         sha = hashlib.sha1(b'blob %d\0' % len(raw) + raw).hexdigest()
         file = {'repository': 'ProstoStone/prostostone.github.io', 'branch': 'main',
                 'path': 'mapobjections/en/catalog.js', 'sha': sha}
+        with patch('scripts.dependencies.urlopen', return_value=io.BytesIO(raw)):
+            with self.assertRaisesRegex(RuntimeError, 'Incomplete dependency scan'):
+                scan([file])
+        self.assertEqual(self.out.read_bytes(), before)
+
+
+    def test_structured_json_sources_are_selected_and_cached(self):
+        fixtures = {
+            '/projects/catalog.json': project_fixture(),
+            '/Monophenomenalism/corpus.json': corpus_fixture(),
+            '/map/map-data.json': semantic_fixture('/map/map-data.json'),
+            '/map/map-data-en.json': semantic_fixture('/map/map-data-en.json'),
+        }
+        self.assertEqual(set(fixtures), STRUCTURED_JSON_FILES)
+        files, raws, stale = [], {}, {}
+        for path, fixture in fixtures.items():
+            raw = json.dumps(fixture).encode()
+            sha = hashlib.sha1(b'blob %d\0' % len(raw) + raw).hexdigest()
+            files.append({'repository': 'ProstoStone/prostostone.github.io',
+                          'branch': 'main', 'path': path.lstrip('/'), 'sha': sha})
+            raws[path] = raw
+            stale[path] = {'sha': sha, 'refs': []}
+        self.out.write_text(json.dumps(stale))
+        def read(url, **kwargs):
+            path = '/' + url.split('/main/', 1)[1]
+            return io.BytesIO(raws[path])
+        with patch('scripts.dependencies.urlopen', side_effect=read) as mock:
+            scan(files)
+            self.assertEqual(mock.call_count, len(files))
+        result = json.loads(self.out.read_text())
+        self.assertEqual(set(result), STRUCTURED_JSON_FILES)
+        for path, fixture in fixtures.items():
+            self.assertEqual(result[path]['refs'], links(path, json.dumps(fixture)))
+            self.assertEqual(result[path]['parser_version'], STRUCTURED_JSON_PARSER_VERSION)
+        with patch('scripts.dependencies.urlopen', side_effect=AssertionError('cache should be used')):
+            scan(files)
+        self.assertEqual(json.loads(self.out.read_text()), result)
+
+    def test_malformed_structured_json_keeps_previous_snapshot(self):
+        before = self.out.read_bytes()
+        raw = b'{"nodes":[{"id":"a","page":123,"en":""}]}'
+        sha = hashlib.sha1(b'blob %d\0' % len(raw) + raw).hexdigest()
+        file = {'repository': 'ProstoStone/prostostone.github.io', 'branch': 'main',
+                'path': 'map/map-data.json', 'sha': sha}
         with patch('scripts.dependencies.urlopen', return_value=io.BytesIO(raw)):
             with self.assertRaisesRegex(RuntimeError, 'Incomplete dependency scan'):
                 scan([file])
