@@ -1,0 +1,9 @@
+# Monophenomenalism ecosystem
+
+> Initial documentation for agents; not a substitute for primary works.
+
+- [Agent instructions](https://prostostone.github.io/ecosystem/AGENTS.md)
+- [Russian guide](https://prostostone.github.io/ecosystem/docs/ru/start.md)
+- [English guide](https://prostostone.github.io/ecosystem/docs/en/start.md)
+- [Repository registry](https://prostostone.github.io/ecosystem/registry/repositories.json)
+- [Primary works](https://prostostone.github.io/Monophenomenalism/)
