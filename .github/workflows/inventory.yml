@@ -19,6 +19,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -35,5 +37,10 @@ jobs:
           git add registry/files.json registry/inventory-changes.json registry/work-update-plans.json
           if ! git diff --cached --quiet; then
             git commit -m "Refresh ecosystem file inventory"
-            git push
+            for attempt in 1 2 3; do
+              git pull --rebase || exit 1
+              if git push; then exit 0; fi
+              sleep 3
+            done
+            exit 1
           fi
