@@ -1,6 +1,6 @@
 # Словарь сокращений / Abbreviation glossary
 
-Единый словарь RU/EN для диалогов, документации и задач ИИ. ВС, РП и WS всегда означают Воркспейс (Рабочее пространство), а не всю экосистему. МФ / MPh обозначает философскую позицию, а не автоматически весь проект. Остальные сокращения ниже — рабочие обозначения; при неоднозначности используйте полное название.
+Единый словарь RU/EN для диалогов, документации и задач ИИ. ВС, РП и WS всегда означают Воркспейс (Рабочее пространство), а не всю экосистему. МФ / MPh обозначает философскую позицию, а не автоматически весь проект. Остальные сокращения ниже — рабочие обозначения; при неоднозначности мы используем полное название.
 
 Shared RU/EN glossary for chats, documentation and AI tasks. ВС, РП and WS always mean Workspace, not the entire ecosystem. МФ / MPh denotes the philosophical position, not automatically the whole project. Other abbreviations below are working conventions; use full names when ambiguous.
 
