@@ -12097,6 +12097,13 @@
   "sha": "f811876df599dfacf0a5575627964e265e1c6bae",
   "refs": []
  },
+ "/workspace/index.html": {
+  "sha": "7b5caf0c37e7d5c4e60dc682667aafd47667630b",
+  "refs": [
+   "/workspace/favicon.svg",
+   "/workspace/registry-ui.js"
+  ]
+ },
  "/workspace/registry-ui.js": {
   "sha": "15b9162d6f9dd1fe7a857ec84948839cd7873c80",
   "refs": []
