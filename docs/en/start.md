@@ -4,7 +4,7 @@
 
 Monophenomenalism / Workspace is an open, continuously maintained guide to working with and developing Roman Dudnikov's Monophenomenalism and Model of the Phenomenon ecosystem. It serves developers, researchers, AI agents, search crawlers and other automated systems studying, maintaining or extending the project.
 
-It is a single entry point for newcomers. It should contain technical documentation, instructions, maps, links, file addresses, data formats, component dependencies, working rules and decision records. Contributors should be able to locate materials, identify authoritative sources, determine the impact of changes and verify results independently.
+It is a single professional entry point for contributors intending to work with the ecosystem: to develop, research, maintain and extend it. Workspace is intended for practical project work, not as an introduction to the philosophy. Separate public websites provide accessible explanations and interactive materials for that purpose. It should contain technical documentation, instructions, maps, links, file addresses, data formats, component dependencies, working rules and decision records. Contributors should be able to locate materials, identify authoritative sources, determine the impact of changes and verify results independently.
 
 This repository is not a separate philosophical work. Primary works govern philosophical content; documentation does not replace them. The five theses form the author-controlled core; explanations, research, criticism and technical tools are distinct surrounding layers.
 
