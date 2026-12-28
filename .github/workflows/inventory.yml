@@ -30,8 +30,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: python scripts/inventory.py
       - name: Test generated representations
-      run: python -m unittest discover -s tests -p 'test_reconcile.py'
-    - name: Reconcile work representations
+        run: python -m unittest discover -s tests -p 'test_reconcile.py'
+      - name: Reconcile work representations
         run: python scripts/reconcile.py
       - name: Publish inventory
         run: |
