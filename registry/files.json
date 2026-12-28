@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "scanned_at": "2026-12-28T11:03:42.780119+00:00",
+  "scanned_at": "2026-12-28T11:07:29.868986+00:00",
   "projects": [
     {
       "repository": "ProstoStone/Justresearch",
@@ -5588,8 +5588,8 @@
       "repository": "ProstoStone/workspace",
       "branch": "main",
       "path": ".github/workflows/inventory.yml",
-      "sha": "dd534206ebd6939ca5c6c90cfa08a8c3e646f7ca",
-      "size": 1826,
+      "sha": "879dedf2cc8361c123dbfdc984b1f6a443366066",
+      "size": 1928,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/.github/workflows/inventory.yml",
       "public_url": null
     },
@@ -5669,8 +5669,8 @@
       "repository": "ProstoStone/workspace",
       "branch": "main",
       "path": "docs/en/standards.md",
-      "sha": "aa68a511c47973127c937111d232b000e74c60c5",
-      "size": 1161,
+      "sha": "ebd3f68cbe823ce5557a7d696a775048892890d4",
+      "size": 1130,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/docs/en/standards.md",
       "public_url": null
     },
@@ -5696,8 +5696,8 @@
       "repository": "ProstoStone/workspace",
       "branch": "main",
       "path": "docs/registry-architecture.md",
-      "sha": "5a0882fe522de4c97d62c96f6cb6bdd0e238fb5b",
-      "size": 8996,
+      "sha": "9dbca4f9046e407df684f2397f4ffcd55b00e535",
+      "size": 11482,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/docs/registry-architecture.md",
       "public_url": null
     },
@@ -5750,8 +5750,8 @@
       "repository": "ProstoStone/workspace",
       "branch": "main",
       "path": "docs/ru/standards.md",
-      "sha": "6e37393598cf254ad496d54f2a6b76882175af47",
-      "size": 2103,
+      "sha": "f7c036309140e27c4961e99ef017a2ddecc8b4ad",
+      "size": 2070,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/docs/ru/standards.md",
       "public_url": null
     },
@@ -5858,9 +5858,18 @@
       "repository": "ProstoStone/workspace",
       "branch": "main",
       "path": "scripts/inventory.py",
-      "sha": "a16631a5682a49a3d506d4b8c2054ff8d9112d53",
-      "size": 3204,
+      "sha": "5b3f67fa9457a5b24c409508448d19d856cc16de",
+      "size": 3230,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/scripts/inventory.py",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/workspace",
+      "branch": "main",
+      "path": "scripts/materials.py",
+      "sha": "92d34d9e2f9b075c61a750ac26849a58644d2b8a",
+      "size": 1699,
+      "github_url": "https://github.com/ProstoStone/workspace/blob/main/scripts/materials.py",
       "public_url": null
     },
     {
