@@ -28,3 +28,7 @@ Read docs/ru/start.md or docs/en/start.md and registry/repositories.json before 
 
 
 ВС / WS = Воркспейс / Workspace (always, not the whole ecosystem). Shared RU/EN glossary: https://prostostone.github.io/workspace/docs/abbreviations.md
+
+
+## Реестры / Registries
+Перед изменением файлов прочитайте docs/registry-policy.md и docs/registry-architecture.md. / Before changing files, read docs/registry-policy.md and docs/registry-architecture.md. Use registry/work-update-plans.json when available; verify its freshness and coverage.
