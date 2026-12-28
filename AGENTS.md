@@ -22,7 +22,7 @@ Documentation evolves with the project. Current sources and versions require ver
 
 # Agent instructions / Инструкции для ИИ
 
-Before editing, consultation of docs/ru/start.md or docs/en/start.md and registry/repositories.json is required, together with inspection of the target repository and primary texts. Claims of reading or testing inaccessible material are prohibited. The five theses constitute the author-controlled philosophical core; rewriting them or presenting the conceptual framework as established truth is not permitted. Primary works, explanations, independent research and objections remain distinct. RU/EN semantic parity and author terminology are preserved. Unannounced changes to philosophical meaning, content deletion and changes to unrelated repositories are not permitted. Technical fixes within scope are allowed; substantive philosophical changes require approval. Diffs, links and relevant behavior require verification, and unverified checks are reported. Credentials and private data must not be published.
+Before editing, consultation of docs/ru/start.md or docs/en/start.md and registry/repositories.json is required, together with inspection of the target repository and, for philosophical content, the relevant primary texts. Claims of reading or testing inaccessible material are prohibited. The five theses constitute the author-controlled philosophical core; rewriting them or presenting the conceptual framework as established truth is not permitted. Primary works, explanations, independent research and objections remain distinct. RU/EN semantic parity and author terminology are preserved. Unannounced changes to philosophical meaning, content deletion and changes to unrelated repositories are not permitted. Technical fixes within scope are allowed; substantive philosophical changes require approval. Diffs, links and relevant behavior require verification, and unverified checks are reported. Credentials and private data must not be published.
 
 Перед началом работы необходимо ознакомиться с руководством и реестром, проверить фактические исходники. Пять тезисов составляют авторское ядро; их изменение и представление концепции как доказанной истины недопустимы. Первоисточники, объяснения, исследования и критика разграничиваются. Смысловое соответствие RU/EN сохраняется. Изменение философского смысла требует согласования. Изменения проверяются, непроверенные аспекты явно отмечаются.
 
@@ -31,7 +31,7 @@ Before editing, consultation of docs/ru/start.md or docs/en/start.md and registr
 
 
 ## Реестры / Registries
-Перед изменением файлов необходимо ознакомиться с docs/registry-policy.md и docs/registry-architecture.md. / Before changing files, consultation is required of docs/registry-policy.md and docs/registry-architecture.md. When available, registry/work-update-plans.json serves as the planning source, subject to freshness and coverage checks.
+При работе с реестрами и представлениями произведений применяются docs/registry-policy.md и docs/registry-architecture.md. / Registry and work representation tasks follow docs/registry-policy.md and docs/registry-architecture.md. When available, registry/work-update-plans.json serves as the planning source, subject to freshness and coverage checks.
 
 ## Принципы развития ВС / Workspace development principles
 
