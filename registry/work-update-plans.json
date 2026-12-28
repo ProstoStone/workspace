@@ -1,0 +1,637 @@
+{
+  "schema": 1,
+  "inventory_scanned_at": "2026-12-28T10:31:32.291310+00:00",
+  "note": "Known catalog entries only; found means path exists, not version or content parity. Review references separately.",
+  "works": [
+    {
+      "id": "monophenomenalism",
+      "ru": "Монофеноменализм",
+      "en": "Monophenomenalism",
+      "abbreviation": "МФ / MPh",
+      "representations": [
+        {
+          "language": "ru",
+          "role": "canonical",
+          "format": "txt",
+          "url": "https://prostostone.github.io/Monophenomenalism/monophenomenalism_ru.txt",
+          "repository": "ProstoStone/Monophenomenalism",
+          "path": "monophenomenalism_ru.txt",
+          "status": "catalog_declared",
+          "action": "replace",
+          "inventory_status": "found",
+          "file": {
+            "repository": "ProstoStone/Monophenomenalism",
+            "branch": "main",
+            "path": "monophenomenalism_ru.txt",
+            "sha": "e3862c5b44528da9d6c3624b352f92bc97ebc83a",
+            "size": 89797,
+            "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/monophenomenalism_ru.txt",
+            "public_url": null
+          }
+        },
+        {
+          "language": "en",
+          "role": "canonical",
+          "format": "txt",
+          "url": "https://prostostone.github.io/Monophenomenalism/monophenomenalism_en.txt",
+          "repository": "ProstoStone/Monophenomenalism",
+          "path": "monophenomenalism_en.txt",
+          "status": "catalog_declared",
+          "action": "replace",
+          "inventory_status": "found",
+          "file": {
+            "repository": "ProstoStone/Monophenomenalism",
+            "branch": "main",
+            "path": "monophenomenalism_en.txt",
+            "sha": "2c69220bdee2e4a6ea7c106d4541a12603ebc0e7",
+            "size": 51911,
+            "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/monophenomenalism_en.txt",
+            "public_url": null
+          }
+        },
+        {
+          "language": "ru",
+          "role": "rendition",
+          "format": "html",
+          "url": "https://prostostone.github.io/Monophenomenalism/monophenomenalism-1.html",
+          "repository": "ProstoStone/Monophenomenalism",
+          "path": "monophenomenalism-1.html",
+          "status": "catalog_declared",
+          "action": "rebuild_or_replace",
+          "inventory_status": "found",
+          "file": {
+            "repository": "ProstoStone/Monophenomenalism",
+            "branch": "main",
+            "path": "monophenomenalism-1.html",
+            "sha": "20bade9f0949d026d54447c70cd5879f90e72a90",
+            "size": 30120,
+            "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/monophenomenalism-1.html",
+            "public_url": null
+          }
+        },
+        {
+          "language": "en",
+          "role": "rendition",
+          "format": "html",
+          "url": "https://prostostone.github.io/Monophenomenalism/monophenomenalism_en-1.html",
+          "repository": "ProstoStone/Monophenomenalism",
+          "path": "monophenomenalism_en-1.html",
+          "status": "catalog_declared",
+          "action": "rebuild_or_replace",
+          "inventory_status": "found",
+          "file": {
+            "repository": "ProstoStone/Monophenomenalism",
+            "branch": "main",
+            "path": "monophenomenalism_en-1.html",
+            "sha": "5c8d5d78f1106a9e7972640b79188bb63c877e3e",
+            "size": 19642,
+            "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/monophenomenalism_en-1.html",
+            "public_url": null
+          }
+        },
+        {
+          "language": "ru",
+          "role": "rendition",
+          "format": "pdf",
+          "url": "https://prostostone.github.io/Monophenomenalism/monophenomenalism.pdf",
+          "repository": "ProstoStone/Monophenomenalism",
+          "path": "monophenomenalism.pdf",
+          "status": "catalog_declared",
+          "action": "rebuild_or_replace",
+          "inventory_status": "found",
+          "file": {
+            "repository": "ProstoStone/Monophenomenalism",
+            "branch": "main",
+            "path": "monophenomenalism.pdf",
+            "sha": "87df01b76752b9f97366ccd3b820805a3bd130af",
+            "size": 336106,
+            "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/monophenomenalism.pdf",
+            "public_url": null
+          }
+        },
+        {
+          "language": "en",
+          "role": "rendition",
+          "format": "pdf",
+          "url": "https://prostostone.github.io/Monophenomenalism/Monophenomenalism.%20English%20Translation.%20Draft%20v1.pdf",
+          "repository": "ProstoStone/Monophenomenalism",
+          "path": "Monophenomenalism. English Translation. Draft v1.pdf",
+          "status": "catalog_declared",
+          "action": "rebuild_or_replace",
+          "inventory_status": "found",
+          "file": {
+            "repository": "ProstoStone/Monophenomenalism",
+            "branch": "main",
+            "path": "Monophenomenalism. English Translation. Draft v1.pdf",
+            "sha": "e688c5483a80f9374259aaadbdb2463124d9b43e",
+            "size": 708147,
+            "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/Monophenomenalism.%20English%20Translation.%20Draft%20v1.pdf",
+            "public_url": null
+          }
+        },
+        {
+          "language": "ru",
+          "role": "mirror",
+          "format": "html",
+          "url": "https://prostostone.github.io/yavlenie/works/monophenomenalism/",
+          "repository": "ProstoStone/yavlenie",
+          "path": "works/monophenomenalism/index.html",
+          "status": "catalog_declared",
+          "action": "verify_and_sync",
+          "inventory_status": "not_found",
+          "file": null
+        },
+        {
+          "language": "en",
+          "role": "mirror",
+          "format": "html",
+          "url": "https://prostostone.github.io/yavlenie/en/works/monophenomenalism/",
+          "repository": "ProstoStone/yavlenie",
+          "path": "en/works/monophenomenalism/index.html",
+          "status": "catalog_declared",
+          "action": "verify_and_sync",
+          "inventory_status": "not_found",
+          "file": null
+        }
+      ],
+      "review": [
+        {
+          "id": "semantic-map",
+          "ru": "Карта смыслов",
+          "en": "Semantic Map",
+          "urls": {
+            "ru": "https://prostostone.github.io/map/",
+            "en": "https://prostostone.github.io/map/en.html"
+          },
+          "action": "review_not_replace"
+        },
+        {
+          "id": "objections-map",
+          "ru": "Карта возражений",
+          "en": "Map of Objections",
+          "urls": {
+            "ru": "https://prostostone.github.io/mapobjections/"
+          },
+          "action": "review_not_replace"
+        },
+        {
+          "id": "phenomenon",
+          "ru": "Явление",
+          "en": "Phenomenon",
+          "urls": {
+            "ru": "https://prostostone.github.io/yavlenie/",
+            "en": "https://prostostone.github.io/yavlenie/en/"
+          },
+          "action": "review_not_replace"
+        },
+        {
+          "id": "second-reading",
+          "ru": "Второе чтение",
+          "en": "Second Reading",
+          "urls": {
+            "ru": "https://prostostone.github.io/second-reading/",
+            "en": "https://prostostone.github.io/second-reading/en/"
+          },
+          "action": "review_not_replace"
+        },
+        {
+          "id": "ordinary-life",
+          "ru": "Обычное дело",
+          "en": "Everyday Things",
+          "urls": {
+            "ru": "https://prostostone.github.io/Justresearch/",
+            "en": "https://prostostone.github.io/Justresearch/en/"
+          },
+          "action": "review_not_replace"
+        },
+        {
+          "id": "search",
+          "ru": "Поиск по работам",
+          "en": "Search the works",
+          "urls": {
+            "ru": "https://prostostone.github.io/search/",
+            "en": "https://prostostone.github.io/search/"
+          },
+          "action": "review_not_replace"
+        }
+      ]
+    },
+    {
+      "id": "model",
+      "ru": "Модель явления",
+      "en": "Model of the Phenomenon",
+      "abbreviation": "МЯ / MoP",
+      "representations": [
+        {
+          "language": "ru",
+          "role": "canonical",
+          "format": "txt",
+          "url": "https://prostostone.github.io/Monophenomenalism/model_ru.txt",
+          "repository": "ProstoStone/Monophenomenalism",
+          "path": "model_ru.txt",
+          "status": "catalog_declared",
+          "action": "replace",
+          "inventory_status": "found",
+          "file": {
+            "repository": "ProstoStone/Monophenomenalism",
+            "branch": "main",
+            "path": "model_ru.txt",
+            "sha": "ccea5853dd7ffd109cadd29de519db0b06926ace",
+            "size": 117140,
+            "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/model_ru.txt",
+            "public_url": null
+          }
+        },
+        {
+          "language": "en",
+          "role": "canonical",
+          "format": "txt",
+          "url": "https://prostostone.github.io/Monophenomenalism/model_en.txt",
+          "repository": "ProstoStone/Monophenomenalism",
+          "path": "model_en.txt",
+          "status": "catalog_declared",
+          "action": "replace",
+          "inventory_status": "found",
+          "file": {
+            "repository": "ProstoStone/Monophenomenalism",
+            "branch": "main",
+            "path": "model_en.txt",
+            "sha": "3b545dc29e3f1836297d90b1452c29f6afbd7890",
+            "size": 78338,
+            "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/model_en.txt",
+            "public_url": null
+          }
+        },
+        {
+          "language": "ru",
+          "role": "rendition",
+          "format": "html",
+          "url": "https://prostostone.github.io/Monophenomenalism/model-1.html",
+          "repository": "ProstoStone/Monophenomenalism",
+          "path": "model-1.html",
+          "status": "catalog_declared",
+          "action": "rebuild_or_replace",
+          "inventory_status": "found",
+          "file": {
+            "repository": "ProstoStone/Monophenomenalism",
+            "branch": "main",
+            "path": "model-1.html",
+            "sha": "08824d09865b9c4caa8f9114c5b32969e13e6c3b",
+            "size": 32349,
+            "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/model-1.html",
+            "public_url": null
+          }
+        },
+        {
+          "language": "en",
+          "role": "rendition",
+          "format": "html",
+          "url": "https://prostostone.github.io/Monophenomenalism/model_en-1.html",
+          "repository": "ProstoStone/Monophenomenalism",
+          "path": "model_en-1.html",
+          "status": "catalog_declared",
+          "action": "rebuild_or_replace",
+          "inventory_status": "found",
+          "file": {
+            "repository": "ProstoStone/Monophenomenalism",
+            "branch": "main",
+            "path": "model_en-1.html",
+            "sha": "943ed36851a3ce9162f2d2e63e9165dd6ec90c51",
+            "size": 29281,
+            "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/model_en-1.html",
+            "public_url": null
+          }
+        },
+        {
+          "language": "ru",
+          "role": "rendition",
+          "format": "pdf",
+          "url": "https://prostostone.github.io/Monophenomenalism/model.pdf",
+          "repository": "ProstoStone/Monophenomenalism",
+          "path": "model.pdf",
+          "status": "catalog_declared",
+          "action": "rebuild_or_replace",
+          "inventory_status": "found",
+          "file": {
+            "repository": "ProstoStone/Monophenomenalism",
+            "branch": "main",
+            "path": "model.pdf",
+            "sha": "ebab659c6c492f2b66c2993624745dc1d36df805",
+            "size": 464202,
+            "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/model.pdf",
+            "public_url": null
+          }
+        },
+        {
+          "language": "en",
+          "role": "rendition",
+          "format": "pdf",
+          "url": "https://prostostone.github.io/Monophenomenalism/Model%20of%20the%20Phenomenon.%20English%20Translation.%20Draft%20v2.pdf",
+          "repository": "ProstoStone/Monophenomenalism",
+          "path": "Model of the Phenomenon. English Translation. Draft v2.pdf",
+          "status": "catalog_declared",
+          "action": "rebuild_or_replace",
+          "inventory_status": "found",
+          "file": {
+            "repository": "ProstoStone/Monophenomenalism",
+            "branch": "main",
+            "path": "Model of the Phenomenon. English Translation. Draft v2.pdf",
+            "sha": "c2a808389e4593f1cc4bd640edc0557821998c67",
+            "size": 582808,
+            "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/Model%20of%20the%20Phenomenon.%20English%20Translation.%20Draft%20v2.pdf",
+            "public_url": null
+          }
+        },
+        {
+          "language": "ru",
+          "role": "mirror",
+          "format": "html",
+          "url": "https://prostostone.github.io/yavlenie/works/model/",
+          "repository": "ProstoStone/yavlenie",
+          "path": "works/model/index.html",
+          "status": "catalog_declared",
+          "action": "verify_and_sync",
+          "inventory_status": "not_found",
+          "file": null
+        },
+        {
+          "language": "en",
+          "role": "mirror",
+          "format": "html",
+          "url": "https://prostostone.github.io/yavlenie/en/works/model/",
+          "repository": "ProstoStone/yavlenie",
+          "path": "en/works/model/index.html",
+          "status": "catalog_declared",
+          "action": "verify_and_sync",
+          "inventory_status": "not_found",
+          "file": null
+        }
+      ],
+      "review": [
+        {
+          "id": "semantic-map",
+          "ru": "Карта смыслов",
+          "en": "Semantic Map",
+          "urls": {
+            "ru": "https://prostostone.github.io/map/",
+            "en": "https://prostostone.github.io/map/en.html"
+          },
+          "action": "review_not_replace"
+        },
+        {
+          "id": "objections-map",
+          "ru": "Карта возражений",
+          "en": "Map of Objections",
+          "urls": {
+            "ru": "https://prostostone.github.io/mapobjections/"
+          },
+          "action": "review_not_replace"
+        },
+        {
+          "id": "phenomenon",
+          "ru": "Явление",
+          "en": "Phenomenon",
+          "urls": {
+            "ru": "https://prostostone.github.io/yavlenie/",
+            "en": "https://prostostone.github.io/yavlenie/en/"
+          },
+          "action": "review_not_replace"
+        },
+        {
+          "id": "second-reading",
+          "ru": "Второе чтение",
+          "en": "Second Reading",
+          "urls": {
+            "ru": "https://prostostone.github.io/second-reading/",
+            "en": "https://prostostone.github.io/second-reading/en/"
+          },
+          "action": "review_not_replace"
+        },
+        {
+          "id": "ordinary-life",
+          "ru": "Обычное дело",
+          "en": "Everyday Things",
+          "urls": {
+            "ru": "https://prostostone.github.io/Justresearch/",
+            "en": "https://prostostone.github.io/Justresearch/en/"
+          },
+          "action": "review_not_replace"
+        },
+        {
+          "id": "search",
+          "ru": "Поиск по работам",
+          "en": "Search the works",
+          "urls": {
+            "ru": "https://prostostone.github.io/search/",
+            "en": "https://prostostone.github.io/search/"
+          },
+          "action": "review_not_replace"
+        }
+      ]
+    },
+    {
+      "id": "working-map",
+      "ru": "Рабочая карта",
+      "en": "Working Map",
+      "abbreviation": "РК / WM",
+      "representations": [
+        {
+          "language": "ru",
+          "role": "canonical",
+          "format": "txt",
+          "url": "https://prostostone.github.io/Monophenomenalism/working_map_ru.txt",
+          "repository": "ProstoStone/Monophenomenalism",
+          "path": "working_map_ru.txt",
+          "status": "catalog_declared",
+          "action": "replace",
+          "inventory_status": "found",
+          "file": {
+            "repository": "ProstoStone/Monophenomenalism",
+            "branch": "main",
+            "path": "working_map_ru.txt",
+            "sha": "23adb71f246a1420721fe5795505da5622448432",
+            "size": 240821,
+            "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/working_map_ru.txt",
+            "public_url": null
+          }
+        },
+        {
+          "language": "en",
+          "role": "canonical",
+          "format": "txt",
+          "url": "https://prostostone.github.io/Monophenomenalism/working_map_en.txt",
+          "repository": "ProstoStone/Monophenomenalism",
+          "path": "working_map_en.txt",
+          "status": "catalog_declared",
+          "action": "replace",
+          "inventory_status": "found",
+          "file": {
+            "repository": "ProstoStone/Monophenomenalism",
+            "branch": "main",
+            "path": "working_map_en.txt",
+            "sha": "f83b511d0444176b43d437933d703c5fef931fe1",
+            "size": 141876,
+            "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/working_map_en.txt",
+            "public_url": null
+          }
+        },
+        {
+          "language": "ru",
+          "role": "rendition",
+          "format": "html",
+          "url": "https://prostostone.github.io/Monophenomenalism/working_map-1.html",
+          "repository": "ProstoStone/Monophenomenalism",
+          "path": "working_map-1.html",
+          "status": "catalog_declared",
+          "action": "rebuild_or_replace",
+          "inventory_status": "found",
+          "file": {
+            "repository": "ProstoStone/Monophenomenalism",
+            "branch": "main",
+            "path": "working_map-1.html",
+            "sha": "7f1600ff8676c6b7d6a3f6f470a9531b6b103723",
+            "size": 83687,
+            "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/working_map-1.html",
+            "public_url": null
+          }
+        },
+        {
+          "language": "en",
+          "role": "rendition",
+          "format": "html",
+          "url": "https://prostostone.github.io/Monophenomenalism/working_map_en-1.html",
+          "repository": "ProstoStone/Monophenomenalism",
+          "path": "working_map_en-1.html",
+          "status": "catalog_declared",
+          "action": "rebuild_or_replace",
+          "inventory_status": "found",
+          "file": {
+            "repository": "ProstoStone/Monophenomenalism",
+            "branch": "main",
+            "path": "working_map_en-1.html",
+            "sha": "574e10d4550f83d95f90506f729cfa28ab6977f3",
+            "size": 59808,
+            "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/working_map_en-1.html",
+            "public_url": null
+          }
+        },
+        {
+          "language": "ru",
+          "role": "rendition",
+          "format": "pdf",
+          "url": "https://prostostone.github.io/Monophenomenalism/working_map.pdf",
+          "repository": "ProstoStone/Monophenomenalism",
+          "path": "working_map.pdf",
+          "status": "catalog_declared",
+          "action": "rebuild_or_replace",
+          "inventory_status": "found",
+          "file": {
+            "repository": "ProstoStone/Monophenomenalism",
+            "branch": "main",
+            "path": "working_map.pdf",
+            "sha": "b7c123ce8953c7a00ba378689ffbd3fa11f404b6",
+            "size": 1169251,
+            "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/working_map.pdf",
+            "public_url": null
+          }
+        },
+        {
+          "language": "en",
+          "role": "rendition",
+          "format": "pdf",
+          "url": "https://prostostone.github.io/Monophenomenalism/working_map_en.pdf",
+          "repository": "ProstoStone/Monophenomenalism",
+          "path": "working_map_en.pdf",
+          "status": "catalog_declared",
+          "action": "rebuild_or_replace",
+          "inventory_status": "found",
+          "file": {
+            "repository": "ProstoStone/Monophenomenalism",
+            "branch": "main",
+            "path": "working_map_en.pdf",
+            "sha": "718417069a482de762fceeea5857a6ec62984d93",
+            "size": 1045402,
+            "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/working_map_en.pdf",
+            "public_url": null
+          }
+        },
+        {
+          "language": "ru",
+          "role": "mirror",
+          "format": "html",
+          "url": "https://prostostone.github.io/yavlenie/works/working-map/",
+          "repository": "ProstoStone/yavlenie",
+          "path": "works/working-map/index.html",
+          "status": "catalog_declared",
+          "action": "verify_and_sync",
+          "inventory_status": "not_found",
+          "file": null
+        },
+        {
+          "language": "en",
+          "role": "mirror",
+          "format": "html",
+          "url": "https://prostostone.github.io/yavlenie/en/works/working-map/",
+          "repository": "ProstoStone/yavlenie",
+          "path": "en/works/working-map/index.html",
+          "status": "catalog_declared",
+          "action": "verify_and_sync",
+          "inventory_status": "not_found",
+          "file": null
+        }
+      ],
+      "review": [
+        {
+          "id": "semantic-map",
+          "ru": "Карта смыслов",
+          "en": "Semantic Map",
+          "urls": {
+            "ru": "https://prostostone.github.io/map/",
+            "en": "https://prostostone.github.io/map/en.html"
+          },
+          "action": "review_not_replace"
+        },
+        {
+          "id": "phenomenon",
+          "ru": "Явление",
+          "en": "Phenomenon",
+          "urls": {
+            "ru": "https://prostostone.github.io/yavlenie/",
+            "en": "https://prostostone.github.io/yavlenie/en/"
+          },
+          "action": "review_not_replace"
+        },
+        {
+          "id": "second-reading",
+          "ru": "Второе чтение",
+          "en": "Second Reading",
+          "urls": {
+            "ru": "https://prostostone.github.io/second-reading/",
+            "en": "https://prostostone.github.io/second-reading/en/"
+          },
+          "action": "review_not_replace"
+        },
+        {
+          "id": "ordinary-life",
+          "ru": "Обычное дело",
+          "en": "Everyday Things",
+          "urls": {
+            "ru": "https://prostostone.github.io/Justresearch/",
+            "en": "https://prostostone.github.io/Justresearch/en/"
+          },
+          "action": "review_not_replace"
+        },
+        {
+          "id": "search",
+          "ru": "Поиск по работам",
+          "en": "Search the works",
+          "urls": {
+            "ru": "https://prostostone.github.io/search/",
+            "en": "https://prostostone.github.io/search/"
+          },
+          "action": "review_not_replace"
+        }
+      ]
+    }
+  ]
+}
