@@ -147,15 +147,15 @@ Initial version. Repository inventory checked against GitHub on 28 December 2026
 
 # Словарь сокращений / Abbreviation glossary
 
-Единый словарь RU/EN для диалогов, документации и задач ИИ. ВС и WS всегда означают Воркспейс, а не всю экосистему. МФ / MP обозначает философскую позицию, а не автоматически весь проект. Остальные сокращения ниже — рабочие обозначения; при неоднозначности используйте полное название.
+Единый словарь RU/EN для диалогов, документации и задач ИИ. ВС и WS всегда означают Воркспейс, а не всю экосистему. МФ / MPh обозначает философскую позицию, а не автоматически весь проект. Остальные сокращения ниже — рабочие обозначения; при неоднозначности используйте полное название.
 
-Shared RU/EN glossary for chats, documentation and AI tasks. ВС and WS always mean Workspace, not the entire ecosystem. МФ / MP denotes the philosophical position, not automatically the whole project. Other abbreviations below are working conventions; use full names when ambiguous.
+Shared RU/EN glossary for chats, documentation and AI tasks. ВС and WS always mean Workspace, not the entire ecosystem. МФ / MPh denotes the philosophical position, not automatically the whole project. Other abbreviations below are working conventions; use full names when ambiguous.
 
-## МФ / MP — Монофеноменализм / Monophenomenalism
+## МФ / MPh — Монофеноменализм / Monophenomenalism
 https://prostostone.github.io/Monophenomenalism/monophenomenalism-1.html
 https://prostostone.github.io/Monophenomenalism/monophenomenalism_en-1.html
 
-## МЯ / MPo — Модель явления / Model of the Phenomenon
+## МЯ / MoP — Модель явления / Model of the Phenomenon
 https://prostostone.github.io/Monophenomenalism/model-1.html
 https://prostostone.github.io/Monophenomenalism/model_en-1.html
 
@@ -201,4 +201,4 @@ https://prostostone.github.io/
 Термины / Terms: https://prostostone.github.io/Monophenomenalism/model_ru.txt
 https://prostostone.github.io/Monophenomenalism/model_en.txt
 
-MPo intentionally distinguishes Model of the Phenomenon from MP (Monophenomenalism). Однобуквенные сокращения терминов использовать только в явно заданном контексте. / Single-letter term abbreviations require explicit context.
+MPh and MoP distinguish Monophenomenalism and Model of the Phenomenon. MP is not used as an abbreviation. Однобуквенные сокращения терминов использовать только в явно заданном контексте. / Single-letter term abbreviations require explicit context.
