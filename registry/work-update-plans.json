@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "inventory_scanned_at": "2026-12-28T10:31:32.291310+00:00",
-  "note": "Known catalog entries only; found means path exists, not version or content parity. Review references separately.",
+  "note": "Known catalog entries only; found confirms a repository path, generated_sources_found confirms listed build inputs, and reachable confirms HTTP access. None establishes version or content parity. Review references separately.",
   "works": [
     {
       "id": "monophenomenalism",
@@ -138,8 +138,137 @@
           "path": "works/monophenomenalism/index.html",
           "status": "catalog_declared",
           "action": "verify_and_sync",
-          "inventory_status": "not_found",
-          "file": null
+          "publication_kind": "generated",
+          "output_path": "works/monophenomenalism/index.html",
+          "source_paths": [
+            "originals/monophenomenalism-1.html",
+            "originals/monophenomenalism-2.html",
+            "originals/monophenomenalism-3.html"
+          ],
+          "generator_paths": [
+            "original_works.py",
+            "build.py",
+            "originals/works.json",
+            "pdf_export.py",
+            "requirements.txt",
+            ".github/workflows/pages.yml"
+          ],
+          "inventory_status": "generated_sources_found",
+          "file": null,
+          "source_files": [
+            {
+              "path": "originals/monophenomenalism-1.html",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": "originals/monophenomenalism-1.html",
+                "sha": "1dad6794f24c217023fe3bc347b699b618e4bde6",
+                "size": 27968,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/monophenomenalism-1.html",
+                "public_url": null
+              }
+            },
+            {
+              "path": "originals/monophenomenalism-2.html",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": "originals/monophenomenalism-2.html",
+                "sha": "f9c161446c909b6a0aedcae9425deb11324a169e",
+                "size": 37197,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/monophenomenalism-2.html",
+                "public_url": null
+              }
+            },
+            {
+              "path": "originals/monophenomenalism-3.html",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": "originals/monophenomenalism-3.html",
+                "sha": "62b6e8034a183e01eecbcfc8cb43d5f5b65c347b",
+                "size": 37003,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/monophenomenalism-3.html",
+                "public_url": null
+              }
+            }
+          ],
+          "generator_files": [
+            {
+              "path": "original_works.py",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": "original_works.py",
+                "sha": "88f475d8798c83d20bb4754221d44c3b31260cf5",
+                "size": 7000,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/original_works.py",
+                "public_url": null
+              }
+            },
+            {
+              "path": "build.py",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": "build.py",
+                "sha": "567341ce9f62d4ef090dc95c05e3616ab82db40c",
+                "size": 31534,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/build.py",
+                "public_url": null
+              }
+            },
+            {
+              "path": "originals/works.json",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": "originals/works.json",
+                "sha": "a2fe64cadfcfc2dbd3bfcca2ef3b9ba915769e8e",
+                "size": 2053,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/works.json",
+                "public_url": null
+              }
+            },
+            {
+              "path": "pdf_export.py",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": "pdf_export.py",
+                "sha": "c339104df08bb8d243575ea796ce5afb011f50fe",
+                "size": 2993,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/pdf_export.py",
+                "public_url": null
+              }
+            },
+            {
+              "path": "requirements.txt",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": "requirements.txt",
+                "sha": "254b003a7f553425856916637e53bcf7dc5ad3d0",
+                "size": 30,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/requirements.txt",
+                "public_url": null
+              }
+            },
+            {
+              "path": ".github/workflows/pages.yml",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": ".github/workflows/pages.yml",
+                "sha": "8bee6f7686c56cb0ba9552b87b7efe92023e8ca4",
+                "size": 984,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/.github/workflows/pages.yml",
+                "public_url": null
+              }
+            }
+          ],
+          "publication_status": "reachable",
+          "publication_http_status": 200
         },
         {
           "language": "en",
@@ -150,8 +279,137 @@
           "path": "en/works/monophenomenalism/index.html",
           "status": "catalog_declared",
           "action": "verify_and_sync",
-          "inventory_status": "not_found",
-          "file": null
+          "publication_kind": "generated",
+          "output_path": "en/works/monophenomenalism/index.html",
+          "source_paths": [
+            "originals/monophenomenalism_en-1.html",
+            "originals/monophenomenalism_en-2.html",
+            "originals/monophenomenalism_en-3.html"
+          ],
+          "generator_paths": [
+            "original_works.py",
+            "build.py",
+            "originals/works.json",
+            "pdf_export.py",
+            "requirements.txt",
+            ".github/workflows/pages.yml"
+          ],
+          "inventory_status": "generated_sources_found",
+          "file": null,
+          "source_files": [
+            {
+              "path": "originals/monophenomenalism_en-1.html",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": "originals/monophenomenalism_en-1.html",
+                "sha": "1f9bf13acf6339af797fb3572c62e2f93e496bcc",
+                "size": 17487,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/monophenomenalism_en-1.html",
+                "public_url": null
+              }
+            },
+            {
+              "path": "originals/monophenomenalism_en-2.html",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": "originals/monophenomenalism_en-2.html",
+                "sha": "1819336cb68d472ff640da9d9f70e8513f667b3c",
+                "size": 22498,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/monophenomenalism_en-2.html",
+                "public_url": null
+              }
+            },
+            {
+              "path": "originals/monophenomenalism_en-3.html",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": "originals/monophenomenalism_en-3.html",
+                "sha": "392b99b5ccd3506af93265e0034920b79f3b167b",
+                "size": 24153,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/monophenomenalism_en-3.html",
+                "public_url": null
+              }
+            }
+          ],
+          "generator_files": [
+            {
+              "path": "original_works.py",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": "original_works.py",
+                "sha": "88f475d8798c83d20bb4754221d44c3b31260cf5",
+                "size": 7000,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/original_works.py",
+                "public_url": null
+              }
+            },
+            {
+              "path": "build.py",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": "build.py",
+                "sha": "567341ce9f62d4ef090dc95c05e3616ab82db40c",
+                "size": 31534,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/build.py",
+                "public_url": null
+              }
+            },
+            {
+              "path": "originals/works.json",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": "originals/works.json",
+                "sha": "a2fe64cadfcfc2dbd3bfcca2ef3b9ba915769e8e",
+                "size": 2053,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/works.json",
+                "public_url": null
+              }
+            },
+            {
+              "path": "pdf_export.py",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": "pdf_export.py",
+                "sha": "c339104df08bb8d243575ea796ce5afb011f50fe",
+                "size": 2993,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/pdf_export.py",
+                "public_url": null
+              }
+            },
+            {
+              "path": "requirements.txt",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": "requirements.txt",
+                "sha": "254b003a7f553425856916637e53bcf7dc5ad3d0",
+                "size": 30,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/requirements.txt",
+                "public_url": null
+              }
+            },
+            {
+              "path": ".github/workflows/pages.yml",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": ".github/workflows/pages.yml",
+                "sha": "8bee6f7686c56cb0ba9552b87b7efe92023e8ca4",
+                "size": 984,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/.github/workflows/pages.yml",
+                "public_url": null
+              }
+            }
+          ],
+          "publication_status": "reachable",
+          "publication_http_status": 200
         }
       ],
       "review": [
@@ -351,8 +609,137 @@
           "path": "works/model/index.html",
           "status": "catalog_declared",
           "action": "verify_and_sync",
-          "inventory_status": "not_found",
-          "file": null
+          "publication_kind": "generated",
+          "output_path": "works/model/index.html",
+          "source_paths": [
+            "originals/model-1.html",
+            "originals/model-2.html",
+            "originals/model-3.html"
+          ],
+          "generator_paths": [
+            "original_works.py",
+            "build.py",
+            "originals/works.json",
+            "pdf_export.py",
+            "requirements.txt",
+            ".github/workflows/pages.yml"
+          ],
+          "inventory_status": "generated_sources_found",
+          "file": null,
+          "source_files": [
+            {
+              "path": "originals/model-1.html",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": "originals/model-1.html",
+                "sha": "eed5e20b52d1f06265e2d53485302d1e2cb13daa",
+                "size": 20382,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/model-1.html",
+                "public_url": null
+              }
+            },
+            {
+              "path": "originals/model-2.html",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": "originals/model-2.html",
+                "sha": "8d9aa2ce478f243ff681b7f7ec42587e00dfbef8",
+                "size": 64601,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/model-2.html",
+                "public_url": null
+              }
+            },
+            {
+              "path": "originals/model-3.html",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": "originals/model-3.html",
+                "sha": "866d4afb76fccea87986d4446048f6253934ac04",
+                "size": 45537,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/model-3.html",
+                "public_url": null
+              }
+            }
+          ],
+          "generator_files": [
+            {
+              "path": "original_works.py",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": "original_works.py",
+                "sha": "88f475d8798c83d20bb4754221d44c3b31260cf5",
+                "size": 7000,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/original_works.py",
+                "public_url": null
+              }
+            },
+            {
+              "path": "build.py",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": "build.py",
+                "sha": "567341ce9f62d4ef090dc95c05e3616ab82db40c",
+                "size": 31534,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/build.py",
+                "public_url": null
+              }
+            },
+            {
+              "path": "originals/works.json",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": "originals/works.json",
+                "sha": "a2fe64cadfcfc2dbd3bfcca2ef3b9ba915769e8e",
+                "size": 2053,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/works.json",
+                "public_url": null
+              }
+            },
+            {
+              "path": "pdf_export.py",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": "pdf_export.py",
+                "sha": "c339104df08bb8d243575ea796ce5afb011f50fe",
+                "size": 2993,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/pdf_export.py",
+                "public_url": null
+              }
+            },
+            {
+              "path": "requirements.txt",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": "requirements.txt",
+                "sha": "254b003a7f553425856916637e53bcf7dc5ad3d0",
+                "size": 30,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/requirements.txt",
+                "public_url": null
+              }
+            },
+            {
+              "path": ".github/workflows/pages.yml",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": ".github/workflows/pages.yml",
+                "sha": "8bee6f7686c56cb0ba9552b87b7efe92023e8ca4",
+                "size": 984,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/.github/workflows/pages.yml",
+                "public_url": null
+              }
+            }
+          ],
+          "publication_status": "reachable",
+          "publication_http_status": 200
         },
         {
           "language": "en",
@@ -363,8 +750,137 @@
           "path": "en/works/model/index.html",
           "status": "catalog_declared",
           "action": "verify_and_sync",
-          "inventory_status": "not_found",
-          "file": null
+          "publication_kind": "generated",
+          "output_path": "en/works/model/index.html",
+          "source_paths": [
+            "originals/model_en-1.html",
+            "originals/model_en-2.html",
+            "originals/model_en-3.html"
+          ],
+          "generator_paths": [
+            "original_works.py",
+            "build.py",
+            "originals/works.json",
+            "pdf_export.py",
+            "requirements.txt",
+            ".github/workflows/pages.yml"
+          ],
+          "inventory_status": "generated_sources_found",
+          "file": null,
+          "source_files": [
+            {
+              "path": "originals/model_en-1.html",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": "originals/model_en-1.html",
+                "sha": "10abca14f72afc3c31e9c4fd48cafec5e081c284",
+                "size": 16862,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/model_en-1.html",
+                "public_url": null
+              }
+            },
+            {
+              "path": "originals/model_en-2.html",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": "originals/model_en-2.html",
+                "sha": "06663cba3b6cf330497fb4ca649331298d2ddd90",
+                "size": 44569,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/model_en-2.html",
+                "public_url": null
+              }
+            },
+            {
+              "path": "originals/model_en-3.html",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": "originals/model_en-3.html",
+                "sha": "688f8d8fd44cd5f5c7fd7a97cf38b94191c271ae",
+                "size": 31490,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/model_en-3.html",
+                "public_url": null
+              }
+            }
+          ],
+          "generator_files": [
+            {
+              "path": "original_works.py",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": "original_works.py",
+                "sha": "88f475d8798c83d20bb4754221d44c3b31260cf5",
+                "size": 7000,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/original_works.py",
+                "public_url": null
+              }
+            },
+            {
+              "path": "build.py",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": "build.py",
+                "sha": "567341ce9f62d4ef090dc95c05e3616ab82db40c",
+                "size": 31534,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/build.py",
+                "public_url": null
+              }
+            },
+            {
+              "path": "originals/works.json",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": "originals/works.json",
+                "sha": "a2fe64cadfcfc2dbd3bfcca2ef3b9ba915769e8e",
+                "size": 2053,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/works.json",
+                "public_url": null
+              }
+            },
+            {
+              "path": "pdf_export.py",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": "pdf_export.py",
+                "sha": "c339104df08bb8d243575ea796ce5afb011f50fe",
+                "size": 2993,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/pdf_export.py",
+                "public_url": null
+              }
+            },
+            {
+              "path": "requirements.txt",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": "requirements.txt",
+                "sha": "254b003a7f553425856916637e53bcf7dc5ad3d0",
+                "size": 30,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/requirements.txt",
+                "public_url": null
+              }
+            },
+            {
+              "path": ".github/workflows/pages.yml",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": ".github/workflows/pages.yml",
+                "sha": "8bee6f7686c56cb0ba9552b87b7efe92023e8ca4",
+                "size": 984,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/.github/workflows/pages.yml",
+                "public_url": null
+              }
+            }
+          ],
+          "publication_status": "reachable",
+          "publication_http_status": 200
         }
       ],
       "review": [
@@ -564,8 +1080,137 @@
           "path": "works/working-map/index.html",
           "status": "catalog_declared",
           "action": "verify_and_sync",
-          "inventory_status": "not_found",
-          "file": null
+          "publication_kind": "generated",
+          "output_path": "works/working-map/index.html",
+          "source_paths": [
+            "originals/working_map-1.html",
+            "originals/working_map-2.html",
+            "originals/working_map-3.html"
+          ],
+          "generator_paths": [
+            "original_works.py",
+            "build.py",
+            "originals/works.json",
+            "pdf_export.py",
+            "requirements.txt",
+            ".github/workflows/pages.yml"
+          ],
+          "inventory_status": "generated_sources_found",
+          "file": null,
+          "source_files": [
+            {
+              "path": "originals/working_map-1.html",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": "originals/working_map-1.html",
+                "sha": "221c97024da977dac1fce7d941b41c5e3e772560",
+                "size": 82594,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/working_map-1.html",
+                "public_url": null
+              }
+            },
+            {
+              "path": "originals/working_map-2.html",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": "originals/working_map-2.html",
+                "sha": "bdab26f3af546946c239c1e32f9af4b12ae74004",
+                "size": 124804,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/working_map-2.html",
+                "public_url": null
+              }
+            },
+            {
+              "path": "originals/working_map-3.html",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": "originals/working_map-3.html",
+                "sha": "9f2a1762343f469d12f19b02a239d5d2523224b8",
+                "size": 89954,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/working_map-3.html",
+                "public_url": null
+              }
+            }
+          ],
+          "generator_files": [
+            {
+              "path": "original_works.py",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": "original_works.py",
+                "sha": "88f475d8798c83d20bb4754221d44c3b31260cf5",
+                "size": 7000,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/original_works.py",
+                "public_url": null
+              }
+            },
+            {
+              "path": "build.py",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": "build.py",
+                "sha": "567341ce9f62d4ef090dc95c05e3616ab82db40c",
+                "size": 31534,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/build.py",
+                "public_url": null
+              }
+            },
+            {
+              "path": "originals/works.json",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": "originals/works.json",
+                "sha": "a2fe64cadfcfc2dbd3bfcca2ef3b9ba915769e8e",
+                "size": 2053,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/works.json",
+                "public_url": null
+              }
+            },
+            {
+              "path": "pdf_export.py",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": "pdf_export.py",
+                "sha": "c339104df08bb8d243575ea796ce5afb011f50fe",
+                "size": 2993,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/pdf_export.py",
+                "public_url": null
+              }
+            },
+            {
+              "path": "requirements.txt",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": "requirements.txt",
+                "sha": "254b003a7f553425856916637e53bcf7dc5ad3d0",
+                "size": 30,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/requirements.txt",
+                "public_url": null
+              }
+            },
+            {
+              "path": ".github/workflows/pages.yml",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": ".github/workflows/pages.yml",
+                "sha": "8bee6f7686c56cb0ba9552b87b7efe92023e8ca4",
+                "size": 984,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/.github/workflows/pages.yml",
+                "public_url": null
+              }
+            }
+          ],
+          "publication_status": "reachable",
+          "publication_http_status": 200
         },
         {
           "language": "en",
@@ -576,8 +1221,137 @@
           "path": "en/works/working-map/index.html",
           "status": "catalog_declared",
           "action": "verify_and_sync",
-          "inventory_status": "not_found",
-          "file": null
+          "publication_kind": "generated",
+          "output_path": "en/works/working-map/index.html",
+          "source_paths": [
+            "originals/working_map_en-1.html",
+            "originals/working_map_en-2.html",
+            "originals/working_map_en-3.html"
+          ],
+          "generator_paths": [
+            "original_works.py",
+            "build.py",
+            "originals/works.json",
+            "pdf_export.py",
+            "requirements.txt",
+            ".github/workflows/pages.yml"
+          ],
+          "inventory_status": "generated_sources_found",
+          "file": null,
+          "source_files": [
+            {
+              "path": "originals/working_map_en-1.html",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": "originals/working_map_en-1.html",
+                "sha": "bdf63725a501597846899954e9aae7bb6526f32c",
+                "size": 58843,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/working_map_en-1.html",
+                "public_url": null
+              }
+            },
+            {
+              "path": "originals/working_map_en-2.html",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": "originals/working_map_en-2.html",
+                "sha": "5c8f304e0e5c797106bb238b005bb50d810ec6f6",
+                "size": 85227,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/working_map_en-2.html",
+                "public_url": null
+              }
+            },
+            {
+              "path": "originals/working_map_en-3.html",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": "originals/working_map_en-3.html",
+                "sha": "75fa2cd71a7fbf5ac5b3089b60de5e70736b8522",
+                "size": 62523,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/working_map_en-3.html",
+                "public_url": null
+              }
+            }
+          ],
+          "generator_files": [
+            {
+              "path": "original_works.py",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": "original_works.py",
+                "sha": "88f475d8798c83d20bb4754221d44c3b31260cf5",
+                "size": 7000,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/original_works.py",
+                "public_url": null
+              }
+            },
+            {
+              "path": "build.py",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": "build.py",
+                "sha": "567341ce9f62d4ef090dc95c05e3616ab82db40c",
+                "size": 31534,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/build.py",
+                "public_url": null
+              }
+            },
+            {
+              "path": "originals/works.json",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": "originals/works.json",
+                "sha": "a2fe64cadfcfc2dbd3bfcca2ef3b9ba915769e8e",
+                "size": 2053,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/works.json",
+                "public_url": null
+              }
+            },
+            {
+              "path": "pdf_export.py",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": "pdf_export.py",
+                "sha": "c339104df08bb8d243575ea796ce5afb011f50fe",
+                "size": 2993,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/pdf_export.py",
+                "public_url": null
+              }
+            },
+            {
+              "path": "requirements.txt",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": "requirements.txt",
+                "sha": "254b003a7f553425856916637e53bcf7dc5ad3d0",
+                "size": 30,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/requirements.txt",
+                "public_url": null
+              }
+            },
+            {
+              "path": ".github/workflows/pages.yml",
+              "file": {
+                "repository": "ProstoStone/yavlenie",
+                "branch": "main",
+                "path": ".github/workflows/pages.yml",
+                "sha": "8bee6f7686c56cb0ba9552b87b7efe92023e8ca4",
+                "size": 984,
+                "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/.github/workflows/pages.yml",
+                "public_url": null
+              }
+            }
+          ],
+          "publication_status": "reachable",
+          "publication_http_status": 200
         }
       ],
       "review": [

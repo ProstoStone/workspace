@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - 'scripts/**'
+      - 'tests/test_reconcile.py'
       - 'registry/works.json'
       - 'registry/repositories.json'
       - '.github/workflows/inventory.yml'
@@ -28,7 +29,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: python scripts/inventory.py
-      - name: Reconcile work representations
+      - name: Test generated representations
+      run: python -m unittest discover -s tests -p 'test_reconcile.py'
+    - name: Reconcile work representations
         run: python scripts/reconcile.py
       - name: Publish inventory
         run: |

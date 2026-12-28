@@ -77,7 +77,22 @@
           "repository": "ProstoStone/yavlenie",
           "path": "works/monophenomenalism/index.html",
           "status": "catalog_declared",
-          "action": "verify_and_sync"
+          "action": "verify_and_sync",
+          "publication_kind": "generated",
+          "output_path": "works/monophenomenalism/index.html",
+          "source_paths": [
+            "originals/monophenomenalism-1.html",
+            "originals/monophenomenalism-2.html",
+            "originals/monophenomenalism-3.html"
+          ],
+          "generator_paths": [
+            "original_works.py",
+            "build.py",
+            "originals/works.json",
+            "pdf_export.py",
+            "requirements.txt",
+            ".github/workflows/pages.yml"
+          ]
         },
         {
           "language": "en",
@@ -87,7 +102,22 @@
           "repository": "ProstoStone/yavlenie",
           "path": "en/works/monophenomenalism/index.html",
           "status": "catalog_declared",
-          "action": "verify_and_sync"
+          "action": "verify_and_sync",
+          "publication_kind": "generated",
+          "output_path": "en/works/monophenomenalism/index.html",
+          "source_paths": [
+            "originals/monophenomenalism_en-1.html",
+            "originals/monophenomenalism_en-2.html",
+            "originals/monophenomenalism_en-3.html"
+          ],
+          "generator_paths": [
+            "original_works.py",
+            "build.py",
+            "originals/works.json",
+            "pdf_export.py",
+            "requirements.txt",
+            ".github/workflows/pages.yml"
+          ]
         }
       ],
       "review": [
@@ -226,7 +256,22 @@
           "repository": "ProstoStone/yavlenie",
           "path": "works/model/index.html",
           "status": "catalog_declared",
-          "action": "verify_and_sync"
+          "action": "verify_and_sync",
+          "publication_kind": "generated",
+          "output_path": "works/model/index.html",
+          "source_paths": [
+            "originals/model-1.html",
+            "originals/model-2.html",
+            "originals/model-3.html"
+          ],
+          "generator_paths": [
+            "original_works.py",
+            "build.py",
+            "originals/works.json",
+            "pdf_export.py",
+            "requirements.txt",
+            ".github/workflows/pages.yml"
+          ]
         },
         {
           "language": "en",
@@ -236,7 +281,22 @@
           "repository": "ProstoStone/yavlenie",
           "path": "en/works/model/index.html",
           "status": "catalog_declared",
-          "action": "verify_and_sync"
+          "action": "verify_and_sync",
+          "publication_kind": "generated",
+          "output_path": "en/works/model/index.html",
+          "source_paths": [
+            "originals/model_en-1.html",
+            "originals/model_en-2.html",
+            "originals/model_en-3.html"
+          ],
+          "generator_paths": [
+            "original_works.py",
+            "build.py",
+            "originals/works.json",
+            "pdf_export.py",
+            "requirements.txt",
+            ".github/workflows/pages.yml"
+          ]
         }
       ],
       "review": [
@@ -375,7 +435,22 @@
           "repository": "ProstoStone/yavlenie",
           "path": "works/working-map/index.html",
           "status": "catalog_declared",
-          "action": "verify_and_sync"
+          "action": "verify_and_sync",
+          "publication_kind": "generated",
+          "output_path": "works/working-map/index.html",
+          "source_paths": [
+            "originals/working_map-1.html",
+            "originals/working_map-2.html",
+            "originals/working_map-3.html"
+          ],
+          "generator_paths": [
+            "original_works.py",
+            "build.py",
+            "originals/works.json",
+            "pdf_export.py",
+            "requirements.txt",
+            ".github/workflows/pages.yml"
+          ]
         },
         {
           "language": "en",
@@ -385,7 +460,22 @@
           "repository": "ProstoStone/yavlenie",
           "path": "en/works/working-map/index.html",
           "status": "catalog_declared",
-          "action": "verify_and_sync"
+          "action": "verify_and_sync",
+          "publication_kind": "generated",
+          "output_path": "en/works/working-map/index.html",
+          "source_paths": [
+            "originals/working_map_en-1.html",
+            "originals/working_map_en-2.html",
+            "originals/working_map_en-3.html"
+          ],
+          "generator_paths": [
+            "original_works.py",
+            "build.py",
+            "originals/works.json",
+            "pdf_export.py",
+            "requirements.txt",
+            ".github/workflows/pages.yml"
+          ]
         }
       ],
       "review": [
