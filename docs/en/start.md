@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Monophenomenalism / Ecosystem is an open, continuously maintained guide to working with and developing Roman Dudnikov's Monophenomenalism and Model of the Phenomenon ecosystem. It serves developers, researchers, AI agents, search crawlers and other automated systems studying, maintaining or extending the project.
+Monophenomenalism / Workspace is an open, continuously maintained guide to working with and developing Roman Dudnikov's Monophenomenalism and Model of the Phenomenon ecosystem. It serves developers, researchers, AI agents, search crawlers and other automated systems studying, maintaining or extending the project.
 
 It is a single entry point for newcomers. It should contain technical documentation, instructions, maps, links, file addresses, data formats, component dependencies, working rules and decision records. Contributors should be able to locate materials, identify authoritative sources, determine the impact of changes and verify results independently.
 
@@ -70,3 +70,7 @@ Read AGENTS.md, then Primary sources, Philosophical core and Architecture. Locat
 ## Plan status
 
 Basic sections and a registry exist. Full file-level inventory, data schemas, dependency mapping, public URL verification and automatic synchronization remain to be completed. Use this list as a checklist; mark items complete only after verifying the corresponding material.
+
+## Abbreviations
+WS (ВС) always means Workspace, not the entire ecosystem.
+https://prostostone.github.io/workspace/docs/abbreviations.md
