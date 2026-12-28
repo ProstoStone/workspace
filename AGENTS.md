@@ -32,3 +32,9 @@ Before editing, consultation of docs/ru/start.md or docs/en/start.md and registr
 
 ## Реестры / Registries
 Перед изменением файлов необходимо ознакомиться с docs/registry-policy.md и docs/registry-architecture.md. / Before changing files, consultation is required of docs/registry-policy.md and docs/registry-architecture.md. When available, registry/work-update-plans.json serves as the planning source, subject to freshness and coverage checks.
+
+## Параллельная работа / Concurrent contributions
+
+Перед изменением проверяется актуальная версия целевого файла. Изменения других участников сохраняются; при конфликте требуется сверка, а не принудительная перезапись. Новые документы и структуры данных создаются только при отсутствии подходящего существующего источника. Для локальной задачи достаточно профильного раздела и необходимых реестров; чтение всего llms-full.txt не обязательно.
+
+The current target file is checked before editing. Concurrent contributions are preserved; conflicts require reconciliation rather than forced overwrites. New documents and data structures are justified only when no suitable existing source exists. Targeted tasks require only the relevant guide and registries; reading all of llms-full.txt is optional.
