@@ -4238,7 +4238,7 @@
   ]
  },
  "/objections/catalog.css": {
-  "sha": "47c36bc82dd7f04dd3860679b02c45eb815c2399",
+  "sha": "1aebd189330c14f17546e32653bcc6e20f1c1e19",
   "refs": [
    "/objections/cormorant-garamond700.woff",
    "/objections/inter400.woff",
@@ -4249,7 +4249,7 @@
   ]
  },
  "/objections/catalog.js": {
-  "sha": "730d27139cbd5d1a4c6190ade44abe8367f4f9ed",
+  "sha": "9a552c1f52949b660c5b12d31c0b8f73e0d72552",
   "refs": []
  },
  "/objections/en/index.html": {
@@ -4383,7 +4383,7 @@
   ]
  },
  "/portal-return.js": {
-  "sha": "d081dfdd4f0f9e52816649923f0712ec1e1b1643",
+  "sha": "3f7a36c5dfe8a6e9970d45137f8d56530074cc8a",
   "refs": []
  },
  "/portal-search.css": {
@@ -12102,7 +12102,7 @@
   "refs": []
  },
  "/workspace/index.html": {
-  "sha": "7411e1c12afe42b7cf533aa5fe41c539734cdd58",
+  "sha": "64fa4039874c3d374fd046ca77ecefd82e932a58",
   "refs": [
    "/workspace/favicon.svg",
    "/workspace/registry-ui.js"
