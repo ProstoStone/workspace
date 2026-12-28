@@ -53,3 +53,9 @@ EN: Phenomenon reading editions are built from source files; their output paths 
 `scripts/docs_sync.py` собирает llms-full.txt из AGENTS.md и Markdown-документов ВС, сообщает об отсутствующих парах RU/EN. Проверка наличия не подтверждает смысловое соответствие. `scripts/check_links.py` при плановом или ручном запуске проверяет зарегистрированные публичные URL, внешние публикации и DOI. HTTP 404/410 отмечаются как недоступность, прочие ошибки — как неподтверждённая доступность. Проверки не изменяют первоисточники. Результаты доступны в журнале GitHub Actions; отдельные отчёты не создаются.
 
 `scripts/docs_sync.py` builds llms-full.txt from AGENTS.md and WS Markdown documents and reports missing RU/EN pairs. Presence does not establish semantic parity. `scripts/check_links.py` checks registered public URLs, external deposits and DOIs on scheduled or manual runs. HTTP 404/410 indicate unavailability; other errors are unverified reachability. Checks do not modify primary sources. Results appear in GitHub Actions logs without separate reports.
+
+## Каталог материалов / Material catalog
+
+`registry/materials.json` формируется скриптом `scripts/materials.py` из реестра файлов. Нумерованные HTML-файлы Justresearch и second-reading, а также Markdown-файлы content/ и content/en/ проекта yavlenie группируются по идентификатору и языку. Ссылки на генерируемые страницы yavlenie не предполагаются по имени файла. Названия, смысловое соответствие, критика и прочие форматы пока не охвачены. Каталог не редактируется вручную.
+
+`scripts/materials.py` derives `registry/materials.json` from the file inventory, grouping numbered HTML files in Justresearch and second-reading and Markdown content in yavlenie by identifier and language. Generated yavlenie URLs are not inferred. Titles, semantic parity, criticism and other formats are not yet covered. The catalog is not manually edited.
