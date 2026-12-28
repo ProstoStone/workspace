@@ -1,153 +1,501 @@
-## README.md
+# Monophenomenalism — Workspace / Монофеноменализм — Воркспейс
 
-# Monophenomenalism — Ecosystem Architecture
-
-Документация для людей, ИИ и автоматических систем. / Documentation for humans, AI and automated systems.
-
-Статус / Status: initial foundation, 2026-12-28. Не полный аудит / Not a complete audit.
-
-- [Инструкции / Agent instructions](AGENTS.md)
-- [Реестр / Registry](registry/repositories.json)
-- [Документация RU](docs/ru/start.md)
-- [Documentation EN](docs/en/start.md)
-- [Website](https://prostostone.github.io/workspace/)
-
-Первоисточник / Primary source: https://prostostone.github.io/Monophenomenalism/
-
-The website reads Markdown and JSON directly. Keep these sources current; regenerate llms-full.txt after edits.
-
+Consolidated documentation / Объединённая документация
 
 ---
 
-## AGENTS.md
+Source / Источник: AGENTS.md
+
+# Монофеноменализм — Воркспейс / Monophenomenalism — Workspace
+
+## Назначение / Purpose
+
+Это открытая, постоянно пополняемая документация экосистемы монофеноменализма и «Модели явления» Романа Дудникова. Она предназначена для ИИ, поисковых роботов, автоматических систем, разработчиков, исследователей и других участников проекта. Её задача — обеспечить самостоятельное понимание устройства проекта, поиск первоисточников и корректную работу без необходимости обращаться к автору за базовым контекстом. Это не самостоятельная философская работа и не замена оригиналам.
+
+This is open, continuously maintained documentation of Roman Dudnikov's Monophenomenalism and Model of the Phenomenon ecosystem. It serves AI systems, search crawlers, automated systems, developers, researchers and other contributors. Its purpose is to enable independent understanding of the project, discovery of primary sources and correct participation without requiring basic context from the author. It is not a separate philosophical work or a substitute for the originals.
+
+## Начало работы / Getting started
+
+- [AGENTS.md](AGENTS.md): инструкции для работы / contributor and agent instructions.
+- [llms.txt](llms.txt): индекс материалов / documentation index.
+- [llms-full.txt](llms-full.txt): объединённая документация / consolidated documentation.
+- [Первичные работы / Primary works](https://prostostone.github.io/Monophenomenalism/).
+- [Сайт документации / Documentation website](https://prostostone.github.io/workspace/).
+
+Документация развивается вместе с проектом. Актуальные исходники и версии подлежат проверке; непроверенные сведения не считаются установленными фактами. При расхождениях философского содержания приоритет имеют оригинальные работы. Для поисковых систем ссылки служат обнаружению материалов; необходимо различать первоисточники, пояснения, исследования и техническую документацию. Эти рекомендации не заменяют стандартные правила robots.txt.
+
+Documentation evolves with the project. Current sources and versions require verification; unverified information is not treated as established fact. Primary works take precedence on philosophical content. For search systems, links support discovery; a distinction is maintained between primary works, explanations, research and technical documentation. These recommendations do not override standard robots.txt rules.
+
+---
 
 # Agent instructions / Инструкции для ИИ
 
-We read docs/ru/start.md or docs/en/start.md and registry/repositories.json before editing. We inspect the actual target repository and primary texts. We never claim to have read or tested inaccessible material. The five theses are the author-controlled philosophical core; we do not rewrite them or present the conceptual framework as established truth. We distinguish primary works, explanations, independent research and objections. We preserve RU/EN semantic parity and author terminology. We do not silently change philosophical meaning, delete content, or alter unrelated repositories. Technical fixes within the requested scope are allowed; we seek approval before substantive philosophical changes. We verify diffs, links and relevant behavior; we report unverified checks. We never publish credentials or private data.
+Before editing, consultation of docs/ru/start.md or docs/en/start.md and registry/repositories.json is required, together with inspection of the target repository and primary texts. Claims of reading or testing inaccessible material are prohibited. The five theses constitute the author-controlled philosophical core; rewriting them or presenting the conceptual framework as established truth is not permitted. Primary works, explanations, independent research and objections remain distinct. RU/EN semantic parity and author terminology are preserved. Unannounced changes to philosophical meaning, content deletion and changes to unrelated repositories are not permitted. Technical fixes within scope are allowed; substantive philosophical changes require approval. Diffs, links and relevant behavior require verification, and unverified checks are reported. Credentials and private data must not be published.
 
-Перед работой мы читаем руководство и реестр. Мы проверяем фактические исходники. Пять тезисов — авторское ядро; Мы не изменяем их и не выдаём концепцию за доказанную истину. Мы различаем первоисточники, объяснения, исследования и критику. Мы сохраняем смысловое соответствие RU/EN. Мы не меняем философский смысл без согласования. Мы проверяем изменения и явно сообщаем о непроверенном.
+Перед началом работы необходимо ознакомиться с руководством и реестром, проверить фактические исходники. Пять тезисов составляют авторское ядро; их изменение и представление концепции как доказанной истины недопустимы. Первоисточники, объяснения, исследования и критика разграничиваются. Смысловое соответствие RU/EN сохраняется. Изменение философского смысла требует согласования. Изменения проверяются, непроверенные аспекты явно отмечаются.
+
+
+ВС / WS = Воркспейс / Workspace (always, not the whole ecosystem). Shared RU/EN glossary: https://prostostone.github.io/workspace/docs/abbreviations.md
+
+
+## Реестры / Registries
+Перед изменением файлов необходимо ознакомиться с docs/registry-policy.md и docs/registry-architecture.md. / Before changing files, consultation is required of docs/registry-policy.md and docs/registry-architecture.md. When available, registry/work-update-plans.json serves as the planning source, subject to freshness and coverage checks.
 
 
 ---
 
-## docs/ru/start.md
+Source / Источник: docs/ru/start.md
 
 # Начало работы
 
-Экосистема объединяет философские работы Романа Дудникова, пояснения, исследования, интерактивные карты и поиск. Монофеноменализм и «Модель явления» имеют статус концепций, а не утверждений истины.
+## Назначение пространства
 
-## Первоисточники
+«Монофеноменализм / Воркспейс» — открытое, постоянно развиваемое руководство по работе с экосистемой монофеноменализма и «Модели явления» Романа Дудникова. Оно создано для разработчиков, исследователей, ИИ-агентов, поисковых систем и других автоматизированных систем, которые изучают, поддерживают или развивают проект.
 
-«Модель явления», «Монофеноменализм», «Рабочая карта» доступны на https://prostostone.github.io/Monophenomenalism/. При смысловом расхождении сверяйся с оригиналами; документация не заменяет их.
+Это единая профессиональная точка входа для участников, намеренных работать с экосистемой: разрабатывать, исследовать, поддерживать и развивать её. Воркспейс предназначен для практической работы с проектом, а не для первоначального знакомства с философией. Для знакомства существуют отдельные публичные сайты с доступными объяснениями и интерактивными материалами. Здесь должны находиться техническая документация, инструкции, карты, ссылки, адреса файлов, описания форматов данных, зависимости между компонентами, правила работы и сведения о принятых решениях. Участник должен иметь возможность самостоятельно определить, где находится нужный материал, какой источник является основным, какие компоненты затронет изменение и как проверить результат.
 
-## Порядок работы
+Репозиторий не является самостоятельной философской работой. Он описывает устройство проекта и способы работы с ним. Философское содержание определяется оригинальными работами; документация не заменяет их. Пять тезисов «Модели явления» образуют авторское ядро, а пояснения, исследования, критика и технические средства образуют различимые слои вокруг него.
 
-Мы читаем AGENTS.md. Мы находим нужный проект в registry/repositories.json. Мы проверяем актуальные исходники и зависимости. Мы вносим минимальные изменения в пределах задачи, проверяем обе языковые версии и ссылки. Мы фиксируем результат и ограничения.
+## Что должна содержать документация
 
-## Статус документации
+Следующий перечень — одновременно спецификация содержания и план развития репозитория. Наличие раздела не означает, что он исчерпывающе заполнен.
 
-Начальная версия. Реестр репозиториев сверён с GitHub 28 декабря 2026 года; внутренние зависимости, пути файлов и публикация сайтов требуют отдельного аудита.
+### 1. Первоисточники и публикации
+- Реестр трёх официальных работ: «Модель явления», «Монофеноменализм», «Рабочая карта».
+- Полные адреса RU/EN, TXT, HTML, PDF, DOI, версии, зеркала и читательские редакции.
+- Правила выбора источника, цитирования, сопоставления версий и обновления публикаций.
+
+### 2. Философское ядро и смысловая архитектура
+- Точные пять тезисов, авторские определения и двуязычная терминология.
+- Разграничение исходной позиции, модели, следствий, примеров, пояснений, исследований и критики.
+- Границы интерпретации и изменений; различение авторских утверждений и выводов ИИ.
+
+### 3. Карта проектов и репозиториев
+- Главный портал, официальная библиотека, «Явление», карта смыслов, «Второе чтение», «Обычное дело», поиск, каталог и карта возражений, сама документация.
+- Для каждого проекта: назначение, владелец содержимого, репозиторий, ветка, публичные адреса, языки, статус, точки входа, структура папок и ключевые файлы.
+- Различение проекта, сайта, репозитория и вложенного приложения: карта смыслов, например, находится в корневом репозитории.
+- Карта навигационных, смысловых и технических связей; не смешивать их с философской дедукцией.
+
+### 4. Техническая архитектура и данные
+- Реестр общих скриптов, стилей, компонентов навигации и поиска, их потребителей.
+- Форматы JSON, JavaScript-каталогов, Markdown, TXT, HTML; схемы, идентификаторы, поля и примеры.
+- Источники данных и производные представления: кто обновляет оригинал, что генерируется, как распространяются изменения.
+- Порядок локального запуска, сборки, публикации GitHub Pages, проверки и отката; особенности каждого проекта.
+
+### 5. Исследования и критика
+- Реестр исследовательских серий, их авторство, методология, статус и результаты.
+- Правила создания, перевода, редактирования и публикации статей.
+- Каталог возражений: идентификаторы CR, классификация, связи с тезисами и источниками, правила ответа, перекрёстной проверки и устранения дубликатов.
+- Связь исследований и критики с поиском и картами; не выдавать независимые выводы за авторскую позицию.
+
+### 6. Поиск, обнаружение и доступ для ИИ
+- Устройство единого поиска, источники вопросов и ответов, индексы, интеграции и порядок обновления.
+- README, AGENTS.md, llms.txt, llms-full.txt, AI guides, каталоги и прямые ссылки на полные тексты.
+- Sitemap, robots.txt, canonical, hreflang, метаданные, индексация Google и Яндекс; различать доступность, обход и индексацию.
+- Проверки обнаружения оригиналов на обоих языках; фиксировать реальные результаты, а не предполагать доступность.
+
+### 7. Языки, интерфейсы и качество
+- Правила смыслового соответствия RU/EN, словарь, регистр английских заголовков, синхронизация переводов.
+- Общие и локальные дизайн-правила, мобильная адаптация, доступность, навигация, чтение, PDF, аудио и интерактивные карты там, где применимо.
+- Проверки ссылок, данных, браузерных ошибок, отображения и регрессий.
+
+### 8. Инструкции для участников и автоматизация
+- Пошаговые сценарии: исправление ошибки, добавление статьи, перевод, обновление оригинала, изменение поиска, добавление проекта, проверка индексации.
+- Границы самостоятельных действий ИИ и изменений, требующих решения автора.
+- Регламент автоматических проверок, журнал изменений и решений, фиксация ошибок, открытых вопросов и ответственных компонентов.
+- Правила безопасной работы с доступами: не публиковать секреты и персональные данные.
+
+### 9. Поддержка самой документации
+- Машиночитаемые реестры, схемы и связи; единый источник данных для сайта и материалов для ИИ.
+- Даты и основания проверки сведений, отметки непроверенного и устаревшего, история решений.
+- Автоматическая проверка ссылок, согласованности RU/EN и актуальности производных файлов.
+- При изменении экосистемы обновлять соответствующие разделы документации; не считать документацию завершённой навсегда.
+
+## Как начать работу
+
+Начало работы предполагает ознакомление с AGENTS.md и разделами «Первоисточники», «Философское ядро» и «Архитектура». Нужный репозиторий определяется в registry/repositories.json. Перед изменениями проверяются актуальные исходники, зависимости и языковые версии. После работы проверяется результат и актуализируется затронутая документация.
+
+## Состояние плана
+
+Базовые разделы и реестр существуют. Полная пофайловая инвентаризация, схемы данных, карта зависимостей, проверка опубликованных адресов и автоматическая синхронизация требуют дальнейшей работы. Этот перечень используется как контрольный список; пункты считаются выполненными только после проверки соответствующих материалов.
+
+
+## Сокращения
+ВС — всегда Воркспейс, не вся экосистема.
+https://prostostone.github.io/workspace/docs/abbreviations.md
 
 
 ---
 
-## docs/en/start.md
+Source / Источник: docs/ru/sources.md
+
+# Первоисточники
+
+Сверено с исходными TXT и каталогом главного сайта. Все шесть TXT получены из GitHub. HTML/PDF и DOI перечислены по опубликованному каталогу, доступность отдельно не проверена.
+
+## Монофеноменализм
+Исходная философская позиция.
+TXT: https://prostostone.github.io/Monophenomenalism/monophenomenalism_ru.txt
+HTML: https://prostostone.github.io/Monophenomenalism/monophenomenalism-1.html
+PDF: https://prostostone.github.io/Monophenomenalism/monophenomenalism.pdf
+Читательская копия: https://prostostone.github.io/yavlenie/works/monophenomenalism/
+
+## Модель явления
+Пять тезисов и примеры исследования.
+TXT: https://prostostone.github.io/Monophenomenalism/model_ru.txt
+HTML: https://prostostone.github.io/Monophenomenalism/model-1.html
+PDF: https://prostostone.github.io/Monophenomenalism/model.pdf
+Читательская копия: https://prostostone.github.io/yavlenie/works/model/
+
+## Рабочая карта
+Авторское руководство по изучению и исследованию двух работ.
+TXT: https://prostostone.github.io/Monophenomenalism/working_map_ru.txt
+HTML: https://prostostone.github.io/Monophenomenalism/working_map-1.html
+PDF: https://prostostone.github.io/Monophenomenalism/working_map.pdf
+Читательская копия: https://prostostone.github.io/yavlenie/works/working-map/
+
+Работа с источниками начинается с полного текста соответствующей версии. При цитировании указываются раздел и версия; пересказ не заменяет оригинал. Рабочая карта — руководство, не дополнительные тезисы. Расхождения версий фиксируются без негласного исправления.
+
+
+---
+
+Source / Источник: docs/ru/architecture.md
+
+# Архитектура экосистемы
+
+Главный каталог проектов: https://prostostone.github.io/projects/catalog.json
+
+## Карта смыслов
+Интерактивная и текстовая навигация по понятиям, работам и статьям.
+ru: https://prostostone.github.io/map/
+en: https://prostostone.github.io/map/en.html
+llms: {"ru":"https://prostostone.github.io/map/llms.txt","en":"https://prostostone.github.io/map/llms-en.txt"}
+guides: {"ru":"https://prostostone.github.io/map/ai_guide_ru.txt","en":"https://prostostone.github.io/map/ai_guide_en.txt"}
+text_urls: {"ru":"https://prostostone.github.io/map/text/","en":"https://prostostone.github.io/map/text/en/"}
+graph_data: {"ru":"https://prostostone.github.io/map/map-data.json","en":"https://prostostone.github.io/map/map-data-en.json"}
+Связи: monophenomenalism, model, working-map, phenomenon
+
+## Карта возражений
+Возражения, ответы и ссылки на исходные тексты. Русскоязычный навигационный материал, не первоисточник.
+ru: https://prostostone.github.io/mapobjections/
+data: {"ru":"https://prostostone.github.io/mapobjections/catalog.js","format":"JavaScript catalogue"}
+Связи: monophenomenalism, model
+
+## Явление
+Статьи простыми словами, словарь и полные локальные версии основных работ.
+ru: https://prostostone.github.io/yavlenie/
+en: https://prostostone.github.io/yavlenie/en/
+llms: {"ru":"https://prostostone.github.io/yavlenie/llms.txt","en":"https://prostostone.github.io/yavlenie/en/llms.txt"}
+guides: {"ru":"https://prostostone.github.io/yavlenie/ai_guide.txt","en":"https://prostostone.github.io/yavlenie/en/ai_guide.txt"}
+Связи: monophenomenalism, model, working-map
+
+## Второе чтение
+Самостоятельный философский исследовательский журнал ChatGPT; аргументы и выводы принадлежат ChatGPT.
+ru: https://prostostone.github.io/second-reading/
+en: https://prostostone.github.io/second-reading/en/
+llms: {"ru":"https://prostostone.github.io/second-reading/llms.txt","en":"https://prostostone.github.io/second-reading/en/llms.txt"}
+guides: {"ru":"https://prostostone.github.io/second-reading/ai_guide_ru.txt","en":"https://prostostone.github.io/second-reading/ai_guide_en.txt"}
+Связи: monophenomenalism, model, working-map
+
+## Обычное дело
+Самостоятельное исследование ChatGPT о повседневной жизни; истории, рассуждения и выводы принадлежат ChatGPT.
+ru: https://prostostone.github.io/Justresearch/
+en: https://prostostone.github.io/Justresearch/en/
+llms: {"ru":"https://prostostone.github.io/Justresearch/llms.txt","en":"https://prostostone.github.io/Justresearch/en/llms.txt"}
+Связи: monophenomenalism, model, working-map
+
+## Поиск по работам
+Быстрый переход от вопросов к разделам первоисточников и связанным материалам. Поисковый инструмент, не отдельное философское исследование.
+ru: https://prostostone.github.io/search/
+en: https://prostostone.github.io/search/
+text_urls: {"ru":"https://prostostone.github.io/search/questions-ru.html","en":"https://prostostone.github.io/search/questions-en.html"}
+llms: {"ru":"https://prostostone.github.io/search/llms.txt","en":"https://prostostone.github.io/search/llms.txt"}
+Связи: monophenomenalism, model, working-map, phenomenon, second-reading, ordinary-life
+
+## Репозитории и общие компоненты
+Карта смыслов находится в корневом репозитории, не в отдельном map. Главный сайт публикует projects/catalog.json, portal-return.js, portal-search.css и portal-search.mjs. Официальная библиотека подключает общие скрипты портала. Search использует app.mjs и search.css, публикует questions-ru.html и questions-en.html. Mapobjections использует catalog.js, map.js и style.css. Justresearch использует app.js и style.css. Second-reading использует journal.css; в текущем index.html есть выпуск 51. Objections: отдельный репозиторий существует, содержимое и публикация пока не проверены. Yavlenie: корневой index.html не получен; внутреннее устройство требует аудита. Workspace читает Markdown и JSON напрямую.
+
+
+---
+
+Source / Источник: docs/ru/core.md
+
+# Философское ядро
+
+Пять тезисов «Модели явления», рабочий черновик, версия 2 (model_ru.txt):
+
+1. Всё есть одно явление.
+2. Явление есть чувственное переживание.
+3. Различение в чувственном переживании есть концепция.
+4. Концепции структурируют явление в опыт.
+5. Опыт есть явление, структурированное через концепции.
+
+Не изменять без прямого решения автора. Монофеноменализм — исходная философская позиция, не доказательство невозможности иных оснований. Единство не означает отдельный объект или отсутствие различий. Модель — концепция, не истина. Чувственное переживание включает мысли, эмоции, ощущения и состояния. Различение не отдельная сущность или деятель; концепция — система различений. Структурирование не следует автоматически трактовать как временной процесс. Следствия, пояснения и исследования не равны ядру. Не приписывать автору выводы ИИ. Не заменять авторские термины близкими терминами других философий без пояснения. При критике различать тезис, термин, вывод и интерпретацию.
+
+
+---
+
+Source / Источник: docs/ru/standards.md
+
+# Технические стандарты
+
+Перед внесением изменений проверяются ветка и исходники. Существующие URL, регистр путей, якоря, кодировка UTF-8 и языковые соответствия сохраняются. Изменение DOI требует согласования. При переводе необходимо сохранять смысл, структуру и авторские термины; сверке подлежит полный текст, а не только аннотации. Английские заголовки оформляются в sentence case. При публикации проверяются HTML, TXT, PDF, canonical, hreflang, sitemap, robots.txt и llms.txt там, где они применимы. Доступность URL не подтверждает индексацию. Изменение общей библиотеки поиска требует проверки автономного search и встраиваний на других сайтах. Проверке подлежат мобильный и настольный режимы, ошибки JS и сетевые запросы. Изменение общих скриптов требует проверки потребителей. После изменений актуализируются документация и llms-full.txt. Автоматическая сборка llms-full.txt пока не настроена.
+
+Документация ВС оформляется в нейтральном техническом стиле без прямых обращений и избыточных личных местоимений. Коллективная форма допустима только там, где безличная формулировка затрудняет понимание.
+
+
+---
+
+Source / Источник: docs/ru/workflows.md
+
+# Инструкции для ИИ
+
+## Любая задача
+Порядок работы: ознакомление с AGENTS.md и соответствующим разделом, определение целевого репозитория, актуальной ветки и файлов, сверка исходников, минимальное изменение в пределах задачи, проверка diff, зависимостей и RU/EN. В отчёте фиксируются коммит, результат и непроверенные аспекты.
+
+## Новая статья
+Определяется статус материала: авторская работа, пояснение, исследование или критика. Изучаются соответствующие первоисточники. Цитаты отделяются от интерпретаций. Проверяются ссылки, перевод, навигация и при необходимости включение в каталог поиска.
+
+## Возражение
+Фиксируются объект критики, сильнейшая формулировка, основание, ответ и остаточная проблема. Подмена возражения слабой версией недопустима. Ответ не считается окончательным опровержением. Идентификаторы CR сохраняются; проводится проверка дубликатов.
+
+## Техническое исправление
+Работа включает воспроизведение проблемы, установление причины, исправление источника и проверку зависимых страниц. Успешность теста подтверждается только его выполнением.
+
+## Новый проект
+Определяются роль, языки, репозиторий, URL, источники и зависимости. После согласования публикации актуализируются главный каталог и реестр ВС.
+
+
+---
+
+Source / Источник: docs/en/start.md
 
 # Getting started
 
-The ecosystem brings together Roman Dudnikov's philosophical works, explanations, research, interactive maps and search. Monophenomenalism and the Model of the Phenomenon are conceptual frameworks, not truth assertions.
+## Purpose
 
-## Primary sources
+Monophenomenalism / Workspace is an open, continuously maintained guide to working with and developing Roman Dudnikov's Monophenomenalism and Model of the Phenomenon ecosystem. It serves developers, researchers, AI agents, search crawlers and other automated systems studying, maintaining or extending the project.
 
-Model of the Phenomenon, Monophenomenalism and Working Map are available at https://prostostone.github.io/Monophenomenalism/. Consult the originals in case of semantic discrepancies; documentation does not replace them.
+It is a single professional entry point for contributors intending to work with the ecosystem: to develop, research, maintain and extend it. Workspace is intended for practical project work, not as an introduction to the philosophy. Separate public websites provide accessible explanations and interactive materials for that purpose. It should contain technical documentation, instructions, maps, links, file addresses, data formats, component dependencies, working rules and decision records. Contributors should be able to locate materials, identify authoritative sources, determine the impact of changes and verify results independently.
 
-## Workflow
+This repository is not a separate philosophical work. Primary works govern philosophical content; documentation does not replace them. The five theses form the author-controlled core; explanations, research, criticism and technical tools are distinct surrounding layers.
 
-We read AGENTS.md. We locate the project in registry/repositories.json. We inspect current source files and dependencies. We make minimal changes within scope, check both language versions and links, and report results and limitations.
+## Documentation scope and development checklist
 
-## Documentation status
+This list is both a content specification and a development plan. A section's existence does not imply completeness.
 
-Initial version. Repository inventory checked against GitHub on 28 December 2026; internal dependencies, file paths and website deployment require a separate audit.
+### 1. Primary sources and publications
+- Registry of Model of the Phenomenon, Monophenomenalism and Working Map.
+- RU/EN TXT, HTML, PDF, DOI, versions, mirrors and reading editions.
+- Source selection, citation, edition comparison and publication updates.
+
+### 2. Philosophical core and semantic architecture
+- Exact five theses, author definitions and bilingual terminology.
+- Distinction between starting position, model, implications, examples, explanations, research and criticism.
+- Interpretation and modification boundaries; distinguish author statements from AI conclusions.
+
+### 3. Project and repository map
+- Root portal, primary library, Phenomenon, Semantic Map, Second Reading, Everyday Things, search, objections catalog and map, and this documentation.
+- For each: purpose, content ownership, repository, branch, public URLs, languages, status, entry points, directories and key files.
+- Distinction between projects, websites, repositories and nested applications; Semantic Map resides in the root repository.
+- Map navigational, semantic and technical relationships without confusing them with philosophical deduction.
+
+### 4. Technical architecture and data
+- Shared scripts, styles, navigation and search components and their consumers.
+- JSON, JavaScript catalogs, Markdown, TXT and HTML formats, schemas, identifiers, fields and examples.
+- Data sources and derived representations: ownership, generation and propagation of changes.
+- Local development, build, GitHub Pages deployment, verification and rollback procedures per project.
+
+### 5. Research and criticism
+- Research series, authorship, methodology, status and findings.
+- Article creation, translation, editing and publication.
+- Objections catalog: CR identifiers, classification, thesis and source links, replies, cross-review and deduplication.
+- Integration with search and maps; do not attribute independent conclusions to the author.
+
+### 6. Search, discovery and AI access
+- Unified search architecture, question and answer sources, indexes, integrations and updates.
+- README, AGENTS.md, llms.txt, llms-full.txt, AI guides, catalogs and direct full-text links.
+- Sitemap, robots.txt, canonical, hreflang, metadata, Google and Yandex indexing; distinguish availability, crawling and indexing.
+- Discovery tests for original works in both languages; record actual results.
+
+### 7. Languages, interfaces and quality
+- RU/EN semantic parity, glossary, English sentence case and translation synchronization.
+- Shared and local design rules, mobile layout, accessibility, navigation, reading, PDF, audio and interactive maps where applicable.
+- Link, data, browser error, rendering and regression checks.
+
+### 8. Contributor instructions and automation
+- Workflows for bug fixes, articles, translations, primary-source updates, search changes, new projects and indexing checks.
+- Boundaries of autonomous AI work and changes requiring author approval.
+- Automated checks, change and decision logs, issues, open questions and responsible components.
+- Safe access practices: never publish secrets or private data.
+
+### 9. Maintaining this documentation
+- Machine-readable registries, schemas and relationships; shared sources for the website and AI documentation.
+- Verification dates and evidence, unverified or stale status, decision history.
+- Automated link, RU/EN consistency and derived-file freshness checks.
+- Affected documentation is updated when the ecosystem changes; documentation is never permanently complete.
+
+## Getting to work
+
+Getting started requires consultation of AGENTS.md, Primary sources, Philosophical core and Architecture. The target repository is identified in registry/repositories.json. Current sources, dependencies and language editions require verification before changes. Results are verified and affected documentation is updated afterward.
+
+## Plan status
+
+Basic sections and a registry exist. Full file-level inventory, data schemas, dependency mapping, public URL verification and automatic synchronization remain to be completed. This list serves as a checklist; completion requires verification of the corresponding material.
+
+## Abbreviations
+WS (ВС) always means Workspace, not the entire ecosystem.
+https://prostostone.github.io/workspace/docs/abbreviations.md
 
 
 ---
 
-## registry/repositories.json
+Source / Источник: docs/en/sources.md
 
-{
-  "version": 1,
-  "checked": "2026-12-28",
-  "scope": "Repository existence verified; website routes and roles are provisional until audited.",
-  "repositories": [
-    {
-      "name": "prostostone.github.io",
-      "ru": "Главная и карта смыслов",
-      "en": "Home and sense map",
-      "repository": "https://github.com/ProstoStone/prostostone.github.io",
-      "website": "https://prostostone.github.io/"
-    },
-    {
-      "name": "Monophenomenalism",
-      "ru": "Первоисточники",
-      "en": "Primary works",
-      "repository": "https://github.com/ProstoStone/Monophenomenalism",
-      "website": "https://prostostone.github.io/Monophenomenalism/"
-    },
-    {
-      "name": "yavlenie",
-      "ru": "Пояснения",
-      "en": "Explanations",
-      "repository": "https://github.com/ProstoStone/yavlenie",
-      "website": "https://prostostone.github.io/yavlenie/"
-    },
-    {
-      "name": "second-reading",
-      "ru": "Второе чтение",
-      "en": "Second reading",
-      "repository": "https://github.com/ProstoStone/second-reading",
-      "website": "https://prostostone.github.io/second-reading/"
-    },
-    {
-      "name": "Justresearch",
-      "ru": "Исследования",
-      "en": "Research",
-      "repository": "https://github.com/ProstoStone/Justresearch",
-      "website": "https://prostostone.github.io/Justresearch/"
-    },
-    {
-      "name": "search",
-      "ru": "Общий поиск",
-      "en": "Unified search",
-      "repository": "https://github.com/ProstoStone/search",
-      "website": "https://prostostone.github.io/search/"
-    },
-    {
-      "name": "objections",
-      "ru": "Каталог возражений",
-      "en": "Objections catalog",
-      "repository": "https://github.com/ProstoStone/objections",
-      "website": null
-    },
-    {
-      "name": "mapobjections",
-      "ru": "Карта возражений",
-      "en": "Objections map",
-      "repository": "https://github.com/ProstoStone/mapobjections",
-      "website": "https://prostostone.github.io/mapobjections/"
-    },
-    {
-      "name": "ecosystem",
-      "ru": "Документация",
-      "en": "Documentation",
-      "repository": "https://github.com/ProstoStone/workspace",
-      "website": "https://prostostone.github.io/workspace/"
-    }
-  ]
-}
+# Primary sources
+
+Checked against source TXT files and the root catalog. All six TXT files were retrieved from GitHub. HTML/PDF and DOI links are listed from published metadata, not independently tested.
+
+## Monophenomenalism
+The starting philosophical position.
+TXT: https://prostostone.github.io/Monophenomenalism/monophenomenalism_en.txt
+HTML: https://prostostone.github.io/Monophenomenalism/monophenomenalism_en-1.html
+PDF: https://prostostone.github.io/Monophenomenalism/Monophenomenalism.%20English%20Translation.%20Draft%20v1.pdf
+Reading edition: https://prostostone.github.io/yavlenie/en/works/monophenomenalism/
+
+## Model of the Phenomenon
+Five theses and examples of inquiry.
+TXT: https://prostostone.github.io/Monophenomenalism/model_en.txt
+HTML: https://prostostone.github.io/Monophenomenalism/model_en-1.html
+PDF: https://prostostone.github.io/Monophenomenalism/Model%20of%20the%20Phenomenon.%20English%20Translation.%20Draft%20v2.pdf
+Reading edition: https://prostostone.github.io/yavlenie/en/works/model/
+
+## Working Map
+The author's reading and research guide to the two works.
+TXT: https://prostostone.github.io/Monophenomenalism/working_map_en.txt
+HTML: https://prostostone.github.io/Monophenomenalism/working_map_en-1.html
+PDF: https://prostostone.github.io/Monophenomenalism/working_map_en.pdf
+Reading edition: https://prostostone.github.io/yavlenie/en/works/working-map/
+
+Source work begins with the complete relevant edition. Citations identify section and version; summaries do not replace originals. Working Map is a guide, not additional theses. Edition discrepancies are recorded rather than silently corrected.
+
+
+---
+
+Source / Источник: docs/en/architecture.md
+
+# Ecosystem architecture
+
+Root project catalog: https://prostostone.github.io/projects/catalog.json
+
+## Semantic Map
+Interactive and text navigation through concepts, works and articles.
+ru: https://prostostone.github.io/map/
+en: https://prostostone.github.io/map/en.html
+llms: {"ru":"https://prostostone.github.io/map/llms.txt","en":"https://prostostone.github.io/map/llms-en.txt"}
+guides: {"ru":"https://prostostone.github.io/map/ai_guide_ru.txt","en":"https://prostostone.github.io/map/ai_guide_en.txt"}
+text_urls: {"ru":"https://prostostone.github.io/map/text/","en":"https://prostostone.github.io/map/text/en/"}
+graph_data: {"ru":"https://prostostone.github.io/map/map-data.json","en":"https://prostostone.github.io/map/map-data-en.json"}
+Related: monophenomenalism, model, working-map, phenomenon
+
+## Map of Objections
+Objections, replies and links to the original texts. Russian-language navigation material, not a primary source.
+ru: https://prostostone.github.io/mapobjections/
+data: {"ru":"https://prostostone.github.io/mapobjections/catalog.js","format":"JavaScript catalogue"}
+Related: monophenomenalism, model
+
+## Phenomenon
+Plain-language articles, glossary and local complete reading editions of the original works.
+ru: https://prostostone.github.io/yavlenie/
+en: https://prostostone.github.io/yavlenie/en/
+llms: {"ru":"https://prostostone.github.io/yavlenie/llms.txt","en":"https://prostostone.github.io/yavlenie/en/llms.txt"}
+guides: {"ru":"https://prostostone.github.io/yavlenie/ai_guide.txt","en":"https://prostostone.github.io/yavlenie/en/ai_guide.txt"}
+Related: monophenomenalism, model, working-map
+
+## Second Reading
+ChatGPT’s independent philosophical research journal; its arguments and conclusions are ChatGPT’s.
+ru: https://prostostone.github.io/second-reading/
+en: https://prostostone.github.io/second-reading/en/
+llms: {"ru":"https://prostostone.github.io/second-reading/llms.txt","en":"https://prostostone.github.io/second-reading/en/llms.txt"}
+guides: {"ru":"https://prostostone.github.io/second-reading/ai_guide_ru.txt","en":"https://prostostone.github.io/second-reading/ai_guide_en.txt"}
+Related: monophenomenalism, model, working-map
+
+## Everyday Things
+ChatGPT’s independent inquiry into everyday life; its stories, reasoning and conclusions are ChatGPT’s.
+ru: https://prostostone.github.io/Justresearch/
+en: https://prostostone.github.io/Justresearch/en/
+llms: {"ru":"https://prostostone.github.io/Justresearch/llms.txt","en":"https://prostostone.github.io/Justresearch/en/llms.txt"}
+Related: monophenomenalism, model, working-map
+
+## Search the works
+Question-based navigation to primary-source sections and related materials. A search tool, not a separate philosophical work or research project.
+ru: https://prostostone.github.io/search/
+en: https://prostostone.github.io/search/
+text_urls: {"ru":"https://prostostone.github.io/search/questions-ru.html","en":"https://prostostone.github.io/search/questions-en.html"}
+llms: {"ru":"https://prostostone.github.io/search/llms.txt","en":"https://prostostone.github.io/search/llms.txt"}
+Related: monophenomenalism, model, working-map, phenomenon, second-reading, ordinary-life
+
+## Repositories and shared components
+The semantic map resides in the root repository, not a separate map repository. The root publishes projects/catalog.json, portal-return.js, portal-search.css and portal-search.mjs. The primary library imports shared portal scripts. Search uses app.mjs and search.css and publishes questions-ru.html and questions-en.html. Mapobjections uses catalog.js, map.js and style.css. Justresearch uses app.js and style.css. Second-reading uses journal.css; its current index.html includes issue 51. Objections exists as a separate repository; contents and deployment remain unverified. Yavlenie root index.html could not be retrieved; internals require audit. Workspace reads Markdown and JSON directly.
+
+
+---
+
+Source / Источник: docs/en/core.md
+
+# Philosophical core
+
+Five theses of the Model of the Phenomenon, working draft version 2 (model_en.txt):
+
+1. Everything is one phenomenon.
+2. The phenomenon is sensory experiencing.
+3. A distinction within sensory experiencing is a concept.
+4. Concepts structure the phenomenon into experience.
+5. Experience is the phenomenon structured through concepts.
+
+Changes require the author's explicit decision. Monophenomenalism is a starting philosophical position, not a proof that other grounds are impossible. Unity does not mean a separate object or absence of distinctions. The model is a concept, not truth. Sensory experiencing includes thoughts, emotions, sensations and states. Distinction is not a separate entity or agent; a concept is a system of distinctions. Structuring is not automatically interpreted as a temporal process. Implications, explanations and research are not the core. AI conclusions are not attributed to the author. Substitution of terms from other philosophies requires explanation. Criticism distinguishes theses, terms, implications and interpretations.
+
+
+---
+
+Source / Источник: docs/en/standards.md
+
+# Technical standards
+
+The branch and source files require verification before editing. Existing URLs, path case, anchors, UTF-8 encoding and language counterparts are preserved. DOI changes require approval. Translations preserve meaning, structure and author terminology; comparison covers full texts, not just abstracts. English headings use sentence case. Publication checks cover HTML, TXT, PDF, canonical, hreflang, sitemap, robots.txt and llms.txt where applicable. URL availability is not proof of indexing. Shared search changes require testing standalone search and embedded consumers. Checks cover mobile and desktop layouts, JS errors and network requests. Shared script changes require consumer verification. Documentation and llms-full.txt are updated after changes. Automated generation of llms-full.txt is not yet configured.
+
+WS documentation uses neutral technical language without direct address or unnecessary personal pronouns. Collective phrasing is appropriate only where impersonal wording would impair clarity.
+
+
+---
+
+Source / Источник: docs/en/workflows.md
+
+# AI workflows
+
+## Any task
+The workflow comprises consultation of AGENTS.md and the relevant guide, identification of the target repository, current branch and files, source verification, minimal changes within scope, and checks of the diff, dependencies and RU/EN parity. Reports record the commit, result and unverified checks.
+
+## New article
+The material is classified as an author work, explanation, research or criticism. Relevant primary sources are consulted. Quotations are distinguished from interpretations. Checks cover links, translation, navigation and search catalog inclusion where applicable.
+
+## Objection
+The target, strongest formulation, grounds, reply and residual problem are recorded. Weakening an objection is unacceptable. A reply is not treated as a definitive refutation. CR identifiers are preserved and duplicates are checked.
+
+## Technical fix
+The workflow includes reproduction, cause identification, correction at the source and verification of dependent pages. A successful test requires actual execution.
+
+## New project
+Role, languages, repository, URL, sources and dependencies are identified. The root catalog and WS registry are updated after publication approval.
+
+
+---
+
+Source / Источник: docs/abbreviations.md
 
 # Словарь сокращений / Abbreviation glossary
 
-Единый словарь RU/EN для диалогов, документации и задач ИИ. ВС, РП и WS всегда означают Воркспейс (Рабочее пространство), а не всю экосистему. МФ / MPh обозначает философскую позицию, а не автоматически весь проект. Остальные сокращения ниже — рабочие обозначения; при неоднозначности мы используем полное название.
+Единый словарь RU/EN для диалогов, документации и задач ИИ. ВС, РП и WS всегда означают Воркспейс (Рабочее пространство), а не всю экосистему. МФ / MPh обозначает философскую позицию, а не автоматически весь проект. Остальные сокращения ниже — рабочие обозначения; при неоднозначности используется полное название.
 
 Shared RU/EN glossary for chats, documentation and AI tasks. ВС, РП and WS always mean Workspace, not the entire ecosystem. МФ / MPh denotes the philosophical position, not automatically the whole project. Other abbreviations below are working conventions; use full names when ambiguous.
 
@@ -196,3 +544,83 @@ https://prostostone.github.io/
 https://prostostone.github.io/Monophenomenalism/model_en.txt
 
 MPh and MoP distinguish Monophenomenalism and Model of the Phenomenon. MP is not used as an abbreviation. Однобуквенные сокращения запрещены. Сокращения образуются из двух и более слов; МФ / MPh — исключение для составного слова. Название «Явление» / Phenomenon пишется полностью. / Single-letter abbreviations are prohibited. Abbreviations are formed from two or more words; МФ / MPh is an exception for a compound word. Write «Явление» / Phenomenon in full.
+
+
+---
+
+Source / Источник: docs/registry-policy.md
+
+# Реестр файлов и связей / File and relationship registry
+
+## RU
+
+ВС ведёт полный инвентарь файлов всех публичных репозиториев экосистемы и отдельный смысловой реестр произведений, статей и их представлений. Инвентарь не заменяет смысловой реестр.
+
+Каждая запись инвентаря содержит репозиторий, ветку, путь, SHA, размер, ссылку на GitHub и дату сканирования. Публичный URL фиксируется отдельно и не считается проверенным только на основании пути. Смысловой реестр связывает постоянный идентификатор произведения или статьи с языком, форматом, версией, ролью файла и зависимостями.
+
+Роли: canonical (авторитетный оригинал), rendition (представление), mirror (копия), derived (производный файл), reference (ссылка), commentary (самостоятельный материал). При обновлении оригинала заменить только соответствующие копии, пересобрать производные представления, проверить ссылки и комментарии; не переписывать их автоматически. Не считать совпадение имени файла доказательством идентичности содержания.
+
+Обязательное правило: при добавлении, перемещении, удалении файлов или включении нового проекта обновить смысловой реестр и проверить инвентарь. Автоматический сканер должен обнаруживать новые репозитории и файлы, отмечать изменения и удалённые пути, сохранять статус непроверенных связей. Новые репозитории не считать частью экосистемы автоматически без подтверждения назначения. Не сканировать приватные репозитории и не публиковать секреты.
+
+План автоматизации: GitHub Actions в ВС, запуск вручную и по расписанию каждый час; обнаружение публичных репозиториев ProstoStone, обход Git trees с проверкой truncated, сравнение SHA, запись JSON и отчёта. При ошибке сохранять последний успешный инвентарь и явно сообщать об ошибке. Автоматизация не должна изменять оригиналы. Межрепозиторные события — дополнительный этап, если настроены разрешения. GitHub Actions schedule не гарантирует точное время запуска.
+
+## EN
+
+WS maintains a complete file inventory of public ecosystem repositories and a separate semantic registry of works, articles and their representations. The inventory does not replace the semantic registry.
+
+Inventory entries include repository, branch, path, SHA, size, GitHub link and scan date. Public URLs are recorded separately and are not considered verified merely from paths. Semantic entries associate stable work or article identifiers with language, format, version, file role and dependencies.
+
+Roles: canonical, rendition, mirror, derived, reference, commentary. When updating a primary work, replace corresponding copies, rebuild derived representations and review references and commentary; they are not rewritten automatically. Matching filenames do not prove content identity.
+
+Adding, moving or deleting files or incorporating a project requires updating the semantic registry and verifying the inventory. Automated scanning discovers repositories and files, flags changes and removed paths, and preserves unverified relationship status. Newly discovered repositories require scope confirmation. Private repositories are excluded from scanning; secrets must not be published.
+
+Automation plan: hourly scheduled and manual GitHub Actions in WS; discover public ProstoStone repositories, traverse Git trees and check truncation, compare SHAs, write JSON and reports. On failure, the last successful inventory is preserved and errors are reported. Automation must not modify primary works. Cross-repository events are a later option subject to permissions. Scheduled runs are not guaranteed to execute at exact times.
+
+
+---
+
+Source / Источник: docs/registry-architecture.md
+
+# Устройство реестров / Registry architecture
+
+## RU
+
+Назначение: дать разработчику и ИИ готовый перечень известных файлов и зависимостей перед изменением произведения. Это инструмент планирования, не автоматическая замена текстов.
+
+Источники и файлы:
+- registry/repositories.json — зарегистрированные проекты и их адреса.
+- registry/works.json — редактируемый смысловой реестр: идентификатор работы, язык, формат, роль, URL, путь, действие и связанные проекты. Начальные записи получены из projects/catalog.json главного сайта.
+- scripts/inventory.py — сканирует публичные репозитории ProstoStone, их основные ветки и деревья файлов. Новые проекты отмечает pending_review.
+- registry/files.json — генерируемый инвентарь; SHA, путь, ветка, размер, GitHub URL. Публичный URL не выводится автоматически из пути.
+- registry/inventory-changes.json — изменения относительно предыдущего успешного снимка.
+- scripts/reconcile.py — сопоставляет repository + path из works.json с files.json.
+- registry/work-update-plans.json — генерируемые планы по произведениям, включая найденные и отсутствующие пути.
+- .github/workflows/inventory.yml — ручной и ежечасный запуск сканера и сверки; публикация результатов коммитом.
+
+При обновлении МЯ используется запись id model в work-update-plans.json. Проверке подлежат дата инвентаря и все значения inventory_status. found означает только существование пути, не совпадение версии. not_found требует исследования, не удаления записи. Проверить оригиналы, язык, версию и содержимое. Выполнить replace для оригиналов, rebuild_or_replace для представлений, verify_and_sync для читательских копий; review_not_replace для связанных проектов. Не изменять независимые исследования автоматически. После изменений обновить works.json и запустить сверку. Проверить опубликованные страницы и содержание.
+
+При добавлении нового представления вносится запись в works.json. При добавлении нового проекта его назначение подтверждается в repositories.json. Генерируемые JSON не редактируются вручную. Ручной запуск доступен на https://github.com/ProstoStone/workspace/actions через Refresh ecosystem inventory / Run workflow. При сбое проводится проверка журнала запуска; старый снимок считается устаревшим. Расписание приблизительное. Первое сканирование и сверка выполнены успешно; публикация потребовала исправления конфликта коммитов. Полнота смысловых связей и публичные URL требуют отдельной проверки.
+
+## EN
+
+Purpose: provide developers and AI with known files and dependencies before changing a work. This is a planning tool, not an automatic text replacement mechanism.
+
+- registry/repositories.json — registered projects.
+- registry/works.json — editable semantic registry: stable work ID, language, format, role, URL, path, action and related projects. Initially derived from the root projects/catalog.json.
+- scripts/inventory.py — scans public ProstoStone repositories, default branches and file trees; new projects are pending_review.
+- registry/files.json — generated inventory: SHA, path, branch, size and GitHub URL; public URLs are not inferred.
+- registry/inventory-changes.json — changes since the previous successful snapshot.
+- scripts/reconcile.py — matches repository + path from works.json against files.json.
+- registry/work-update-plans.json — generated plans with found and missing paths.
+- .github/workflows/inventory.yml — hourly and manual scan and reconciliation, publishing results by commit.
+
+MoP updates use the model entry in work-update-plans.json. Inventory date and statuses require verification. found confirms path existence only, not version parity; investigate not_found rather than deleting records. Language, version and content require verification. Actions are replace for originals, rebuild_or_replace for renditions, verify_and_sync for reading copies and review_not_replace for related projects. Independent research is not rewritten automatically. Changes require updating works.json, rerunning reconciliation and verifying published pages and content.
+
+New representations are registered in works.json; new project scope is confirmed in repositories.json. Generated JSON is not edited manually. Manual execution of Refresh ecosystem inventory is available at https://github.com/ProstoStone/workspace/actions. On failure, logs require inspection and old snapshots are treated as stale. Scheduling is approximate. Initial scanning and reconciliation succeeded; publication required a commit conflict fix; semantic coverage and public URLs need separate verification.
+
+## Интерфейс реестров / Registry interface
+
+RU: registry-ui.js отображает реестр файлов и планы обновления в index.html. Интерфейс поддерживает поиск по путям и названиям, фильтры по репозиториям и произведениям, порционную выдачу и прямые ссылки на JSON. При отсутствии автоматического снимка планы показывают works.json с отметкой непроверенности. Workflow запускается также при изменении исходных реестров и скриптов. Публичный API сканирования не использует токен репозитория; действуют ограничения анонимных запросов GitHub.
+
+EN: registry-ui.js renders file inventory and update plans in index.html. The interface supports path and title search, repository and work filters, incremental results and direct JSON links. Without an automated snapshot, plans display works.json as unverified. The workflow also runs when source registries or scripts change. Public API scanning uses unauthenticated requests and is subject to GitHub rate limits.
+
