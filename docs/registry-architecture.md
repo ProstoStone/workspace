@@ -1,7 +1,11 @@
-# Устройство реестров / Registry architecture
+<!-- ru -->
+# Устройство реестров
+<!-- en -->
+# Registry architecture
+<!-- both -->
 
-## RU
 
+<!-- ru -->
 Назначение: дать разработчику и ИИ готовый перечень известных файлов и зависимостей перед изменением произведения. Это инструмент планирования, не автоматическая замена текстов.
 
 Источники и файлы:
@@ -18,8 +22,8 @@
 
 При добавлении нового представления вносится запись в works.json. При добавлении нового проекта его назначение подтверждается в repositories.json. Генерируемые JSON не редактируются вручную. Ручной запуск доступен на https://github.com/ProstoStone/workspace/actions через Refresh ecosystem inventory / Run workflow. При сбое проводится проверка журнала запуска; старый снимок считается устаревшим. Расписание приблизительное. Успешность выполнения и публикации определяется по журналу GitHub Actions и наличию согласованных снимков. Полнота смысловых связей и публичные URL требуют отдельной проверки.
 
-## EN
 
+<!-- en -->
 Purpose: provide developers and AI with known files and dependencies before changing a work. This is a planning tool, not an automatic text replacement mechanism.
 
 - registry/repositories.json — registered projects.
@@ -35,33 +39,63 @@ MoP updates use the model entry in work-update-plans.json. Inventory date and st
 
 New representations are registered in works.json; new project scope is confirmed in repositories.json. Generated JSON is not edited manually. Manual execution of Refresh ecosystem inventory is available at https://github.com/ProstoStone/workspace/actions. On failure, logs require inspection and old snapshots are treated as stale. Scheduling is approximate. Successful execution and publication are established by GitHub Actions logs and consistent snapshots. Semantic coverage and public URLs require separate verification.
 
-## Интерфейс реестров / Registry interface
+<!-- ru -->
+## Интерфейс реестров
+<!-- en -->
+## Registry interface
+<!-- both -->
 
-RU: registry-ui.js отображает реестр файлов и планы обновления в index.html. Интерфейс поддерживает поиск по путям и названиям, фильтры по репозиториям и произведениям, порционную выдачу и прямые ссылки на JSON. При отсутствии автоматического снимка планы показывают works.json с отметкой непроверенности. Workflow запускается также при изменении исходных реестров и скриптов. Публичный API сканирования не использует токен репозитория; действуют ограничения анонимных запросов GitHub.
+<!-- ru -->
+registry-ui.js отображает реестр файлов и планы обновления в index.html. Интерфейс поддерживает поиск по путям и названиям, фильтры по репозиториям и произведениям, порционную выдачу и прямые ссылки на JSON. При отсутствии автоматического снимка планы показывают works.json с отметкой непроверенности. Workflow запускается также при изменении исходных реестров и скриптов. Публичный API сканирования не использует токен репозитория; действуют ограничения анонимных запросов GitHub.
 
-EN: registry-ui.js renders file inventory and update plans in index.html. The interface supports path and title search, repository and work filters, incremental results and direct JSON links. Without an automated snapshot, plans display works.json as unverified. The workflow also runs when source registries or scripts change. Public API scanning uses unauthenticated requests and is subject to GitHub rate limits.
+<!-- en -->
+registry-ui.js renders file inventory and update plans in index.html. The interface supports path and title search, repository and work filters, incremental results and direct JSON links. Without an automated snapshot, plans display works.json as unverified. The workflow also runs when source registries or scripts change. Public API scanning uses unauthenticated requests and is subject to GitHub rate limits.
 
 
-## Генерируемые страницы / Generated pages
+<!-- ru -->
+## Генерируемые страницы
+<!-- en -->
+## Generated pages
+<!-- both -->
 
-RU: Читательские HTML-версии «Явления» создаются при сборке, поэтому их пути `works/.../index.html` или `en/works/.../index.html` отсутствуют в исходной ветке. Запись `publication_kind: generated` отдельно хранит `output_path`, `source_paths` (три части соответствующего языка), `generator_paths` и публичный `url`. Сверка проверяет наличие исходных файлов и сборочных зависимостей (`generated_sources_found` / `generated_sources_incomplete`), а доступность опубликованного HTML — отдельной HTTP-проверкой (`reachable` / `not_published` / `unverified`). Доступность не подтверждает совпадение содержания или версий. Генератор и тексты не изменяются этой проверкой.
+<!-- ru -->
+Читательские HTML-версии «Явления» создаются при сборке, поэтому их пути `works/.../index.html` или `en/works/.../index.html` отсутствуют в исходной ветке. Запись `publication_kind: generated` отдельно хранит `output_path`, `source_paths` (три части соответствующего языка), `generator_paths` и публичный `url`. Сверка проверяет наличие исходных файлов и сборочных зависимостей (`generated_sources_found` / `generated_sources_incomplete`), а доступность опубликованного HTML — отдельной HTTP-проверкой (`reachable` / `not_published` / `unverified`). Доступность не подтверждает совпадение содержания или версий. Генератор и тексты не изменяются этой проверкой.
 
-EN: Phenomenon reading editions are built from source files; their output paths do not exist in the source branch. A `publication_kind: generated` entry separates the output path, three language-specific source paths, generator dependencies and the public URL. Reconciliation checks source and build-input existence independently of the HTTP publication check. Reachability does not establish version or content parity. This check changes neither generators nor philosophical texts.
+<!-- en -->
+Phenomenon reading editions are built from source files; their output paths do not exist in the source branch. A `publication_kind: generated` entry separates the output path, three language-specific source paths, generator dependencies and the public URL. Reconciliation checks source and build-input existence independently of the HTTP publication check. Reachability does not establish version or content parity. This check changes neither generators nor philosophical texts.
 
-## Автоматические проверки / Automated checks
+<!-- ru -->
+## Автоматические проверки
+<!-- en -->
+## Automated checks
+<!-- both -->
 
+<!-- ru -->
 `scripts/docs_sync.py` собирает llms-full.txt из AGENTS.md и Markdown-документов ВС, сообщает об отсутствующих парах RU/EN. Проверка наличия не подтверждает смысловое соответствие. `scripts/check_links.py` при плановом или ручном запуске проверяет зарегистрированные публичные URL, внешние публикации и DOI. HTTP 404/410 отмечаются как недоступность, прочие ошибки — как неподтверждённая доступность. Проверки не изменяют первоисточники. Результаты доступны в журнале GitHub Actions; отдельные отчёты не создаются.
 
+<!-- en -->
 `scripts/docs_sync.py` builds llms-full.txt from AGENTS.md and WS Markdown documents and reports missing RU/EN pairs. Presence does not establish semantic parity. `scripts/check_links.py` checks registered public URLs, external deposits and DOIs on scheduled or manual runs. HTTP 404/410 indicate unavailability; other errors are unverified reachability. Checks do not modify primary sources. Results appear in GitHub Actions logs without separate reports.
 
-## Каталог материалов / Material catalog
+<!-- ru -->
+## Каталог материалов
+<!-- en -->
+## Material catalog
+<!-- both -->
 
+<!-- ru -->
 `registry/materials.json` формируется скриптом `scripts/materials.py` из реестра файлов. Нумерованные HTML-файлы Justresearch и second-reading, а также Markdown-файлы content/ и content/en/ проекта yavlenie группируются по идентификатору и языку. Ссылки на генерируемые страницы yavlenie не предполагаются по имени файла. Названия, смысловое соответствие, критика и прочие форматы пока не охвачены. Каталог не редактируется вручную.
 
+<!-- en -->
 `scripts/materials.py` derives `registry/materials.json` from the file inventory, grouping numbered HTML files in Justresearch and second-reading and Markdown content in yavlenie by identifier and language. Generated yavlenie URLs are not inferred. Titles, semantic parity, criticism and other formats are not yet covered. The catalog is not manually edited.
 
-## Связи файлов / File connections
+<!-- ru -->
+## Связи файлов
+<!-- en -->
+## File connections
+<!-- both -->
 
+<!-- ru -->
 В реестре включите «Только файлы со связями» и найдите файл. Для точечной проверки из корня ВС выполните `node registry-ui.js ProstoStone/yavlenie/build.py`. Результат включает известные страницы сборки, варианты работы или языковую пару по данным works.json и materials.json. Сканер сохраняет статические ссылки HTML, CSS и JS, а также явные адреса из поисковых JSON (основной индекс, extra и supplement) в registry/dependencies.json. Для проверки обратных ссылок используйте, например, ProstoStone/search/data/ru.json. Динамические адреса и генерируемые страницы могут отсутствовать.
 
+<!-- en -->
 In File inventory, enable “Only files with connections” and search for a file. From the workspace repository root, run `node registry-ui.js ProstoStone/yavlenie/build.py` to query a single path. Results cover build outputs, editions or language pairs recorded in works.json and materials.json. The scanner caches static HTML, CSS and JS references and explicit search JSON URLs (primary indexes, extra and supplement) in registry/dependencies.json. Try ProstoStone/search/data/ru.json for incoming references. Dynamic URLs and generated pages may be absent.
