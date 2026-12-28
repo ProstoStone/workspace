@@ -41,9 +41,12 @@ jobs:
             git reset --hard origin/main
             python scripts/docs_sync.py
             python scripts/inventory.py
+            python -c "import scripts.dependencies as d; d.scan(d.json.loads(d.Path('registry/files.json').read_text())['files'])"
             python scripts/materials.py
             python scripts/reconcile.py
-            git add registry/materials.json llms-full.txt registry/files.json registry/inventory-changes.json registry/work-update-plans.json
+            git add registry/materials.json
+            if test -f registry/dependencies.json; then git add registry/dependencies.json; fi
+            git add llms-full.txt registry/files.json registry/inventory-changes.json registry/work-update-plans.json
             if git diff --cached --quiet; then exit 0; fi
             git commit -m "Refresh ecosystem file inventory"
             if git push origin HEAD:main; then exit 0; fi
