@@ -14,8 +14,47 @@ async function renderRegistry(root, kind, lang, load, node, link) {
  const input=node('input','');input.type='search';input.placeholder=tr('Поиск по файлам и названиям','Search paths and titles');input.setAttribute('aria-label',input.placeholder);
  const select=node('select','');select.setAttribute('aria-label',tr('Репозиторий или произведение','Repository or work'));const field=kind==='files'?'repository':'work';for(const v of ['',...new Set(rows.map(f=>f[field]))]){const o=node('option',v||tr('Все','All'));o.value=v;select.append(o)}
  const status=node('p',''), list=node('div',''), more=node('button',tr('Показать ещё','Show more'));let limit=100;
- function draw(){const q=input.value.toLowerCase();const found=rows.filter(f=>(!select.value||f[field]===select.value)&&[f.path,f.repository,f.work,f.language,f.role,f.format,f.inventory_status].join(' ').toLowerCase().includes(q));status.textContent=tr('Найдено: ','Matches: ')+found.length;list.replaceChildren();for(const f of found.slice(0,limit)){const box=node('div','');box.className='registry-row';const url=f.github_url||f.file?.github_url;box.append(url?link(url,f.path):node('strong',f.path),node('p',[f.repository,f.work,f.language,f.format,f.role,f.inventory_status|| (kind==='works'?'unverified':''),f.action].filter(Boolean).join(' · ')));if(f.url)box.append(link(f.url,tr('Публичная версия','Public version')));if(f.publication_kind==='generated'){const states={reachable:tr('доступна','reachable'),not_published:tr('не опубликована','not published'),unverified:tr('не проверена','unverified')};box.append(node('p',tr('Генерируемая страница. Публикация: ','Generated page. Publication: ')+(states[f.publication_status]||states.unverified)+(f.publication_http_status?' (HTTP '+f.publication_http_status+')':'')));const details=node('details','');details.append(node('summary',tr('Исходные файлы и сборка','Source files and build')));for(const [records,paths] of [[f.source_files,f.source_paths],[f.generator_files,f.generator_paths]]){for(const r of records|| (paths||[]).map(path=>({path}))){const line=node('p','');line.append(r.file?.github_url?link(r.file.github_url,r.path):node('span',r.path));if(records&&!r.file)line.append(document.createTextNode(tr(' — не найден',' — missing')));details.append(line)}}box.append(details)}list.append(box)}more.hidden=found.length<=limit}
- input.oninput=select.onchange=()=>{limit=100;draw()};more.onclick=()=>{limit+=100;draw()};const toolbar=node('div','');toolbar.className='registry-toolbar';toolbar.append(input,select);if(jsonLink)toolbar.append(jsonLink);status.className='registry-count';list.className='registry-list';more.className='registry-more';root.append(toolbar,status,list,more);draw();
+ let relations=null;
+ const key=f=>f.repository+'/'+f.path;
+ function draw(){const q=input.value.trim().toLowerCase();const found=rows.filter(f=>
+ (!relations||relations.has(key(f)))&&(!select.value||f[field]===select.value)&&[f.path,f.repository,f.work,f.language,f.role,f.format,f.inventory_status,...(relations?.get(key(f))||[]).map(r=>r.title+" "+r.path)].join(' ').toLowerCase().includes(q));status.textContent=tr('Найдено: ','Matches: ')+found.length;list.replaceChildren();for(const f of found.slice(0,limit)){const box=node('div','');box.className='registry-row';const url=f.github_url||f.file?.github_url;box.append(url?link(url,f.path):node('strong',f.path),node('p',[f.repository,f.work,f.language,f.format,f.role,f.inventory_status|| (kind==='works'?'unverified':''),f.action].filter(Boolean).join(' · ')));if(f.url)box.append(link(f.url,tr('Публичная версия','Public version')));if(f.publication_kind==='generated'){const states={reachable:tr('доступна','reachable'),not_published:tr('не опубликована','not published'),unverified:tr('не проверена','unverified')};box.append(node('p',tr('Генерируемая страница. Публикация: ','Generated page. Publication: ')+(states[f.publication_status]||states.unverified)+(f.publication_http_status?' (HTTP '+f.publication_http_status+')':'')));const details=node('details','');details.append(node('summary',tr('Исходные файлы и сборка','Source files and build')));for(const [records,paths] of [[f.source_files,f.source_paths],[f.generator_files,f.generator_paths]]){for(const r of records|| (paths||[]).map(path=>({path}))){const line=node('p','');line.append(r.file?.github_url?link(r.file.github_url,r.path):node('span',r.path));if(records&&!r.file)line.append(document.createTextNode(tr(' — не найден',' — missing')));details.append(line)}}box.append(details)}if(relations){
+   const details=node('details',''), edges=relations.get(key(f));
+   details.style.gridColumn='1 / -1';
+   details.append(node('summary',tr('Связи','Connections')+' ('+edges.length+')'));
+   for(const edge of edges){
+     const line=node('p','');
+     line.append(edge.title+' · ',link(edge.url,edge.path));
+     details.append(line);
+   }
+   box.append(details);
+ }
+ list.append(box)}more.hidden=found.length<=limit}
+ input.oninput=select.onchange=()=>{limit=100;draw()};more.onclick=()=>{limit+=100;draw()};const toolbar=node('div','');toolbar.className='registry-toolbar';toolbar.append(input,select);if(jsonLink)toolbar.append(jsonLink);status.className='registry-count';list.className='registry-list';more.className='registry-more';root.append(toolbar);
+ if(kind==='files'){
+   const label=node('label',''), toggle=node('input',''), note=node('p','');
+   toggle.type='checkbox';
+   label.append(toggle,tr(' Только файлы со связями',' Only files with connections'));
+   note.className='registry-count';
+   note.hidden=true;
+   root.append(label,note);
+   toggle.onchange=async()=>{
+     note.hidden=!toggle.checked;
+     if(toggle.checked){
+       toggle.disabled=true;
+       note.textContent=tr('Загрузка…','Loading…');
+       try{
+         const [works,catalog]=await Promise.all(['registry/works.json','registry/materials.json'].map(read));
+         relations=connections(works,catalog,lang);
+         note.textContent=tr('Раскройте связи для сверки версий, сборки и языковых пар. Показаны только связи из реестров.','Expand connections to review editions, builds and language pairs. Only registered connections are shown.');
+       }catch{
+         toggle.checked=false;
+         note.textContent=tr('Не удалось загрузить связи.','Could not load connections.');
+       }finally{toggle.disabled=false}
+     }else relations=null;
+     limit=100;draw();
+   };
+ }
+ root.append(status,list,more);draw();
  if(kind==='works'){for(const w of (data||fallback).works){const h=node('h2',w[lang]);root.append(h,node('p',tr('Связанные проекты: проверка, не автоматическая замена.','Related projects: review, not automatic replacement.')));for(const p of w.review||[]){const url=p.urls[lang]||p.urls.ru||p.urls.en;const line=node('p','');if(url)line.append(link(url,p[lang]));else line.textContent=p[lang];root.append(line)}}}
 }
 
@@ -30,4 +69,42 @@ async function renderMaterials(root,lang,load,node,link){
  const status=node('p','');status.className='registry-count';const list=node('div','');list.className='registry-list';root.append(node('p',tr('Группировка по исходным файлам; смысловое соответствие переводов не проверено.','Grouped by source files; semantic translation parity is not verified.')),toolbar,status,list);
  function draw(){const q=input.value.toLowerCase();const rows=data.materials.filter(m=>(!select.value||m.project===select.value)&&[m.id,...Object.values(m.editions).map(e=>e.path)].join(' ').toLowerCase().includes(q));status.textContent=tr('Найдено: ','Matches: ')+rows.length;list.replaceChildren();for(const m of rows){const row=node('div','');row.className='registry-row';row.append(node('strong',m.id));const links=node('div','');for(const l of ['ru','en']){const e=m.editions[l];if(links.childNodes.length)links.append(document.createTextNode(' · '));if(e){links.append(link(e.public_url||e.github_url,l.toUpperCase()));if(e.public_url)links.append(document.createTextNode(' ('),link(e.github_url,tr('исходник','source')),document.createTextNode(')'))}else links.append(node('span',l.toUpperCase()+tr(' — нет',' — missing')))}row.append(links);list.append(row)}}
  input.oninput=select.onchange=draw;draw();
+}
+
+function connections({works},{materials},lang='en'){
+ const index=new Map();
+ function add(key,title,target){
+   if(!index.has(key))index.set(key,[]);
+   index.get(key).push({title,path:target.path,url:target.url||target.github_url});
+ }
+ for(const work of works){
+   for(const page of work.representations){
+     const title=work[lang]+' · '+page.language.toUpperCase();
+     for(const path of [...(page.source_paths||[]),...(page.generator_paths||[])]){
+       add(page.repository+'/'+path,title,page);
+     }
+     if(page.publication_kind==='generated')continue;
+     for(const other of work.representations){
+       if(other===page)continue;
+       if(other.language===page.language || (page.role==='canonical'&&other.role==='canonical')){
+         add(page.repository+'/'+page.path,work[lang]+' · '+other.language.toUpperCase(),other);
+       }
+     }
+   }
+ }
+ for(const material of materials){
+   for(const [language,edition] of Object.entries(material.editions)){
+     const second=language==='ru'?'en':'ru';
+     const pair=material.editions[second];
+     if(pair)add('ProstoStone/'+material.project+'/'+edition.path,material.id+' · '+second.toUpperCase(),pair);
+   }
+ }
+ return index;
+}
+
+if(typeof module!=='undefined' && require.main===module){
+ const input=process.argv[2];
+ if(!input)throw Error('Expected ProstoStone/repository/path');
+ const map=connections(require('./registry/works.json'),require('./registry/materials.json'));
+ console.log(JSON.stringify(map.get(input)||[],null,2));
 }
