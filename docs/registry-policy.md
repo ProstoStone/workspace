@@ -1,7 +1,11 @@
-# Реестр файлов и связей / File and relationship registry
+<!-- ru -->
+# Реестр файлов и связей
+<!-- en -->
+# File and relationship registry
+<!-- both -->
 
-## RU
 
+<!-- ru -->
 ВС ведёт полный инвентарь файлов всех публичных репозиториев экосистемы и отдельный смысловой реестр произведений, статей и их представлений. Инвентарь не заменяет смысловой реестр.
 
 Каждая запись инвентаря содержит репозиторий, ветку, путь, SHA, размер, ссылку на GitHub и дату сканирования. Публичный URL фиксируется отдельно и не считается проверенным только на основании пути. Смысловой реестр связывает постоянный идентификатор произведения или статьи с языком, форматом, версией, ролью файла и зависимостями.
@@ -12,8 +16,8 @@
 
 План автоматизации: GitHub Actions в ВС, запуск вручную и по расписанию каждый час; обнаружение публичных репозиториев ProstoStone, обход Git trees с проверкой truncated, сравнение SHA, запись JSON и отчёта. При ошибке сохранять последний успешный инвентарь и явно сообщать об ошибке. Автоматизация не должна изменять оригиналы. Межрепозиторные события — дополнительный этап, если настроены разрешения. GitHub Actions schedule не гарантирует точное время запуска.
 
-## EN
 
+<!-- en -->
 WS maintains a complete file inventory of public ecosystem repositories and a separate semantic registry of works, articles and their representations. The inventory does not replace the semantic registry.
 
 Inventory entries include repository, branch, path, SHA, size, GitHub link and scan date. Public URLs are recorded separately and are not considered verified merely from paths. Semantic entries associate stable work or article identifiers with language, format, version, file role and dependencies.
