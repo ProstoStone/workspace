@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "checked": "2026-12-28",
+  "scope": "Repository existence verified; website routes and roles are provisional until audited.",
+  "repositories": [
+    {
+      "name": "prostostone.github.io",
+      "ru": "Главная и карта смыслов",
+      "en": "Home and sense map",
+      "repository": "https://github.com/ProstoStone/prostostone.github.io",
+      "website": "https://prostostone.github.io/"
+    },
+    {
+      "name": "Monophenomenalism",
+      "ru": "Первоисточники",
+      "en": "Primary works",
+      "repository": "https://github.com/ProstoStone/Monophenomenalism",
+      "website": "https://prostostone.github.io/Monophenomenalism/"
+    },
+    {
+      "name": "yavlenie",
+      "ru": "Пояснения",
+      "en": "Explanations",
+      "repository": "https://github.com/ProstoStone/yavlenie",
+      "website": "https://prostostone.github.io/yavlenie/"
+    },
+    {
+      "name": "second-reading",
+      "ru": "Второе чтение",
+      "en": "Second reading",
+      "repository": "https://github.com/ProstoStone/second-reading",
+      "website": "https://prostostone.github.io/second-reading/"
+    },
+    {
+      "name": "Justresearch",
+      "ru": "Исследования",
+      "en": "Research",
+      "repository": "https://github.com/ProstoStone/Justresearch",
+      "website": "https://prostostone.github.io/Justresearch/"
+    },
+    {
+      "name": "search",
+      "ru": "Общий поиск",
+      "en": "Unified search",
+      "repository": "https://github.com/ProstoStone/search",
+      "website": "https://prostostone.github.io/search/"
+    },
+    {
+      "name": "objections",
+      "ru": "Каталог возражений",
+      "en": "Objections catalog",
+      "repository": "https://github.com/ProstoStone/objections",
+      "website": null
+    },
+    {
+      "name": "mapobjections",
+      "ru": "Карта возражений",
+      "en": "Objections map",
+      "repository": "https://github.com/ProstoStone/mapobjections",
+      "website": "https://prostostone.github.io/mapobjections/"
+    },
+    {
+      "name": "ecosystem",
+      "ru": "Документация",
+      "en": "Documentation",
+      "repository": "https://github.com/ProstoStone/ecosystem",
+      "website": "https://prostostone.github.io/ecosystem/"
+    }
+  ]
+}
