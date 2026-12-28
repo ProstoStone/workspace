@@ -1,0 +1,146 @@
+## README.md
+
+# Monophenomenalism — Ecosystem Architecture
+
+Документация для людей, ИИ и автоматических систем. / Documentation for humans, AI and automated systems.
+
+Статус / Status: initial foundation, 2026-12-28. Не полный аудит / Not a complete audit.
+
+- [Инструкции / Agent instructions](AGENTS.md)
+- [Реестр / Registry](registry/repositories.json)
+- [Документация RU](docs/ru/start.md)
+- [Documentation EN](docs/en/start.md)
+- [Website](https://prostostone.github.io/ecosystem/)
+
+Первоисточник / Primary source: https://prostostone.github.io/Monophenomenalism/
+
+The website reads Markdown and JSON directly. Keep these sources current; regenerate llms-full.txt after edits.
+
+
+---
+
+## AGENTS.md
+
+# Agent instructions / Инструкции для ИИ
+
+Read docs/ru/start.md or docs/en/start.md and registry/repositories.json before editing. Inspect the actual target repository and primary texts. Never claim to have read or tested inaccessible material. The five theses are the author-controlled philosophical core; do not rewrite them or present the conceptual framework as established truth. Distinguish primary works, explanations, independent research and objections. Preserve RU/EN semantic parity and author terminology. Do not silently change philosophical meaning, delete content, or alter unrelated repositories. Technical fixes within the requested scope are allowed; ask before substantive philosophical changes. Verify diffs, links and relevant behavior; report unverified checks. Never publish credentials or private data.
+
+Перед работой прочитай руководство и реестр. Проверяй фактические исходники. Пять тезисов — авторское ядро; не изменяй их и не выдавай концепцию за доказанную истину. Различай первоисточники, объяснения, исследования и критику. Сохраняй смысловое соответствие RU/EN. Не меняй философский смысл без согласования. Проверяй изменения и явно сообщай о непроверенном.
+
+
+---
+
+## docs/ru/start.md
+
+# Начало работы
+
+Экосистема объединяет философские работы Романа Дудникова, пояснения, исследования, интерактивные карты и поиск. Монофеноменализм и «Модель явления» имеют статус концепций, а не утверждений истины.
+
+## Первоисточники
+
+«Модель явления», «Монофеноменализм», «Рабочая карта» доступны на https://prostostone.github.io/Monophenomenalism/. При смысловом расхождении сверяйся с оригиналами; документация не заменяет их.
+
+## Порядок работы
+
+Прочитай AGENTS.md. Найди нужный проект в registry/repositories.json. Проверь актуальные исходники и зависимости. Внеси минимальные изменения в пределах задачи, проверь обе языковые версии и ссылки. Зафиксируй результат и ограничения.
+
+## Статус документации
+
+Начальная версия. Реестр репозиториев сверён с GitHub 28 декабря 2026 года; внутренние зависимости, пути файлов и публикация сайтов требуют отдельного аудита.
+
+
+---
+
+## docs/en/start.md
+
+# Getting started
+
+The ecosystem brings together Roman Dudnikov's philosophical works, explanations, research, interactive maps and search. Monophenomenalism and the Model of the Phenomenon are conceptual frameworks, not truth assertions.
+
+## Primary sources
+
+Model of the Phenomenon, Monophenomenalism and Working Map are available at https://prostostone.github.io/Monophenomenalism/. Consult the originals in case of semantic discrepancies; documentation does not replace them.
+
+## Workflow
+
+Read AGENTS.md. Locate the project in registry/repositories.json. Inspect current source files and dependencies. Make minimal changes within scope, check both language versions and links, and report results and limitations.
+
+## Documentation status
+
+Initial version. Repository inventory checked against GitHub on 28 December 2026; internal dependencies, file paths and website deployment require a separate audit.
+
+
+---
+
+## registry/repositories.json
+
+{
+  "version": 1,
+  "checked": "2026-12-28",
+  "scope": "Repository existence verified; website routes and roles are provisional until audited.",
+  "repositories": [
+    {
+      "name": "prostostone.github.io",
+      "ru": "Главная и карта смыслов",
+      "en": "Home and sense map",
+      "repository": "https://github.com/ProstoStone/prostostone.github.io",
+      "website": "https://prostostone.github.io/"
+    },
+    {
+      "name": "Monophenomenalism",
+      "ru": "Первоисточники",
+      "en": "Primary works",
+      "repository": "https://github.com/ProstoStone/Monophenomenalism",
+      "website": "https://prostostone.github.io/Monophenomenalism/"
+    },
+    {
+      "name": "yavlenie",
+      "ru": "Пояснения",
+      "en": "Explanations",
+      "repository": "https://github.com/ProstoStone/yavlenie",
+      "website": "https://prostostone.github.io/yavlenie/"
+    },
+    {
+      "name": "second-reading",
+      "ru": "Второе чтение",
+      "en": "Second reading",
+      "repository": "https://github.com/ProstoStone/second-reading",
+      "website": "https://prostostone.github.io/second-reading/"
+    },
+    {
+      "name": "Justresearch",
+      "ru": "Исследования",
+      "en": "Research",
+      "repository": "https://github.com/ProstoStone/Justresearch",
+      "website": "https://prostostone.github.io/Justresearch/"
+    },
+    {
+      "name": "search",
+      "ru": "Общий поиск",
+      "en": "Unified search",
+      "repository": "https://github.com/ProstoStone/search",
+      "website": "https://prostostone.github.io/search/"
+    },
+    {
+      "name": "objections",
+      "ru": "Каталог возражений",
+      "en": "Objections catalog",
+      "repository": "https://github.com/ProstoStone/objections",
+      "website": null
+    },
+    {
+      "name": "mapobjections",
+      "ru": "Карта возражений",
+      "en": "Objections map",
+      "repository": "https://github.com/ProstoStone/mapobjections",
+      "website": "https://prostostone.github.io/mapobjections/"
+    },
+    {
+      "name": "ecosystem",
+      "ru": "Документация",
+      "en": "Documentation",
+      "repository": "https://github.com/ProstoStone/ecosystem",
+      "website": "https://prostostone.github.io/ecosystem/"
+    }
+  ]
+}
