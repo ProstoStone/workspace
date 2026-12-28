@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "scanned_at": "2026-12-28T17:09:11.116608+00:00",
+  "scanned_at": "2026-12-28T17:28:00.228010+00:00",
   "projects": [
     {
       "repository": "ProstoStone/Justresearch",
@@ -3752,8 +3752,8 @@
       "repository": "ProstoStone/prostostone.github.io",
       "branch": "main",
       "path": "scripts/check_ecosystem.py",
-      "sha": "41fae7ca46f4666b727bc896026dc0453a46f483",
-      "size": 13714,
+      "sha": "868b691698b25f56b6067127afff80c1393cd114",
+      "size": 22027,
       "github_url": "https://github.com/ProstoStone/prostostone.github.io/blob/main/scripts/check_ecosystem.py",
       "public_url": null
     },
@@ -3761,8 +3761,8 @@
       "repository": "ProstoStone/prostostone.github.io",
       "branch": "main",
       "path": "scripts/test_check_ecosystem.py",
-      "sha": "4094d1eae770452e907dbf95b9a8bb75cbd75ea4",
-      "size": 6381,
+      "sha": "7ded0a6485d27227ea0083c484f0715d2fae597b",
+      "size": 11503,
       "github_url": "https://github.com/ProstoStone/prostostone.github.io/blob/main/scripts/test_check_ecosystem.py",
       "public_url": null
     },
@@ -5876,8 +5876,8 @@
       "repository": "ProstoStone/workspace",
       "branch": "main",
       "path": "docs/en/start.md",
-      "sha": "2734fe7df90bdb33953ce31a0797be5cc1d7bb52",
-      "size": 5723,
+      "sha": "459f8f67408a734d307ce596ec3fcf5665e74726",
+      "size": 5929,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/docs/en/start.md",
       "public_url": null
     },
@@ -5957,8 +5957,8 @@
       "repository": "ProstoStone/workspace",
       "branch": "main",
       "path": "docs/ru/start.md",
-      "sha": "9a4b056b751bfb2bb4c7614570a09ca6cb892144",
-      "size": 11306,
+      "sha": "a1545b749936f3188e3879107432d58e51dd6869",
+      "size": 11481,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/docs/ru/start.md",
       "public_url": null
     },

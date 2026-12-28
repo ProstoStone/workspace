@@ -1,96 +1,42 @@
 {
-  "scanned_at": "2026-12-28T17:09:11.116608+00:00",
+  "scanned_at": "2026-12-28T17:28:00.228010+00:00",
   "added": [],
   "removed": [],
   "modified": [
     {
       "repository": "ProstoStone/prostostone.github.io",
       "branch": "main",
-      "path": "ai_guide_en.txt",
-      "sha": "0c71ec2c0564f4fa8b31ae94f06eac6ee5281317",
-      "size": 9341,
-      "github_url": "https://github.com/ProstoStone/prostostone.github.io/blob/main/ai_guide_en.txt",
+      "path": "scripts/check_ecosystem.py",
+      "sha": "868b691698b25f56b6067127afff80c1393cd114",
+      "size": 22027,
+      "github_url": "https://github.com/ProstoStone/prostostone.github.io/blob/main/scripts/check_ecosystem.py",
       "public_url": null
     },
     {
       "repository": "ProstoStone/prostostone.github.io",
       "branch": "main",
-      "path": "ai_guide_ru.txt",
-      "sha": "75c9e99128247da2d03e86be299b88e3b9d04cca",
-      "size": 13536,
-      "github_url": "https://github.com/ProstoStone/prostostone.github.io/blob/main/ai_guide_ru.txt",
-      "public_url": null
-    },
-    {
-      "repository": "ProstoStone/prostostone.github.io",
-      "branch": "main",
-      "path": "en/index.html",
-      "sha": "607bfdfc84257c75029e02ce95b8a3570837a89f",
-      "size": 53216,
-      "github_url": "https://github.com/ProstoStone/prostostone.github.io/blob/main/en/index.html",
-      "public_url": null
-    },
-    {
-      "repository": "ProstoStone/prostostone.github.io",
-      "branch": "main",
-      "path": "index.html",
-      "sha": "2595ad1b4e187d085c83d7b0955af3b76df8526a",
-      "size": 53401,
-      "github_url": "https://github.com/ProstoStone/prostostone.github.io/blob/main/index.html",
-      "public_url": null
-    },
-    {
-      "repository": "ProstoStone/prostostone.github.io",
-      "branch": "main",
-      "path": "llms.txt",
-      "sha": "4b72ea32afcea7f0596782f82f3a27dee4db7ac3",
-      "size": 7801,
-      "github_url": "https://github.com/ProstoStone/prostostone.github.io/blob/main/llms.txt",
-      "public_url": null
-    },
-    {
-      "repository": "ProstoStone/prostostone.github.io",
-      "branch": "main",
-      "path": "projects/catalog.json",
-      "sha": "bc4a8421dfdc057d2e2fb0a31e52d17eb45b2c7d",
-      "size": 13231,
-      "github_url": "https://github.com/ProstoStone/prostostone.github.io/blob/main/projects/catalog.json",
-      "public_url": null
-    },
-    {
-      "repository": "ProstoStone/prostostone.github.io",
-      "branch": "main",
-      "path": "sitemap-root.xml",
-      "sha": "e73a22414b5089a35e614215f818216312dadc20",
-      "size": 469,
-      "github_url": "https://github.com/ProstoStone/prostostone.github.io/blob/main/sitemap-root.xml",
+      "path": "scripts/test_check_ecosystem.py",
+      "sha": "7ded0a6485d27227ea0083c484f0715d2fae597b",
+      "size": 11503,
+      "github_url": "https://github.com/ProstoStone/prostostone.github.io/blob/main/scripts/test_check_ecosystem.py",
       "public_url": null
     },
     {
       "repository": "ProstoStone/workspace",
       "branch": "main",
-      "path": "docs/registry-architecture.md",
-      "sha": "774cd416a4efe78c2e68482f2b07ea8fa8d5f392",
-      "size": 14666,
-      "github_url": "https://github.com/ProstoStone/workspace/blob/main/docs/registry-architecture.md",
+      "path": "docs/en/start.md",
+      "sha": "459f8f67408a734d307ce596ec3fcf5665e74726",
+      "size": 5929,
+      "github_url": "https://github.com/ProstoStone/workspace/blob/main/docs/en/start.md",
       "public_url": null
     },
     {
       "repository": "ProstoStone/workspace",
       "branch": "main",
-      "path": "scripts/dependencies.py",
-      "sha": "d9422f236fe86af3bc9e3b6c566455cfccd01f8c",
-      "size": 9093,
-      "github_url": "https://github.com/ProstoStone/workspace/blob/main/scripts/dependencies.py",
-      "public_url": null
-    },
-    {
-      "repository": "ProstoStone/workspace",
-      "branch": "main",
-      "path": "tests/test_dependencies.py",
-      "sha": "67b6950d968734c57a58bfd22687d760de7d2adc",
-      "size": 10958,
-      "github_url": "https://github.com/ProstoStone/workspace/blob/main/tests/test_dependencies.py",
+      "path": "docs/ru/start.md",
+      "sha": "a1545b749936f3188e3879107432d58e51dd6869",
+      "size": 11481,
+      "github_url": "https://github.com/ProstoStone/workspace/blob/main/docs/ru/start.md",
       "public_url": null
     }
   ]
