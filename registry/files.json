@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "scanned_at": "2026-12-28T11:42:09.857815+00:00",
+  "scanned_at": "2026-12-28T12:43:11.733126+00:00",
   "projects": [
     {
       "repository": "ProstoStone/Justresearch",
@@ -3175,10 +3175,136 @@
     {
       "repository": "ProstoStone/objections",
       "branch": "main",
+      "path": ".nojekyll",
+      "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "size": 1,
+      "github_url": "https://github.com/ProstoStone/objections/blob/main/.nojekyll",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/objections",
+      "branch": "main",
       "path": "README.md",
       "sha": "9b21023c6f8a6fafad4e53415d6b1338a96634bf",
       "size": 12,
       "github_url": "https://github.com/ProstoStone/objections/blob/main/README.md",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/objections",
+      "branch": "main",
+      "path": "catalog.css",
+      "sha": "05151281a7c7c6181cd7aa4706a15e9262ab210f",
+      "size": 158690,
+      "github_url": "https://github.com/ProstoStone/objections/blob/main/catalog.css",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/objections",
+      "branch": "main",
+      "path": "catalog.js",
+      "sha": "f6d12ee1811845399820653c8ae6a601cc279ea7",
+      "size": 21182,
+      "github_url": "https://github.com/ProstoStone/objections/blob/main/catalog.js",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/objections",
+      "branch": "main",
+      "path": "cormorant-garamond700.woff",
+      "sha": "2ec483d8dfdf053bafea6e4b832747396d688f8b",
+      "size": 41356,
+      "github_url": "https://github.com/ProstoStone/objections/blob/main/cormorant-garamond700.woff",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/objections",
+      "branch": "main",
+      "path": "en/index.html",
+      "sha": "2d681a98aedbe66f0bcb4590ddf790b29e580fe0",
+      "size": 3065848,
+      "github_url": "https://github.com/ProstoStone/objections/blob/main/en/index.html",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/objections",
+      "branch": "main",
+      "path": "fonts-license.txt",
+      "sha": "4a67b212093a6c45cf97b080a40782de0a9b7abe",
+      "size": 13191,
+      "github_url": "https://github.com/ProstoStone/objections/blob/main/fonts-license.txt",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/objections",
+      "branch": "main",
+      "path": "icon.svg",
+      "sha": "87c7d640765e5933e23a834cd5a333ab672b44db",
+      "size": 543,
+      "github_url": "https://github.com/ProstoStone/objections/blob/main/icon.svg",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/objections",
+      "branch": "main",
+      "path": "index.html",
+      "sha": "841919f4f5b2fafa499022f6b6031d057fc654bf",
+      "size": 4677528,
+      "github_url": "https://github.com/ProstoStone/objections/blob/main/index.html",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/objections",
+      "branch": "main",
+      "path": "inter400.woff",
+      "sha": "9df6e6891d24594f01283d86f5147723998cd144",
+      "size": 34244,
+      "github_url": "https://github.com/ProstoStone/objections/blob/main/inter400.woff",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/objections",
+      "branch": "main",
+      "path": "inter700.woff",
+      "sha": "35973ce15a7cae117caad75d2b4972a730ed2ee6",
+      "size": 35256,
+      "github_url": "https://github.com/ProstoStone/objections/blob/main/inter700.woff",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/objections",
+      "branch": "main",
+      "path": "lora400.woff",
+      "sha": "5d9ff2749d8203a81deb5a379f77756fce04e3bb",
+      "size": 41188,
+      "github_url": "https://github.com/ProstoStone/objections/blob/main/lora400.woff",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/objections",
+      "branch": "main",
+      "path": "lora400_Italic.woff",
+      "sha": "4cef12edfe563ea5f336a2660ceb37b3349c4273",
+      "size": 44924,
+      "github_url": "https://github.com/ProstoStone/objections/blob/main/lora400_Italic.woff",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/objections",
+      "branch": "main",
+      "path": "lora700.woff",
+      "sha": "8247f78cdcabf0666ade040ea87c20f91b5767a4",
+      "size": 41932,
+      "github_url": "https://github.com/ProstoStone/objections/blob/main/lora700.woff",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/objections",
+      "branch": "main",
+      "path": "sitemap.xml",
+      "sha": "b16cde1c2fc3f0b3fc7ed483177e2c9602bc65da",
+      "size": 245,
+      "github_url": "https://github.com/ProstoStone/objections/blob/main/sitemap.xml",
       "public_url": null
     },
     {
@@ -3230,8 +3356,8 @@
       "repository": "ProstoStone/prostostone.github.io",
       "branch": "main",
       "path": "ai_guide_en.txt",
-      "sha": "b84e481f7d15e5ce351662910c5137c52374e8e7",
-      "size": 8740,
+      "sha": "4c2ef3757ca52cc2b7e5b55a1b1c16f5f5afaac8",
+      "size": 8911,
       "github_url": "https://github.com/ProstoStone/prostostone.github.io/blob/main/ai_guide_en.txt",
       "public_url": null
     },
@@ -3239,8 +3365,8 @@
       "repository": "ProstoStone/prostostone.github.io",
       "branch": "main",
       "path": "ai_guide_ru.txt",
-      "sha": "3fe204cda4811339ad7606001e9a2d97f6f5b6e9",
-      "size": 12686,
+      "sha": "55095df1cba2a9be7a91f4f84a07c24f480ec0d4",
+      "size": 12895,
       "github_url": "https://github.com/ProstoStone/prostostone.github.io/blob/main/ai_guide_ru.txt",
       "public_url": null
     },
@@ -3311,8 +3437,8 @@
       "repository": "ProstoStone/prostostone.github.io",
       "branch": "main",
       "path": "llms.txt",
-      "sha": "22e0ccc147dd7f94fd76f111ad7f5f8a0399b923",
-      "size": 7258,
+      "sha": "1cf7e060a2bb474aa7318513c6f16a124352db65",
+      "size": 7424,
       "github_url": "https://github.com/ProstoStone/prostostone.github.io/blob/main/llms.txt",
       "public_url": null
     },
@@ -3563,8 +3689,8 @@
       "repository": "ProstoStone/prostostone.github.io",
       "branch": "main",
       "path": "projects/catalog.json",
-      "sha": "9aad037ab3bfcb1cd0c3d9d1d0371cc72fa46b91",
-      "size": 11263,
+      "sha": "0bac28f971100d2bbfd518af6f8bec94bb57d71c",
+      "size": 12180,
       "github_url": "https://github.com/ProstoStone/prostostone.github.io/blob/main/projects/catalog.json",
       "public_url": null
     },
@@ -3626,8 +3752,8 @@
       "repository": "ProstoStone/prostostone.github.io",
       "branch": "main",
       "path": "sitemap.xml",
-      "sha": "c541649b6fb0f92e52d04d82149bf4d5a48e0c0f",
-      "size": 767,
+      "sha": "2b40ae320c792a852e82cda8687037a78818d168",
+      "size": 860,
       "github_url": "https://github.com/ProstoStone/prostostone.github.io/blob/main/sitemap.xml",
       "public_url": null
     },
@@ -3689,8 +3815,8 @@
       "repository": "ProstoStone/search",
       "branch": "main",
       "path": "data/en.json",
-      "sha": "4b2bb927173761a639b20ead98abc58f15f0067d",
-      "size": 343781,
+      "sha": "1f0c82e0977d82e6ab4895edb46ddecd57c25510",
+      "size": 343853,
       "github_url": "https://github.com/ProstoStone/search/blob/main/data/en.json",
       "public_url": null
     },
@@ -3707,8 +3833,8 @@
       "repository": "ProstoStone/search",
       "branch": "main",
       "path": "data/notes.json",
-      "sha": "542f66c6c177825d3c37972953dacccffc8ec0d8",
-      "size": 81386,
+      "sha": "379aa60cf90a6faed6a4b474008896a2fc79db3e",
+      "size": 81621,
       "github_url": "https://github.com/ProstoStone/search/blob/main/data/notes.json",
       "public_url": null
     },
@@ -3725,8 +3851,8 @@
       "repository": "ProstoStone/search",
       "branch": "main",
       "path": "data/ru.json",
-      "sha": "6bdafa767ff6be8ce7bec3a89b74db19f0d07e87",
-      "size": 582509,
+      "sha": "a48c78df76db8f2b62976e0b1bbbf78f47f2f223",
+      "size": 582644,
       "github_url": "https://github.com/ProstoStone/search/blob/main/data/ru.json",
       "public_url": null
     },
@@ -3842,8 +3968,8 @@
       "repository": "ProstoStone/search",
       "branch": "main",
       "path": "questions-en.html",
-      "sha": "a09eb10d70d76f36a52318567c9f628753150348",
-      "size": 83531,
+      "sha": "abe9b209c4e8ef11ec66bd78ca84834cbe6595bc",
+      "size": 83605,
       "github_url": "https://github.com/ProstoStone/search/blob/main/questions-en.html",
       "public_url": null
     },
@@ -3851,8 +3977,8 @@
       "repository": "ProstoStone/search",
       "branch": "main",
       "path": "questions-ru.html",
-      "sha": "f6d2772faab9e2e001eedf2d30d5889a72a8927e",
-      "size": 127321,
+      "sha": "d9196ced381b9b62239e49d51003f1c7f861e523",
+      "size": 127458,
       "github_url": "https://github.com/ProstoStone/search/blob/main/questions-ru.html",
       "public_url": null
     },
@@ -3950,8 +4076,8 @@
       "repository": "ProstoStone/search",
       "branch": "main",
       "path": "tests/search.test.mjs",
-      "sha": "ce90a5d7590bd7d93f83d5685ef02fb3c0ddc4b8",
-      "size": 24249,
+      "sha": "8e62fee97933bd64588822269433b1632c9a2fb2",
+      "size": 24788,
       "github_url": "https://github.com/ProstoStone/search/blob/main/tests/search.test.mjs",
       "public_url": null
     },
@@ -5588,8 +5714,8 @@
       "repository": "ProstoStone/workspace",
       "branch": "main",
       "path": ".github/workflows/inventory.yml",
-      "sha": "1dc421bb4853db03ea3bc72cfd0dcc579fd88c85",
-      "size": 2016,
+      "sha": "8049bcc48839b940d493c1def42d4c81194631da",
+      "size": 1983,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/.github/workflows/inventory.yml",
       "public_url": null
     },
@@ -5633,8 +5759,8 @@
       "repository": "ProstoStone/workspace",
       "branch": "main",
       "path": "docs/en/architecture.md",
-      "sha": "9995e71f1927c46ccd330251046885463ccd8583",
-      "size": 3901,
+      "sha": "cb600857d8c99e0a5d5ec50887fc740bc54ffa41",
+      "size": 3981,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/docs/en/architecture.md",
       "public_url": null
     },
@@ -5696,8 +5822,8 @@
       "repository": "ProstoStone/workspace",
       "branch": "main",
       "path": "docs/registry-architecture.md",
-      "sha": "69fb56417d4c8ca2a6ab9b30eae261731202e1ee",
-      "size": 12831,
+      "sha": "328ad3d2788bcf9af78a7067b9bdf336ccaca191",
+      "size": 13022,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/docs/registry-architecture.md",
       "public_url": null
     },
@@ -5714,8 +5840,8 @@
       "repository": "ProstoStone/workspace",
       "branch": "main",
       "path": "docs/ru/architecture.md",
-      "sha": "a7ad578c20fa13b2d63f328ba76c14fb737dae70",
-      "size": 4842,
+      "sha": "04d5a313590ceb9e20770a82749d135264a074f6",
+      "size": 4909,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/docs/ru/architecture.md",
       "public_url": null
     },
@@ -5804,8 +5930,8 @@
       "repository": "ProstoStone/workspace",
       "branch": "main",
       "path": "llms.txt",
-      "sha": "c9d4566623c4c7b2c359fa5480234a8adcda5b84",
-      "size": 1616,
+      "sha": "faa743c77bebaca36dd6a49b1eb3b520bb1acd0d",
+      "size": 1710,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/llms.txt",
       "public_url": null
     },
@@ -5822,8 +5948,8 @@
       "repository": "ProstoStone/workspace",
       "branch": "main",
       "path": "registry/repositories.json",
-      "sha": "93ccda14e1b1093e2aca7095dec0e74c37f90294",
-      "size": 2413,
+      "sha": "e5524414e33d60404262a844d3ce694306660228",
+      "size": 2448,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/registry/repositories.json",
       "public_url": null
     },
@@ -5849,8 +5975,8 @@
       "repository": "ProstoStone/workspace",
       "branch": "main",
       "path": "scripts/dependencies.py",
-      "sha": "65ea84fb95f5977733f26d4b2708184d9dcdb405",
-      "size": 3942,
+      "sha": "c43dec1b00d2c2444d635ee96eced740b068a942",
+      "size": 5024,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/scripts/dependencies.py",
       "public_url": null
     },
@@ -5897,6 +6023,15 @@
       "sha": "1c8e3e1f67f992afd919e096c6e9b7e49a254381",
       "size": 1809,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/tests/architecture-links.test.mjs",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/workspace",
+      "branch": "main",
+      "path": "tests/test_dependencies.py",
+      "sha": "5760fcab58a5b565a3a2d13e43c342f0a5f18c86",
+      "size": 2216,
+      "github_url": "https://github.com/ProstoStone/workspace/blob/main/tests/test_dependencies.py",
       "public_url": null
     },
     {

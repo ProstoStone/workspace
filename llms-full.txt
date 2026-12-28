@@ -121,7 +121,7 @@ llms: {"ru":"https://prostostone.github.io/search/llms.txt","en":"https://prosto
 Связи: monophenomenalism, model, working-map, phenomenon, second-reading, ordinary-life
 
 ## Репозитории и общие компоненты
-Карта смыслов находится в корневом репозитории, не в отдельном map. Главный сайт публикует projects/catalog.json, portal-return.js, portal-search.css и portal-search.mjs. Официальная библиотека подключает общие скрипты портала. Search использует app.mjs и search.css, публикует questions-ru.html и questions-en.html. Mapobjections использует catalog.js, map.js и style.css. Justresearch использует app.js и style.css. Second-reading использует journal.css; в текущем index.html есть выпуск 51. Objections: отдельный репозиторий существует, содержимое и публикация пока не проверены. Yavlenie: корневой index.html не получен; внутреннее устройство требует аудита. Workspace читает Markdown и JSON напрямую.
+Карта смыслов находится в корневом репозитории, не в отдельном map. Главный сайт публикует projects/catalog.json, portal-return.js, portal-search.css и portal-search.mjs. Официальная библиотека подключает общие скрипты портала. Search использует app.mjs и search.css, публикует questions-ru.html и questions-en.html. Mapobjections использует catalog.js, map.js и style.css. Justresearch использует app.js и style.css. Second-reading использует journal.css; в текущем index.html есть выпуск 51. Objections публикует полный Каталог критики на русском и английском языках: https://prostostone.github.io/objections/ и https://prostostone.github.io/objections/en/. Yavlenie: корневой index.html не получен; внутреннее устройство требует аудита. Workspace читает Markdown и JSON напрямую.
 
 ---
 
@@ -375,7 +375,7 @@ llms: {"ru":"https://prostostone.github.io/search/llms.txt","en":"https://prosto
 Related: monophenomenalism, model, working-map, phenomenon, second-reading, ordinary-life
 
 ## Repositories and shared components
-The semantic map resides in the root repository, not a separate map repository. The root publishes projects/catalog.json, portal-return.js, portal-search.css and portal-search.mjs. The primary library imports shared portal scripts. Search uses app.mjs and search.css and publishes questions-ru.html and questions-en.html. Mapobjections uses catalog.js, map.js and style.css. Justresearch uses app.js and style.css. Second-reading uses journal.css; its current index.html includes issue 51. Objections exists as a separate repository; contents and deployment remain unverified. Yavlenie root index.html could not be retrieved; internals require audit. Workspace reads Markdown and JSON directly.
+The semantic map resides in the root repository, not a separate map repository. The root publishes projects/catalog.json, portal-return.js, portal-search.css and portal-search.mjs. The primary library imports shared portal scripts. Search uses app.mjs and search.css and publishes questions-ru.html and questions-en.html. Mapobjections uses catalog.js, map.js and style.css. Justresearch uses app.js and style.css. Second-reading uses journal.css; its current index.html includes issue 51. Objections publishes the full Catalog of Criticism in Russian and English: https://prostostone.github.io/objections/ and https://prostostone.github.io/objections/en/. Yavlenie root index.html could not be retrieved; internals require audit. Workspace reads Markdown and JSON directly.
 
 ---
 
@@ -696,9 +696,9 @@ EN: Phenomenon reading editions are built from source files; their output paths 
 
 ## Связи файлов / File connections
 
-В реестре включите «Только файлы со связями» и найдите файл. Для точечной проверки из корня ВС выполните `node registry-ui.js ProstoStone/yavlenie/build.py`. Результат включает известные страницы сборки, варианты работы или языковую пару по данным works.json и materials.json. Сканер сохраняет статические ссылки HTML, CSS и JS в registry/dependencies.json. Для проверки обратных ссылок используйте, например, ProstoStone/search/data/ru.json. Динамические адреса и генерируемые страницы могут отсутствовать.
+В реестре включите «Только файлы со связями» и найдите файл. Для точечной проверки из корня ВС выполните `node registry-ui.js ProstoStone/yavlenie/build.py`. Результат включает известные страницы сборки, варианты работы или языковую пару по данным works.json и materials.json. Сканер сохраняет статические ссылки HTML, CSS и JS, а также явные адреса из поисковых JSON (основной индекс, extra и supplement) в registry/dependencies.json. Для проверки обратных ссылок используйте, например, ProstoStone/search/data/ru.json. Динамические адреса и генерируемые страницы могут отсутствовать.
 
-In File inventory, enable “Only files with connections” and search for a file. From the workspace repository root, run `node registry-ui.js ProstoStone/yavlenie/build.py` to query a single path. Results cover build outputs, editions or language pairs recorded in works.json and materials.json. The scanner caches static HTML, CSS and JS references in registry/dependencies.json. Try ProstoStone/search/data/ru.json for incoming references. Dynamic URLs and generated pages may be absent.
+In File inventory, enable “Only files with connections” and search for a file. From the workspace repository root, run `node registry-ui.js ProstoStone/yavlenie/build.py` to query a single path. Results cover build outputs, editions or language pairs recorded in works.json and materials.json. The scanner caches static HTML, CSS and JS references and explicit search JSON URLs (primary indexes, extra and supplement) in registry/dependencies.json. Try ProstoStone/search/data/ru.json for incoming references. Dynamic URLs and generated pages may be absent.
 
 ---
 
