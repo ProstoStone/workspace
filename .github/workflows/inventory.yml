@@ -36,6 +36,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: python scripts/inventory.py
+      - name: Catalog material pairs
+        run: python scripts/materials.py
       - name: Test generated representations
         run: python -m unittest discover -s tests -p 'test_reconcile.py'
       - name: Reconcile work representations
@@ -44,7 +46,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add llms-full.txt registry/files.json registry/inventory-changes.json registry/work-update-plans.json
+          git add registry/materials.json llms-full.txt registry/files.json registry/inventory-changes.json registry/work-update-plans.json
           if ! git diff --cached --quiet; then
             git commit -m "Refresh ecosystem file inventory"
             for attempt in 1 2 3; do
