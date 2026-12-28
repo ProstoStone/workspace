@@ -41,6 +41,30 @@ Before editing, consultation of docs/ru/start.md or docs/en/start.md and registr
 ## Реестры / Registries
 Перед изменением файлов необходимо ознакомиться с docs/registry-policy.md и docs/registry-architecture.md. / Before changing files, consultation is required of docs/registry-policy.md and docs/registry-architecture.md. When available, registry/work-update-plans.json serves as the planning source, subject to freshness and coverage checks.
 
+## Принципы развития ВС / Workspace development principles
+
+- Человеку — понятный интерфейс без визуального шума.
+- ИИ — точечный доступ к необходимой информации без избыточного контекста.
+- Системе — простая архитектура с минимумом зависимостей и вычислений.
+- Данным — единый источник с минимумом дублирования.
+- Документации — практическая ценность каждого раздела.
+
+Новые материалы, инструкции и функции оправданы конкретной пользой. Предпочтение отдаётся уточнению и упрощению существующих решений, а не накоплению новых сущностей. Избыточные и устаревшие сведения подлежат устранению без потери необходимого содержания.
+
+- People: clear interfaces without visual noise.
+- AI: targeted access to necessary information without excessive context.
+- Systems: simple architecture with minimal dependencies and computation.
+- Data: a single source of truth with minimal duplication.
+- Documentation: practical value in every section.
+
+New materials, instructions and features require a concrete benefit. Refinement and simplification of existing solutions take precedence over adding new entities. Redundant and outdated information is removed without losing necessary content.
+
+## Параллельная работа / Concurrent contributions
+
+Перед изменением проверяется актуальная версия целевого файла. Изменения других участников сохраняются; при конфликте требуется сверка, а не принудительная перезапись. Новые документы и структуры данных создаются только при отсутствии подходящего существующего источника. Для локальной задачи достаточно профильного раздела и необходимых реестров; чтение всего llms-full.txt не обязательно.
+
+The current target file is checked before editing. Concurrent contributions are preserved; conflicts require reconciliation rather than forced overwrites. New documents and data structures are justified only when no suitable existing source exists. Targeted tasks require only the relevant guide and registries; reading all of llms-full.txt is optional.
+
 
 ---
 
