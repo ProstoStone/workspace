@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "inventory_scanned_at": "2026-12-28T12:43:57.939044+00:00",
+  "inventory_scanned_at": "2026-12-28T13:11:14.363257+00:00",
   "note": "Known catalog entries only; found confirms a repository path, generated_sources_found confirms listed build inputs, and reachable confirms HTTP access. None establishes version or content parity. Review references separately.",
   "works": [
     {

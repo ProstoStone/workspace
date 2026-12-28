@@ -3968,7 +3968,7 @@
   ]
  },
  "/en/index.html": {
-  "sha": "f4e2feac74165c840e348834a80897fcf7a55cec",
+  "sha": "85e21dc4f928bc98cbeb0b67ce750cdef91d35ab",
   "refs": [
    "/Justresearch/en/index.html",
    "/Justresearch/index.html",
@@ -3986,6 +3986,8 @@
    "/map/en.html",
    "/map/index.html",
    "/mapobjections/index.html",
+   "/objections/en/index.html",
+   "/objections/index.html",
    "/portal-return.js",
    "/portal-search.css",
    "/portal-search.mjs",
@@ -4006,7 +4008,7 @@
   "refs": []
  },
  "/index.html": {
-  "sha": "da2e3acf029825b292c8a4d8839a1155836001bf",
+  "sha": "ccd7f2a55aa926881aa9dc512cbe0f2f2d04da92",
   "refs": [
    "/Justresearch/en/index.html",
    "/Justresearch/index.html",
@@ -4024,6 +4026,8 @@
    "/map/en.html",
    "/map/index.html",
    "/mapobjections/index.html",
+   "/objections/en/index.html",
+   "/objections/index.html",
    "/portal-return.js",
    "/portal-search.css",
    "/portal-search.mjs",
@@ -4234,7 +4238,7 @@
   ]
  },
  "/objections/catalog.css": {
-  "sha": "05151281a7c7c6181cd7aa4706a15e9262ab210f",
+  "sha": "47c36bc82dd7f04dd3860679b02c45eb815c2399",
   "refs": [
    "/objections/cormorant-garamond700.woff",
    "/objections/inter400.woff",
@@ -4245,7 +4249,7 @@
   ]
  },
  "/objections/catalog.js": {
-  "sha": "f6d12ee1811845399820653c8ae6a601cc279ea7",
+  "sha": "730d27139cbd5d1a4c6190ade44abe8367f4f9ed",
   "refs": []
  },
  "/objections/en/index.html": {
@@ -12098,7 +12102,7 @@
   "refs": []
  },
  "/workspace/index.html": {
-  "sha": "7b5caf0c37e7d5c4e60dc682667aafd47667630b",
+  "sha": "7411e1c12afe42b7cf533aa5fe41c539734cdd58",
   "refs": [
    "/workspace/favicon.svg",
    "/workspace/registry-ui.js"

@@ -1,51 +1,60 @@
 {
-  "scanned_at": "2026-12-28T12:43:57.939044+00:00",
+  "scanned_at": "2026-12-28T13:11:14.363257+00:00",
   "added": [],
   "removed": [],
   "modified": [
     {
-      "repository": "ProstoStone/workspace",
+      "repository": "ProstoStone/objections",
       "branch": "main",
-      "path": "AGENTS.md",
-      "sha": "3757bd5fd2527f4af5841eb77c4a6df6d006873f",
-      "size": 9177,
-      "github_url": "https://github.com/ProstoStone/workspace/blob/main/AGENTS.md",
+      "path": "catalog.css",
+      "sha": "47c36bc82dd7f04dd3860679b02c45eb815c2399",
+      "size": 162797,
+      "github_url": "https://github.com/ProstoStone/objections/blob/main/catalog.css",
       "public_url": null
     },
     {
-      "repository": "ProstoStone/workspace",
+      "repository": "ProstoStone/objections",
       "branch": "main",
-      "path": "docs/registry-architecture.md",
-      "sha": "f4bbf536de3dd9a32b43386a31f41cbd39571a49",
-      "size": 13371,
-      "github_url": "https://github.com/ProstoStone/workspace/blob/main/docs/registry-architecture.md",
+      "path": "catalog.js",
+      "sha": "730d27139cbd5d1a4c6190ade44abe8367f4f9ed",
+      "size": 23127,
+      "github_url": "https://github.com/ProstoStone/objections/blob/main/catalog.js",
       "public_url": null
     },
     {
-      "repository": "ProstoStone/workspace",
+      "repository": "ProstoStone/prostostone.github.io",
       "branch": "main",
-      "path": "docs/registry-policy.md",
-      "sha": "6c2e1c2115dcdbda0a4f3a22634340da4a346b36",
-      "size": 5043,
-      "github_url": "https://github.com/ProstoStone/workspace/blob/main/docs/registry-policy.md",
+      "path": "en/index.html",
+      "sha": "85e21dc4f928bc98cbeb0b67ce750cdef91d35ab",
+      "size": 52637,
+      "github_url": "https://github.com/ProstoStone/prostostone.github.io/blob/main/en/index.html",
       "public_url": null
     },
     {
-      "repository": "ProstoStone/workspace",
+      "repository": "ProstoStone/prostostone.github.io",
       "branch": "main",
-      "path": "docs/translation.md",
-      "sha": "f598db7794e47aba5dc35bc1ea5f8baeeb7f0dcc",
-      "size": 8204,
-      "github_url": "https://github.com/ProstoStone/workspace/blob/main/docs/translation.md",
+      "path": "index.html",
+      "sha": "ccd7f2a55aa926881aa9dc512cbe0f2f2d04da92",
+      "size": 52822,
+      "github_url": "https://github.com/ProstoStone/prostostone.github.io/blob/main/index.html",
       "public_url": null
     },
     {
       "repository": "ProstoStone/workspace",
       "branch": "main",
       "path": "index.html",
-      "sha": "7b5caf0c37e7d5c4e60dc682667aafd47667630b",
-      "size": 11092,
+      "sha": "7411e1c12afe42b7cf533aa5fe41c539734cdd58",
+      "size": 14912,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/index.html",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/workspace",
+      "branch": "main",
+      "path": "tests/architecture-links.test.mjs",
+      "sha": "a5e56bdf55de5f59783098ae946ad9c2d0165503",
+      "size": 1960,
+      "github_url": "https://github.com/ProstoStone/workspace/blob/main/tests/architecture-links.test.mjs",
       "public_url": null
     }
   ]
