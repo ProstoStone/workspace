@@ -1,32 +1,59 @@
 {
-  "scanned_at": "2026-12-28T11:10:41.710364+00:00",
+  "scanned_at": "2026-12-28T11:21:22.342260+00:00",
   "added": [],
   "removed": [],
   "modified": [
     {
-      "repository": "ProstoStone/workspace",
+      "repository": "ProstoStone/search",
       "branch": "main",
-      "path": ".github/workflows/inventory.yml",
-      "sha": "749d2c87271869e76cd217348fc86b8575eb7622",
-      "size": 1770,
-      "github_url": "https://github.com/ProstoStone/workspace/blob/main/.github/workflows/inventory.yml",
+      "path": "data/en.json",
+      "sha": "4b2bb927173761a639b20ead98abc58f15f0067d",
+      "size": 343781,
+      "github_url": "https://github.com/ProstoStone/search/blob/main/data/en.json",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/search",
+      "branch": "main",
+      "path": "data/extra.json",
+      "sha": "e624b33d4d635bb17754d6ca7cc065837b3f9aaa",
+      "size": 67717,
+      "github_url": "https://github.com/ProstoStone/search/blob/main/data/extra.json",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/search",
+      "branch": "main",
+      "path": "data/ru.json",
+      "sha": "6bdafa767ff6be8ce7bec3a89b74db19f0d07e87",
+      "size": 582509,
+      "github_url": "https://github.com/ProstoStone/search/blob/main/data/ru.json",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/search",
+      "branch": "main",
+      "path": "tests/search.test.mjs",
+      "sha": "ce90a5d7590bd7d93f83d5685ef02fb3c0ddc4b8",
+      "size": 24249,
+      "github_url": "https://github.com/ProstoStone/search/blob/main/tests/search.test.mjs",
       "public_url": null
     },
     {
       "repository": "ProstoStone/workspace",
       "branch": "main",
-      "path": "index.html",
-      "sha": "acbb6a4febeb7fd0e6ffa9af10dcc804eac1e6c2",
-      "size": 10070,
-      "github_url": "https://github.com/ProstoStone/workspace/blob/main/index.html",
+      "path": "docs/registry-architecture.md",
+      "sha": "6f38aeaca4bc3abea46b016cf5f8eff5e2f73183",
+      "size": 12418,
+      "github_url": "https://github.com/ProstoStone/workspace/blob/main/docs/registry-architecture.md",
       "public_url": null
     },
     {
       "repository": "ProstoStone/workspace",
       "branch": "main",
       "path": "registry-ui.js",
-      "sha": "ad299bc76d87f1c67c797c07740072a4059bb0f6",
-      "size": 7141,
+      "sha": "86cea8a718622cb6b435bb9960027304b68eeec0",
+      "size": 10458,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/registry-ui.js",
       "public_url": null
     }

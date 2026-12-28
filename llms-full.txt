@@ -694,6 +694,12 @@ EN: Phenomenon reading editions are built from source files; their output paths 
 
 `scripts/materials.py` derives `registry/materials.json` from the file inventory, grouping numbered HTML files in Justresearch and second-reading and Markdown content in yavlenie by identifier and language. Generated yavlenie URLs are not inferred. Titles, semantic parity, criticism and other formats are not yet covered. The catalog is not manually edited.
 
+## Связи файлов / File connections
+
+В реестре включите «Только файлы со связями» и найдите файл. Для точечной проверки из корня ВС выполните `node registry-ui.js ProstoStone/yavlenie/build.py`. Результат включает известные страницы сборки, варианты работы или языковую пару по данным works.json и materials.json. Пустой список означает, что связь не зарегистрирована.
+
+In File inventory, enable “Only files with connections” and search for a file. From the workspace repository root, run `node registry-ui.js ProstoStone/yavlenie/build.py` to query a single path. Results cover build outputs, editions or language pairs recorded in works.json and materials.json. An empty list means no registered connection.
+
 ---
 
 Source / Источник: docs/registry-policy.md
