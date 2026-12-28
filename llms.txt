@@ -12,6 +12,7 @@
 - [File inventory](https://prostostone.github.io/workspace/registry/files.json)
 - [Work registry](https://prostostone.github.io/workspace/registry/works.json)
 - [Work update plans](https://prostostone.github.io/workspace/registry/work-update-plans.json)
+- [Material catalog (RU/EN)](https://prostostone.github.io/workspace/registry/materials.json)
 - [Consolidated documentation](https://prostostone.github.io/workspace/llms-full.txt)
 
 Individual guides and registries are preferred for targeted tasks; the consolidated document is optional. Inventory and publication statuses do not establish content or version parity.
