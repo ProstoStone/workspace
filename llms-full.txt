@@ -737,10 +737,10 @@ New library HTML renditions are registered in its corpus.json; reading TXT/PDF a
 <!-- both -->
 
 <!-- ru -->
-registry-ui.js отображает реестр файлов и планы обновления в index.html. Интерфейс поддерживает поиск по путям и названиям, фильтры по репозиториям и произведениям, порционную выдачу и прямые ссылки на JSON. При отсутствии автоматического снимка планы показывают works.json с отметкой непроверенности. Workflow запускается также при изменении исходных реестров и скриптов. Публичный API сканирования не использует токен репозитория; действуют ограничения анонимных запросов GitHub.
+registry-ui.js отображает реестр файлов и планы обновления в index.html. Интерфейс поддерживает поиск по путям и названиям, фильтры по репозиториям и произведениям, порционную выдачу и прямые ссылки на JSON. При отсутствии автоматического снимка планы показывают works.json с отметкой непроверенности. Workflow запускается также при изменении исходных реестров и скриптов. Публичный API сканирования не использует токен репозитория; действуют ограничения анонимных запросов GitHub. Дерево запрашивается сразу по основной ветке; при исчерпании лимита короткая пауза учитывает время сброса, иначе снимок сохраняется до следующего запуска.
 
 <!-- en -->
-registry-ui.js renders file inventory and update plans in index.html. The interface supports path and title search, repository and work filters, incremental results and direct JSON links. Without an automated snapshot, plans display works.json as unverified. The workflow also runs when source registries or scripts change. Public API scanning uses unauthenticated requests and is subject to GitHub rate limits.
+registry-ui.js renders file inventory and update plans in index.html. The interface supports path and title search, repository and work filters, incremental results and direct JSON links. Without an automated snapshot, plans display works.json as unverified. The workflow also runs when source registries or scripts change. Public API scanning uses unauthenticated requests and is subject to GitHub rate limits. Trees are fetched directly by default branch; when limited, a short wait respects the reset time, otherwise the previous snapshot is retained until the next run.
 
 
 <!-- ru -->

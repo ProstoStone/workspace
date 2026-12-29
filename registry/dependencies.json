@@ -4035,7 +4035,7 @@
   ]
  },
  "/en/index.html": {
-  "sha": "607bfdfc84257c75029e02ce95b8a3570837a89f",
+  "sha": "6b8facf96dab134fe1f7b0df8a45eb70da99e5c4",
   "refs": [
    "/Justresearch/en/index.html",
    "/Justresearch/index.html",
@@ -4077,7 +4077,7 @@
   "refs": []
  },
  "/index.html": {
-  "sha": "2595ad1b4e187d085c83d7b0955af3b76df8526a",
+  "sha": "8e16d5767c0851420cb5208c556a418643311b42",
   "refs": [
    "/Justresearch/en/index.html",
    "/Justresearch/index.html",
@@ -4115,7 +4115,7 @@
   ]
  },
  "/map/en.html": {
-  "sha": "7bd0911fd1194525f54c2f27c8642b8b165379d7",
+  "sha": "1fad8018743a675e80a27bf3f70b8f0e867344bd",
   "refs": [
    "/Justresearch/en/index.html",
    "/Justresearch/index.html",
@@ -4153,7 +4153,7 @@
   "refs": []
  },
  "/map/index.html": {
-  "sha": "ead02ecaabf69aa63159adb8f0321f79152895fc",
+  "sha": "d30e9d21ecb1370e3701c21fc082927b8360aedf",
   "refs": [
    "/Justresearch/en/index.html",
    "/Justresearch/index.html",
@@ -4187,7 +4187,7 @@
   ]
  },
  "/map/map-data-en.json": {
-  "sha": "ecb1059d0ed988f57b08014bfcfa7495901b87f7",
+  "sha": "1e6b8f6e099524451a2eee54b8fef218862b8308",
   "refs": [
    "/Monophenomenalism/model-1.html",
    "/Monophenomenalism/model-2.html",
@@ -4249,7 +4249,7 @@
   "parser_version": 1
  },
  "/map/map-data.json": {
-  "sha": "bed25876b6926676cf1b08079b65576f3e880321",
+  "sha": "49cea231359d3fc54b1aa81c10dd3705c310bce1",
   "refs": [
    "/Monophenomenalism/model-1.html",
    "/Monophenomenalism/model-2.html",
@@ -4319,7 +4319,7 @@
   "refs": []
  },
  "/map/text/en/index.html": {
-  "sha": "02c73d4f2bfc0c44072fa5d9a8340791d5884c4f",
+  "sha": "f2cb8e3db7f3b7ee8fcfc9a2a998ccdeaf1948c9",
   "refs": [
    "/Monophenomenalism/index.html",
    "/Monophenomenalism/model_en-1.html",
@@ -4362,7 +4362,7 @@
   ]
  },
  "/map/text/index.html": {
-  "sha": "cb1eb2129a1b8b6548b23f826e004c7913400dc8",
+  "sha": "18b49047e79d7f31d519470aaed50151bd0986aa",
   "refs": [
    "/Monophenomenalism/index.html",
    "/Monophenomenalism/model-1.html",
@@ -4409,7 +4409,7 @@
   "refs": []
  },
  "/mapobjections/catalog.js": {
-  "sha": "7e94c5b257495da8434f8fb2d38fcfbb1378c484",
+  "sha": "d5716301d7ea83ba9edec54fb554fb9b271ab7c3",
   "refs": [
    "/Justresearch/01.html",
    "/Justresearch/50.html",
@@ -4458,7 +4458,7 @@
   "parser_version": 1
  },
  "/mapobjections/en/index.html": {
-  "sha": "cc27839aff811a4f7574ef45315cf29de3835e2b",
+  "sha": "3276b29483c03d58ecf9647cf09cd411b4ff40f0",
   "refs": [
    "/mapobjections/assets/sky.webp",
    "/mapobjections/en/catalog.js",
@@ -4466,11 +4466,12 @@
    "/mapobjections/map.js",
    "/mapobjections/style.css",
    "/objections/en/index.html",
-   "/objections/index.html"
+   "/objections/index.html",
+   "/portal-return.js"
   ]
  },
  "/mapobjections/index.html": {
-  "sha": "b8b4e83b47a7f2b399a44202ed5c9bac35d5de3c",
+  "sha": "41629f317ff0d5fb83be135f0fbc5f1f6c1011ba",
   "refs": [
    "/mapobjections/assets/sky.webp",
    "/mapobjections/catalog.js",
@@ -4478,11 +4479,12 @@
    "/mapobjections/map.js",
    "/mapobjections/style.css",
    "/objections/en/index.html",
-   "/objections/index.html"
+   "/objections/index.html",
+   "/portal-return.js"
   ]
  },
  "/mapobjections/map.js": {
-  "sha": "c3fe4a6936a23a636307cccd8f7bc23a957f0097",
+  "sha": "36f5c8ea2997acf2b365374a8b762ad177efdfe0",
   "refs": []
  },
  "/mapobjections/style.css": {
@@ -4638,7 +4640,7 @@
   ]
  },
  "/portal-return.js": {
-  "sha": "c4e02991f50b868c936096b3aa4abcf26f416394",
+  "sha": "55ed7e2e6b9b6a7d4ca440baadcae93303923ccf",
   "refs": []
  },
  "/portal-search.css": {
@@ -4751,7 +4753,7 @@
   ]
  },
  "/search/criticism.mjs": {
-  "sha": "c130dd602350d550d7fe98bd31ce3fac4db86622",
+  "sha": "8bcceb55170fc29146237b39106a1829b5bea635",
   "refs": [
    "/search/normalize.mjs",
    "/search/supplement.mjs"
@@ -4774,7 +4776,7 @@
   "parser_version": 1
  },
  "/search/data/en.json": {
-  "sha": "bbbca625ef575303028aad4f3b8101c9babb2e2e",
+  "sha": "babc89df7a108aa25d251b01f6917338c4b5cffe",
   "refs": [
    "/Monophenomenalism/model_en-1.html",
    "/Monophenomenalism/model_en-2.html",
@@ -4807,7 +4809,7 @@
   "refs": []
  },
  "/search/data/ru.json": {
-  "sha": "bfaad674746a5f5fd5eeffc70a9050cce53d04a4",
+  "sha": "6486641d7bdf4abb2d4b22377f7e12629cd858b2",
   "refs": [
    "/Monophenomenalism/model-1.html",
    "/Monophenomenalism/model-2.html",
