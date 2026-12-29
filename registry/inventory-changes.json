@@ -1,114 +1,15 @@
 {
-  "scanned_at": "2026-12-28T23:55:51.567890+00:00",
+  "scanned_at": "2026-12-29T00:32:42.463117+00:00",
   "added": [],
   "removed": [],
   "modified": [
     {
-      "repository": "ProstoStone/mapobjections",
-      "branch": "main",
-      "path": "catalog.js",
-      "sha": "7e94c5b257495da8434f8fb2d38fcfbb1378c484",
-      "size": 408816,
-      "github_url": "https://github.com/ProstoStone/mapobjections/blob/main/catalog.js",
-      "public_url": null
-    },
-    {
-      "repository": "ProstoStone/mapobjections",
-      "branch": "main",
-      "path": "en/catalog.js",
-      "sha": "90a97cf621ff19c8b07b4ef154f92268adddbd07",
-      "size": 269439,
-      "github_url": "https://github.com/ProstoStone/mapobjections/blob/main/en/catalog.js",
-      "public_url": null
-    },
-    {
-      "repository": "ProstoStone/objections",
-      "branch": "main",
-      "path": "catalog.css",
-      "sha": "402726a4b312a264dd6313fa3bd7c86c337bbbff",
-      "size": 166765,
-      "github_url": "https://github.com/ProstoStone/objections/blob/main/catalog.css",
-      "public_url": null
-    },
-    {
-      "repository": "ProstoStone/objections",
-      "branch": "main",
-      "path": "catalog.js",
-      "sha": "22730e13201a454e8772e7586ecfebd75fb19e07",
-      "size": 23794,
-      "github_url": "https://github.com/ProstoStone/objections/blob/main/catalog.js",
-      "public_url": null
-    },
-    {
-      "repository": "ProstoStone/objections",
-      "branch": "main",
-      "path": "en/index.html",
-      "sha": "6a7776f05a7d80fd83fa3dac28a06729e9a125be",
-      "size": 3086402,
-      "github_url": "https://github.com/ProstoStone/objections/blob/main/en/index.html",
-      "public_url": null
-    },
-    {
-      "repository": "ProstoStone/objections",
-      "branch": "main",
-      "path": "index.html",
-      "sha": "d30542be113320ef60bf7d92e1141c9f44c14d0e",
-      "size": 4705997,
-      "github_url": "https://github.com/ProstoStone/objections/blob/main/index.html",
-      "public_url": null
-    },
-    {
-      "repository": "ProstoStone/search",
-      "branch": "main",
-      "path": "data/criticism-en.json",
-      "sha": "d12dce321b0a44087e934de2e8b4ff8e6cc3274d",
-      "size": 317849,
-      "github_url": "https://github.com/ProstoStone/search/blob/main/data/criticism-en.json",
-      "public_url": null
-    },
-    {
-      "repository": "ProstoStone/search",
-      "branch": "main",
-      "path": "data/criticism-ru.json",
-      "sha": "ad10380fd69501bb095231b2d4cd5afde8c63e8f",
-      "size": 523587,
-      "github_url": "https://github.com/ProstoStone/search/blob/main/data/criticism-ru.json",
-      "public_url": null
-    },
-    {
       "repository": "ProstoStone/workspace",
       "branch": "main",
-      "path": "docs/registry-architecture.md",
-      "sha": "6853640e3517c0195e114929f2d1fdfc77c054db",
-      "size": 15877,
-      "github_url": "https://github.com/ProstoStone/workspace/blob/main/docs/registry-architecture.md",
-      "public_url": null
-    },
-    {
-      "repository": "ProstoStone/workspace",
-      "branch": "main",
-      "path": "scripts/dependencies.py",
-      "sha": "2ea3c2919ef66287e4b0f938c42defeda86a7660",
-      "size": 15377,
-      "github_url": "https://github.com/ProstoStone/workspace/blob/main/scripts/dependencies.py",
-      "public_url": null
-    },
-    {
-      "repository": "ProstoStone/workspace",
-      "branch": "main",
-      "path": "tests/test_dependencies.py",
-      "sha": "8d0591183f7f323589e6274a36c32bf0694b7ce0",
-      "size": 24946,
-      "github_url": "https://github.com/ProstoStone/workspace/blob/main/tests/test_dependencies.py",
-      "public_url": null
-    },
-    {
-      "repository": "ProstoStone/yavlenie",
-      "branch": "main",
-      "path": "original_works.py",
-      "sha": "ef29585c1570629c15e5dc4054f910333dcd814f",
-      "size": 6696,
-      "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/original_works.py",
+      "path": "AGENTS.md",
+      "sha": "b872852b81fe1aed968e061f5a2d6d3e36281c25",
+      "size": 10838,
+      "github_url": "https://github.com/ProstoStone/workspace/blob/main/AGENTS.md",
       "public_url": null
     }
   ]
