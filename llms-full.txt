@@ -701,34 +701,34 @@ Source / Источник: docs/registry-architecture.md
 
 Источники и файлы:
 - registry/repositories.json — зарегистрированные проекты и их адреса.
-- registry/works.json — редактируемый смысловой реестр: идентификатор работы, язык, формат, роль, URL, путь, действие и связанные проекты. Начальные записи получены из projects/catalog.json главного сайта.
+- registry/works.json — редактируемый смысловой реестр: идентификатор работы, язык, формат, роль, URL, путь, действие и сборочные зависимости.
 - scripts/inventory.py — сканирует публичные репозитории ProstoStone, их основные ветки и деревья файлов. Новые проекты отмечает pending_review.
 - registry/files.json — генерируемый инвентарь; SHA, путь, ветка, размер, GitHub URL. Публичный URL не выводится автоматически из пути.
 - registry/inventory-changes.json — изменения относительно предыдущего успешного снимка.
-- scripts/reconcile.py — подхватывает HTML-представления из corpus.json библиотеки (проверяет SHA исходника) и сопоставляет их и ручные записи works.json с files.json.
+- scripts/reconcile.py — подхватывает HTML-представления из corpus.json библиотеки, читательские TXT/PDF из опубликованных RU/EN catalog.json «Явления» и связанные проекты из projects/catalog.json (проверяет SHA двух исходных каталогов); сопоставляет представления с files.json.
 - registry/work-update-plans.json — генерируемые планы по произведениям, включая найденные и отсутствующие пути.
 - .github/workflows/inventory.yml — ручной и ежечасный запуск сканера и сверки; публикация результатов коммитом.
 
-При обновлении «Модели явления» используется запись id model в work-update-plans.json. Проверке подлежат дата инвентаря и все значения inventory_status. found означает только существование пути, не совпадение версии. not_found требует исследования, не удаления записи. Проверке подлежат оригиналы, язык, версия и содержимое. Действия: replace для оригиналов, rebuild_or_replace для представлений, verify_and_sync для читательских копий; review_not_replace для связанных проектов. Независимые исследования не изменяются автоматически. После изменений актуализируется works.json, выполняется сверка и проверяются опубликованные страницы и содержание.
+При обновлении «Модели явления» используется запись id model в work-update-plans.json. Проверке подлежат дата инвентаря и все значения inventory_status. found означает только существование пути, не совпадение версии. not_found требует исследования, не удаления записи. Проверке подлежат оригиналы, язык, версия и содержимое. Действия: replace для оригиналов, rebuild_or_replace для представлений, verify_and_sync для читательских копий; review_not_replace для связанных проектов. Исторические ссылки и независимые исследования не переписываются автоматически. После изменений актуализируются соответствующие исходные каталоги или ручные записи works.json, выполняется сверка и проверяются опубликованные версии и содержание.
 
-Новое HTML-представление библиотеки регистрируется в её corpus.json, прочие представления — в works.json. При добавлении нового проекта его назначение подтверждается в repositories.json. Генерируемые JSON не редактируются вручную. Ручной запуск доступен на https://github.com/ProstoStone/workspace/actions через Refresh ecosystem inventory / Run workflow. При сбое проводится проверка журнала запуска; старый снимок считается устаревшим. Расписание приблизительное. Успешность выполнения и публикации определяется по журналу GitHub Actions и наличию согласованных снимков. Полнота смысловых связей и публичные URL требуют отдельной проверки.
+Новое HTML-представление библиотеки регистрируется в её corpus.json; TXT/PDF читательских копий подхватываются из двух опубликованных catalog.json «Явления». Связанные проекты определяются полем related в projects/catalog.json. Ручные представления и сборочные зависимости хранятся в works.json. При добавлении нового проекта его назначение подтверждается в repositories.json. Генерируемые JSON не редактируются вручную. Ручной запуск доступен на https://github.com/ProstoStone/workspace/actions через Refresh ecosystem inventory / Run workflow. При сбое проводится проверка журнала запуска; старый снимок считается устаревшим. Расписание приблизительное. Успешность выполнения и публикации определяется по журналу GitHub Actions и наличию согласованных снимков. Полнота смысловых связей и публичные URL требуют отдельной проверки.
 
 
 <!-- en -->
 Purpose: provide developers and AI with known files and dependencies before changing a work. This is a planning tool, not an automatic text replacement mechanism.
 
 - registry/repositories.json — registered projects.
-- registry/works.json — editable semantic registry: stable work ID, language, format, role, URL, path, action and related projects. Initially derived from the root projects/catalog.json.
+- registry/works.json — editable semantic registry: stable work ID, language, format, role, URL, path, action and build inputs.
 - scripts/inventory.py — scans public ProstoStone repositories, default branches and file trees; new projects are pending_review.
 - registry/files.json — generated inventory: SHA, path, branch, size and GitHub URL; public URLs are not inferred.
 - registry/inventory-changes.json — changes since the previous successful snapshot.
-- scripts/reconcile.py — derives HTML renditions from the library corpus.json (verifies the source SHA) and matches them and curated works.json entries against files.json.
+- scripts/reconcile.py — derives HTML renditions from library corpus.json, reading TXT/PDF addresses from the published Russian and English Yavlenie catalog.json files, and review-only projects from projects/catalog.json (verifies source SHA for both tracked catalogues). Matches representations against files.json.
 - registry/work-update-plans.json — generated plans with found and missing paths.
 - .github/workflows/inventory.yml — hourly and manual scan and reconciliation, publishing results by commit.
 
-Updates to the Model of the Phenomenon use the model entry in work-update-plans.json. Inventory date and statuses require verification. found confirms path existence only, not version parity; investigate not_found rather than deleting records. Language, version and content require verification. Actions are replace for originals, rebuild_or_replace for renditions, verify_and_sync for reading copies and review_not_replace for related projects. Independent research is not rewritten automatically. Changes require updating works.json, rerunning reconciliation and verifying published pages and content.
+Updates to the Model of the Phenomenon use the model entry in work-update-plans.json. Inventory date and statuses require verification. found confirms path existence only, not version parity; investigate not_found rather than deleting records. Language, version and content require verification. Actions are replace for originals, rebuild_or_replace for renditions, verify_and_sync for reading copies and review_not_replace for related projects. Historical citations and independent research are not rewritten automatically. Update the relevant source catalogues or curated works.json entries, rerun reconciliation and verify published editions and content.
 
-New library HTML renditions are registered in its corpus.json; other representations are registered in works.json; new project scope is confirmed in repositories.json. Generated JSON is not edited manually. Manual execution of Refresh ecosystem inventory is available at https://github.com/ProstoStone/workspace/actions. On failure, logs require inspection and old snapshots are treated as stale. Scheduling is approximate. Successful execution and publication are established by GitHub Actions logs and consistent snapshots. Semantic coverage and public URLs require separate verification.
+New library HTML renditions are registered in its corpus.json; reading TXT/PDF addresses are taken from the two published Yavlenie catalog.json files. Related projects are derived from related in projects/catalog.json. Curated representations and build inputs remain in works.json; new project scope is confirmed in repositories.json. Generated JSON is not edited manually. Manual execution of Refresh ecosystem inventory is available at https://github.com/ProstoStone/workspace/actions. On failure, logs require inspection and old snapshots are treated as stale. Scheduling is approximate. Successful execution and publication are established by GitHub Actions logs and consistent snapshots. Semantic coverage and public URLs require separate verification.
 
 <!-- ru -->
 ## Интерфейс реестров
@@ -744,16 +744,16 @@ registry-ui.js renders file inventory and update plans in index.html. The interf
 
 
 <!-- ru -->
-## Генерируемые страницы
+## Генерируемые представления
 <!-- en -->
-## Generated pages
+## Generated representations
 <!-- both -->
 
 <!-- ru -->
-Читательские HTML-версии «Явления» создаются при сборке, поэтому их пути `works/.../index.html` или `en/works/.../index.html` отсутствуют в исходной ветке. Запись `publication_kind: generated` отдельно хранит `output_path`, `source_paths` (три части соответствующего языка), `generator_paths` и публичный `url`. Сверка проверяет наличие исходных файлов и сборочных зависимостей (`generated_sources_found` / `generated_sources_incomplete`), а доступность опубликованного HTML — отдельной HTTP-проверкой (`reachable` / `not_published` / `unverified`). Доступность не подтверждает совпадение содержания или версий. Генератор и тексты не изменяются этой проверкой.
+Читательские HTML/TXT/PDF-версии «Явления» создаются при сборке, поэтому пути итоговых файлов отсутствуют в исходной ветке. TXT/PDF берутся из опубликованных каталогов по соответствующей HTML-версии и языку, без отдельного ручного списка. Запись `publication_kind: generated` отдельно хранит `output_path`, `source_paths` (три части соответствующего языка), `generator_paths` и публичный `url`. Сверка проверяет наличие исходных файлов и сборочных зависимостей (`generated_sources_found` / `generated_sources_incomplete`), а доступность опубликованного файла (HTTP и ожидаемый тип данных) — отдельной проверкой (`reachable` / `not_published` / `unverified`). Доступность не подтверждает совпадение содержания или версий. Генератор и тексты не изменяются этой проверкой.
 
 <!-- en -->
-Phenomenon reading editions are built from source files; their output paths do not exist in the source branch. A `publication_kind: generated` entry separates the output path, three language-specific source paths, generator dependencies and the public URL. Reconciliation checks source and build-input existence independently of the HTTP publication check. Reachability does not establish version or content parity. This check changes neither generators nor philosophical texts.
+Phenomenon HTML/TXT/PDF reading editions are built from source files; their output paths do not exist in the source branch. TXT/PDF addresses are matched by the corresponding HTML edition and language in published catalogues, without a separate manual list. A `publication_kind: generated` entry separates the output path, three language-specific source paths, generator dependencies and the public URL. Reconciliation checks source and build-input existence independently of the HTTP publication and expected media-type check. Reachability does not establish version or content parity. This check changes neither generators nor philosophical texts.
 
 <!-- ru -->
 ## Автоматические проверки

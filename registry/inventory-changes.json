@@ -1,15 +1,69 @@
 {
-  "scanned_at": "2026-12-29T00:32:42.463117+00:00",
+  "scanned_at": "2026-12-29T00:47:47.851146+00:00",
   "added": [],
   "removed": [],
   "modified": [
     {
+      "repository": "ProstoStone/prostostone.github.io",
+      "branch": "main",
+      "path": "projects/catalog.json",
+      "sha": "41d6d414740988c4d5e986d3ba29dc2cf73a17c9",
+      "size": 13254,
+      "github_url": "https://github.com/ProstoStone/prostostone.github.io/blob/main/projects/catalog.json",
+      "public_url": null
+    },
+    {
       "repository": "ProstoStone/workspace",
       "branch": "main",
-      "path": "AGENTS.md",
-      "sha": "b872852b81fe1aed968e061f5a2d6d3e36281c25",
-      "size": 10838,
-      "github_url": "https://github.com/ProstoStone/workspace/blob/main/AGENTS.md",
+      "path": "docs/registry-architecture.md",
+      "sha": "e8370c1d1d979b0cc22e4f314d0aa43383937e19",
+      "size": 17136,
+      "github_url": "https://github.com/ProstoStone/workspace/blob/main/docs/registry-architecture.md",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/workspace",
+      "branch": "main",
+      "path": "index.html",
+      "sha": "0f1bb6e1dc922cca07a76f5e5279e91393ebbb96",
+      "size": 20194,
+      "github_url": "https://github.com/ProstoStone/workspace/blob/main/index.html",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/workspace",
+      "branch": "main",
+      "path": "registry-ui.js",
+      "sha": "714df3b50b2fe0411de400aa1e2b092403bdf8e4",
+      "size": 12105,
+      "github_url": "https://github.com/ProstoStone/workspace/blob/main/registry-ui.js",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/workspace",
+      "branch": "main",
+      "path": "registry/works.json",
+      "sha": "4c4dcd257a206a5b3e31eb80dfb5b81b4ae07826",
+      "size": 10780,
+      "github_url": "https://github.com/ProstoStone/workspace/blob/main/registry/works.json",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/workspace",
+      "branch": "main",
+      "path": "scripts/reconcile.py",
+      "sha": "8188c092427b667b0e305a81dfaa261e4a3d64c8",
+      "size": 13511,
+      "github_url": "https://github.com/ProstoStone/workspace/blob/main/scripts/reconcile.py",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/workspace",
+      "branch": "main",
+      "path": "tests/test_reconcile.py",
+      "sha": "85b18e033407b273a63f62d1936ed361f4093ae9",
+      "size": 11774,
+      "github_url": "https://github.com/ProstoStone/workspace/blob/main/tests/test_reconcile.py",
       "public_url": null
     }
   ]

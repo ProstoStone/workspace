@@ -4652,7 +4652,7 @@
   ]
  },
  "/projects/catalog.json": {
-  "sha": "bc4a8421dfdc057d2e2fb0a31e52d17eb45b2c7d",
+  "sha": "41d6d414740988c4d5e986d3ba29dc2cf73a17c9",
   "refs": [
    "/Justresearch/en/index.html",
    "/Justresearch/en/llms.txt",
@@ -12466,7 +12466,7 @@
   "refs": []
  },
  "/workspace/index.html": {
-  "sha": "1c7c7b40eaa9debb28413189917c2b1285d56274",
+  "sha": "0f1bb6e1dc922cca07a76f5e5279e91393ebbb96",
   "refs": [
    "/index.html",
    "/portal-return.js",
@@ -12478,7 +12478,7 @@
   ]
  },
  "/workspace/registry-ui.js": {
-  "sha": "099425578f9972796447fb1d1128b4faf11664f7",
+  "sha": "714df3b50b2fe0411de400aa1e2b092403bdf8e4",
   "refs": []
  },
  "/yandex_697463d8b66fc5d5.html": {
