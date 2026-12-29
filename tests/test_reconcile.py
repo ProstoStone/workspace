@@ -2,7 +2,11 @@ import hashlib
 import io
 import json
 import unittest
-from unittest.mock import patch
+import tempfile
+from pathlib import Path
+from urllib.error import HTTPError
+from unittest.mock import patch, call
+from scripts import inventory
 from types import SimpleNamespace
 from scripts.materials import build_materials
 from scripts.reconcile import (reconcile, with_primary_html, load_primary_corpus,
@@ -259,6 +263,122 @@ class MaterialPublicationTests(unittest.TestCase):
         self.catalogues["ru"]["items"] = [{"slug": "another", "lang": "ru", "url": self.base + "another/"}]
         with self.assertRaises(ValueError):
             build_materials(self.inventory, self.catalogues)
+
+
+class InventoryTests(unittest.TestCase):
+    @staticmethod
+    def error(code, headers=None):
+        return HTTPError("https://api.github.com/test", code, "test", headers or {}, None)
+
+    def test_nine_repositories_use_ten_requests(self):
+        names = ["workspace"] + [f"project{i}" for i in range(8)]
+        repos = [{"name": name, "full_name": "ProstoStone/" + name, "default_branch": "main",
+                  "private": False, "size": 1} for name in names]
+        repos.append({"name": "private", "private": True})
+        blob = {"path": "index.html", "type": "blob", "sha": "abc", "size": 3}
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root/"repositories.json").write_text(json.dumps({"repositories": [
+                {"repository": "https://github.com/ProstoStone/" + name} for name in names[:-1]
+            ]}))
+            with patch.object(inventory, "ROOT", root), patch.object(inventory, "get",
+                    side_effect=[repos] + [{"truncated": False, "tree": [blob]}]*9) as get:
+                inventory.main()
+                self.assertEqual(get.call_count, 10)
+                self.assertEqual(get.call_args_list[0],
+                                 call("/users/ProstoStone/repos?type=owner&per_page=100&page=1"))
+                self.assertEqual(set(get.call_args_list[i].args[0] for i in range(1,10)),
+                                 {f"/repos/ProstoStone/{name}/git/trees/main?recursive=1" for name in names})
+            data = json.loads((root/"files.json").read_text())
+            self.assertEqual(len(data["files"]), 9)
+            self.assertEqual(len(data["projects"]), 9)
+            self.assertEqual(sum(p["scope"]=="pending_review" for p in data["projects"]), 1)
+
+    def test_truncated_branch_uses_immutable_tree_and_child_sha(self):
+        with patch.object(inventory, "get", side_effect=[
+            {"truncated": True, "sha": "root-sha", "tree": []},
+            {"truncated": False, "tree": [{"path": "dir", "type": "tree", "sha": "child-sha"}]},
+            {"truncated": False, "tree": [{"path": "file.txt", "type": "blob", "sha": "blob-sha"}]}
+        ]) as get:
+            result = inventory.tree("ProstoStone/repo", "feature/name")
+            self.assertEqual(result[0]["path"], "dir/file.txt")
+            self.assertEqual(result[0]["sha"], "blob-sha")
+            self.assertEqual(get.call_args_list, [
+                call("/repos/ProstoStone/repo/git/trees/feature%2Fname?recursive=1"),
+                call("/repos/ProstoStone/repo/git/trees/root-sha"),
+                call("/repos/ProstoStone/repo/git/trees/child-sha?recursive=1")
+            ])
+
+    def test_short_rate_limit_wait_uses_latest_header_and_one_retry(self):
+        err = self.error(403, {"X-RateLimit-Remaining": "0", "X-RateLimit-Reset": "1010",
+                               "Retry-After": "15"})
+        with patch.object(inventory.time, "time", return_value=1000), \
+                patch.object(inventory.time, "sleep") as sleep, \
+                patch.object(inventory.urllib.request, "urlopen", side_effect=[err, io.BytesIO(b'{"ok":true}')]) as req:
+            self.assertEqual(inventory.get("/test"), {"ok": True})
+            sleep.assert_called_once_with(15)
+            self.assertEqual(req.call_count, 2)
+
+    def test_reset_header_alone_waits_past_reset(self):
+        with patch.object(inventory.time, "time", return_value=1000.5):
+            self.assertEqual(inventory.rate_limit_delay(self.error(403, {
+                "X-RateLimit-Remaining": "0", "X-RateLimit-Reset": "1010"})), 11)
+
+    def test_long_limit_aborts_without_retry(self):
+        with patch.object(inventory.time, "time", return_value=1000), \
+                patch.object(inventory.time, "sleep") as sleep, \
+                patch.object(inventory.urllib.request, "urlopen", side_effect=self.error(403, {
+                    "X-RateLimit-Remaining": "0", "X-RateLimit-Reset": "2000"})) as req:
+            with self.assertRaisesRegex(RuntimeError, "retry no earlier than .*snapshot retained"):
+                inventory.get("/test")
+            sleep.assert_not_called()
+            self.assertEqual(req.call_count, 1)
+
+    def test_repeated_limit_stops_after_one_retry(self):
+        with patch.object(inventory.time, "sleep") as sleep, \
+                patch.object(inventory.urllib.request, "urlopen", side_effect=self.error(429, {
+                    "Retry-After": "1"})) as req:
+            with self.assertRaisesRegex(RuntimeError, "snapshot retained"):
+                inventory.get("/test")
+            sleep.assert_called_once_with(1)
+            self.assertEqual(req.call_count, 2)
+
+    def test_permission_error_is_not_retried(self):
+        with patch.object(inventory.time, "sleep") as sleep, \
+                patch.object(inventory.urllib.request, "urlopen", side_effect=self.error(403, {
+                    "X-RateLimit-Remaining": "20", "X-RateLimit-Reset": "2000"})) as req:
+            with self.assertRaises(HTTPError):
+                inventory.get("/test")
+            sleep.assert_not_called()
+            self.assertEqual(req.call_count, 1)
+
+    def test_incomplete_scan_preserves_previous_snapshot(self):
+        repos = [{"name": name, "full_name": "ProstoStone/" + name,
+                  "default_branch": "main", "private": False, "size": 1} for name in ("a", "b")]
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root/"repositories.json").write_text('{"repositories":[]}')
+            for name in ("files.json", "inventory-changes.json"):
+                (root/name).write_text("previous verified snapshot")
+            with patch.object(inventory, "ROOT", root), patch.object(inventory, "get",
+                    side_effect=[repos, {"truncated": False, "tree": []}, self.error(403)]):
+                with self.assertRaises(HTTPError):
+                    inventory.main()
+            for name in ("files.json", "inventory-changes.json"):
+                self.assertEqual((root/name).read_text(), "previous verified snapshot")
+
+    def test_empty_repository_is_retained_and_has_no_files(self):
+        repo = {"name": "empty", "full_name": "ProstoStone/empty",
+                "default_branch": "main", "private": False, "size": 0}
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root/"repositories.json").write_text('{"repositories":[]}')
+            with patch.object(inventory, "ROOT", root), patch.object(inventory, "get",
+                    side_effect=[[repo], self.error(409)]):
+                inventory.main()
+            data = json.loads((root/"files.json").read_text())
+            self.assertEqual(data["projects"][0]["repository"], repo["full_name"])
+            self.assertEqual(data["files"], [])
 
 
 if __name__ == "__main__":
