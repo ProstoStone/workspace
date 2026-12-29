@@ -55,6 +55,15 @@ Before editing, consultation of docs/ru/start.md or docs/en/start.md and registr
 
 
 <!-- ru -->
+## История не переписывается задним числом
+<!-- en -->
+## Do not rewrite history retroactively
+<!-- ru -->
+Исследования, обсуждения, критика и выводы сохраняют связь с редакцией работ или состоянием философии, к которым они относились при публикации. Новая редакция не заменяет исходный текст материала и не меняет его ссылки на тогдашние источники. Последующие изменения отмечаются отдельно: указываются дата, что изменилось и ссылка на соответствующую редакцию или фрагмент. Если исходную редакцию установить не удалось, это отмечается явно; текущая редакция не подставляется вместо неё.
+<!-- en -->
+Research, discussions, criticism and conclusions remain tied to the editions or state of the philosophy they addressed when published. A new edition does not replace the original text of a piece or retarget its citations to later sources. Record later changes in a separate, dated note explaining what changed and linking to the relevant edition or passage. If the original edition cannot be identified, say so explicitly; do not substitute the current edition.
+
+<!-- ru -->
 ## Реестры
 <!-- en -->
 ## Registries
