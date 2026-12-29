@@ -4280,7 +4280,7 @@
   "parser_version": 1
  },
  "/map/en.html": {
-  "sha": "4c2783bb6cc986637d388df3764d935fba83f107",
+  "sha": "2c24c41df2c79940767eadfdd2b4704b86b94586",
   "refs": [
    "/Justresearch/en/index.html",
    "/Justresearch/index.html",
@@ -4301,7 +4301,7 @@
    "/map/index.html",
    "/map/llms-en.txt",
    "/map/llms.txt",
-   "/map/manifest.webmanifest",
+   "/map/manifest-en.webmanifest",
    "/map/map-data-en.json",
    "/map/map-data.json",
    "/map/text/en/index.html",
@@ -4319,7 +4319,7 @@
   "refs": []
  },
  "/map/index.html": {
-  "sha": "9e181a505582d681e68ec8fb2449076051cfc20b",
+  "sha": "37ac505884ba420cbcd853818d21c4dedd8c6c92",
   "refs": [
    "/Justresearch/en/index.html",
    "/Justresearch/index.html",
@@ -4950,7 +4950,7 @@
   "parser_version": 1
  },
  "/search/data/en.json": {
-  "sha": "babc89df7a108aa25d251b01f6917338c4b5cffe",
+  "sha": "94af0ecce005e9ccdcdf6fd3a0180e5b9648d1c9",
   "refs": [
    "/Monophenomenalism/model_en-1.html",
    "/Monophenomenalism/model_en-2.html",
@@ -4964,7 +4964,7 @@
   ]
  },
  "/search/data/extra.json": {
-  "sha": "e624b33d4d635bb17754d6ca7cc065837b3f9aaa",
+  "sha": "6cbb590c62ec0428834dfbaf9a271e1de3355216",
   "refs": [
    "/Monophenomenalism/model-1.html",
    "/Monophenomenalism/model-2.html",
@@ -4983,7 +4983,7 @@
   "refs": []
  },
  "/search/data/ru.json": {
-  "sha": "6486641d7bdf4abb2d4b22377f7e12629cd858b2",
+  "sha": "53bc8b671a14ee959bff4cdce8b0d083e26d6874",
   "refs": [
    "/Monophenomenalism/model-1.html",
    "/Monophenomenalism/model-2.html",
@@ -5308,7 +5308,7 @@
   "refs": []
  },
  "/search/questions-en.html": {
-  "sha": "d702ee5e22a56e8b6f2394ee180a0451ba250eae",
+  "sha": "d8e9d239da130006409166182657f0939800bf1a",
   "refs": [
    "/Justresearch/en/01.html",
    "/Justresearch/en/02.html",
@@ -5457,7 +5457,7 @@
   "parser_version": 1
  },
  "/search/questions-ru.html": {
-  "sha": "0b8c5ba830141e141ef97e27a4319568f0b73947",
+  "sha": "9e773287a3ffbf6f7b3ae1736c0fa37e0b23c499",
   "refs": [
    "/Justresearch/01.html",
    "/Justresearch/02.html",
@@ -12751,7 +12751,7 @@
   "refs": []
  },
  "/workspace/index.html": {
-  "sha": "0f1bb6e1dc922cca07a76f5e5279e91393ebbb96",
+  "sha": "e566c4baec9ab3e1da068a6c24d5ca963e48a12d",
   "refs": [
    "/index.html",
    "/portal-return.js",
