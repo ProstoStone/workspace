@@ -4,6 +4,7 @@ import json
 import unittest
 from unittest.mock import patch
 from types import SimpleNamespace
+from scripts.materials import build_materials
 from scripts.reconcile import (reconcile, with_primary_html, load_primary_corpus,
                                with_yavlenie_editions, with_project_reviews,
                                load_project_catalogue, load_yavlenie_catalogues, check_publication)
@@ -192,6 +193,72 @@ class DerivedPlanTests(unittest.TestCase):
                 self.assertEqual(check_publication(url)["publication_status"], "reachable")
                 response.headers.get_content_type = lambda: "image/png"
                 self.assertEqual(check_publication(url)["publication_status"], "unverified")
+
+
+class MaterialPublicationTests(unittest.TestCase):
+    def setUp(self):
+        self.base = "https://prostostone.github.io/yavlenie/"
+        self.catalogues = {}
+        files = []
+        for lang, suffix in (("ru", ""), ("en", "en/")):
+            prefix = self.base + suffix
+            self.catalogues[lang] = {
+                "language": lang, "url": prefix, "items": [
+                    {"slug": "start", "lang": lang, "url": prefix + "start/"}]}
+            path = "content/" + suffix + "start.md"
+            files.append({"repository": "ProstoStone/yavlenie", "path": path,
+                          "sha": lang, "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/" + path,
+                          "public_url": None})
+        files.append({"repository": "ProstoStone/Justresearch", "path": "01.html",
+                      "sha": "static", "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/01.html"})
+        self.inventory = {"files": files}
+
+    def test_derives_catalogue_urls_and_preserves_markdown_provenance(self):
+        materials = build_materials(self.inventory, self.catalogues)["materials"]
+        self.assertEqual(len(materials), 2)
+        self.assertEqual(materials[0]["editions"]["ru"]["public_url"], "https://prostostone.github.io/Justresearch/01.html")
+        self.assertEqual(materials[0]["missing_languages"], ["en"])
+        self.assertNotIn("publication_kind", materials[0]["editions"]["ru"])
+        self.assertEqual(materials[1]["missing_languages"], [])
+        for lang, suffix in (("ru", ""), ("en", "en/")):
+            edition = materials[1]["editions"][lang]
+            self.assertEqual(edition["public_url"], self.catalogues[lang]["items"][0]["url"])
+            self.assertEqual(edition["path"], "content/" + suffix + "start.md")
+            self.assertEqual(edition["sha"], lang)
+            self.assertTrue(edition["github_url"].endswith(edition["path"]))
+            self.assertEqual(edition["publication_kind"], "generated")
+        self.assertIsNone(self.inventory["files"][0]["public_url"])
+
+    def test_rejects_bad_language_slug_url_and_duplicate_catalogue_row(self):
+        row = self.catalogues["en"]["items"][0]
+        for field, value in (("lang", "ru"), ("slug", "../start"),
+                             ("url", "https://evil.example/start/"),
+                             ("url", self.base + "start/"),
+                             ("url", self.base + "en/other/"),
+                             ("url", self.base + "en/start/?x=1")):
+            with self.subTest(field=field, value=value):
+                old = row[field]
+                row[field] = value
+                with self.assertRaises(ValueError):
+                    build_materials(self.inventory, self.catalogues)
+                row[field] = old
+        self.catalogues["en"]["items"].append(row.copy())
+        with self.assertRaises(ValueError):
+            build_materials(self.inventory, self.catalogues)
+
+    def test_rejects_missing_or_extra_published_article_and_duplicate_source(self):
+        rows = self.catalogues["ru"]["items"]
+        rows.append({"slug": "another", "lang": "ru", "url": self.base + "another/"})
+        with self.assertRaises(ValueError):
+            build_materials(self.inventory, self.catalogues)
+        rows.pop()
+        self.inventory["files"].append(self.inventory["files"][0].copy())
+        with self.assertRaises(ValueError):
+            build_materials(self.inventory, self.catalogues)
+        self.inventory["files"].pop()
+        self.catalogues["ru"]["items"] = [{"slug": "another", "lang": "ru", "url": self.base + "another/"}]
+        with self.assertRaises(ValueError):
+            build_materials(self.inventory, self.catalogues)
 
 
 if __name__ == "__main__":

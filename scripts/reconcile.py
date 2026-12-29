@@ -253,13 +253,20 @@ def reconcile(inventory, works, publication_check=check_publication):
 
 
 def main():
+    if __package__:
+        from .materials import build_materials, write_materials
+    else:
+        from materials import build_materials, write_materials
     root = Path("registry")
     inventory = json.loads((root / "files.json").read_text())
     works = json.loads((root / "works.json").read_text())
     works = with_primary_html(works, load_primary_corpus(inventory))
-    works = with_yavlenie_editions(works, load_yavlenie_catalogues())
+    catalogue = load_yavlenie_catalogues()
+    works = with_yavlenie_editions(works, catalogue)
+    materials = build_materials(inventory, catalogue)
     works = with_project_reviews(works, load_project_catalogue(inventory))
     result = reconcile(inventory, works)
+    write_materials(root, materials)
     (root / "work-update-plans.json").write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n")
 
 

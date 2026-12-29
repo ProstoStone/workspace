@@ -48,9 +48,8 @@ jobs:
               sleep 3
               continue
             fi
-            python scripts/materials.py
             if ! python scripts/reconcile.py; then
-              echo "Incomplete work plan; retrying the same refresh"
+              echo "Incomplete material catalogue or work plan; retrying the same refresh"
               sleep 3
               continue
             fi
