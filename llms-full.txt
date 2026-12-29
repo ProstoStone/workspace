@@ -774,10 +774,10 @@ Phenomenon HTML/TXT/PDF reading editions are built from source files; their outp
 <!-- both -->
 
 <!-- ru -->
-`registry/materials.json` формируется скриптом `scripts/materials.py` из реестра файлов. Нумерованные HTML-файлы Justresearch и second-reading, а также Markdown-файлы content/ и content/en/ проекта yavlenie группируются по идентификатору и языку. Ссылки на генерируемые страницы yavlenie не предполагаются по имени файла. Названия, смысловое соответствие, критика и прочие форматы пока не охвачены. Каталог не редактируется вручную.
+`registry/materials.json` формируется скриптом `scripts/materials.py` из реестра файлов. Нумерованные HTML-файлы Justresearch и second-reading, а также Markdown-файлы content/ и content/en/ проекта yavlenie группируются по идентификатору и языку. Адреса генерируемых статей «Явления» извлекаются из уже загружаемых RU/EN catalog.json по идентификатору и языку, с проверкой полного соответствия инвентарю. Поле public_url относится к опубликованной статье, а path, sha и github_url — к её Markdown-исходнику; publication_kind: generated различает их. Проверка содержимого и версий, названия, критика и прочие форматы не охвачены. Каталог не редактируется вручную.
 
 <!-- en -->
-`scripts/materials.py` derives `registry/materials.json` from the file inventory, grouping numbered HTML files in Justresearch and second-reading and Markdown content in yavlenie by identifier and language. Generated yavlenie URLs are not inferred. Titles, semantic parity, criticism and other formats are not yet covered. The catalog is not manually edited.
+`scripts/materials.py` derives `registry/materials.json` from the file inventory, grouping numbered HTML files in Justresearch and second-reading and Markdown content in yavlenie by identifier and language. Generated Phenomenon article URLs come from the already loaded RU/EN catalog.json files, matched by slug and language against the complete inventory. The public_url is the published article; path, sha and github_url refer to its Markdown source, distinguished by publication_kind: generated. Titles, content and version parity, criticism and other formats are not covered. The catalog is not manually edited.
 
 <!-- ru -->
 ## Связи файлов
