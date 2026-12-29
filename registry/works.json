@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "https://prostostone.github.io/projects/catalog.json",
-  "note": "Curated roles, formats and mirrors; primary HTML renditions are derived from the library corpus.json when generating work-update-plans.json. Verify actual versions before edits.",
+  "note": "Curated roles, formats and build inputs; plans derive primary HTML from library corpus.json, generated reading TXT/PDF from Yavlenie catalogues and review-only projects from projects/catalog.json. Generated addresses and existence do not establish version or content parity.",
   "works": [
     {
       "id": "monophenomenalism",
@@ -98,67 +98,6 @@
             "requirements.txt",
             ".github/workflows/pages.yml"
           ]
-        }
-      ],
-      "review": [
-        {
-          "id": "semantic-map",
-          "ru": "Карта смыслов",
-          "en": "Semantic Map",
-          "urls": {
-            "ru": "https://prostostone.github.io/map/",
-            "en": "https://prostostone.github.io/map/en.html"
-          },
-          "action": "review_not_replace"
-        },
-        {
-          "id": "objections-map",
-          "ru": "Карта возражений",
-          "en": "Map of Objections",
-          "urls": {
-            "ru": "https://prostostone.github.io/mapobjections/"
-          },
-          "action": "review_not_replace"
-        },
-        {
-          "id": "phenomenon",
-          "ru": "Явление",
-          "en": "Phenomenon",
-          "urls": {
-            "ru": "https://prostostone.github.io/yavlenie/",
-            "en": "https://prostostone.github.io/yavlenie/en/"
-          },
-          "action": "review_not_replace"
-        },
-        {
-          "id": "second-reading",
-          "ru": "Второе чтение",
-          "en": "Second Reading",
-          "urls": {
-            "ru": "https://prostostone.github.io/second-reading/",
-            "en": "https://prostostone.github.io/second-reading/en/"
-          },
-          "action": "review_not_replace"
-        },
-        {
-          "id": "ordinary-life",
-          "ru": "Обычное дело",
-          "en": "Everyday Things",
-          "urls": {
-            "ru": "https://prostostone.github.io/Justresearch/",
-            "en": "https://prostostone.github.io/Justresearch/en/"
-          },
-          "action": "review_not_replace"
-        },
-        {
-          "id": "search",
-          "ru": "Поиск по работам",
-          "en": "Search the works",
-          "urls": {
-            "ru": "https://prostostone.github.io/search/",
-            "en": "https://prostostone.github.io/search/"
-          },
-          "action": "review_not_replace"
         }
       ]
     },
@@ -258,67 +197,6 @@
             ".github/workflows/pages.yml"
           ]
         }
-      ],
-      "review": [
-        {
-          "id": "semantic-map",
-          "ru": "Карта смыслов",
-          "en": "Semantic Map",
-          "urls": {
-            "ru": "https://prostostone.github.io/map/",
-            "en": "https://prostostone.github.io/map/en.html"
-          },
-          "action": "review_not_replace"
-        },
-        {
-          "id": "objections-map",
-          "ru": "Карта возражений",
-          "en": "Map of Objections",
-          "urls": {
-            "ru": "https://prostostone.github.io/mapobjections/"
-          },
-          "action": "review_not_replace"
-        },
-        {
-          "id": "phenomenon",
-          "ru": "Явление",
-          "en": "Phenomenon",
-          "urls": {
-            "ru": "https://prostostone.github.io/yavlenie/",
-            "en": "https://prostostone.github.io/yavlenie/en/"
-          },
-          "action": "review_not_replace"
-        },
-        {
-          "id": "second-reading",
-          "ru": "Второе чтение",
-          "en": "Second Reading",
-          "urls": {
-            "ru": "https://prostostone.github.io/second-reading/",
-            "en": "https://prostostone.github.io/second-reading/en/"
-          },
-          "action": "review_not_replace"
-        },
-        {
-          "id": "ordinary-life",
-          "ru": "Обычное дело",
-          "en": "Everyday Things",
-          "urls": {
-            "ru": "https://prostostone.github.io/Justresearch/",
-            "en": "https://prostostone.github.io/Justresearch/en/"
-          },
-          "action": "review_not_replace"
-        },
-        {
-          "id": "search",
-          "ru": "Поиск по работам",
-          "en": "Search the works",
-          "urls": {
-            "ru": "https://prostostone.github.io/search/",
-            "en": "https://prostostone.github.io/search/"
-          },
-          "action": "review_not_replace"
-        }
       ]
     },
     {
@@ -416,58 +294,6 @@
             "requirements.txt",
             ".github/workflows/pages.yml"
           ]
-        }
-      ],
-      "review": [
-        {
-          "id": "semantic-map",
-          "ru": "Карта смыслов",
-          "en": "Semantic Map",
-          "urls": {
-            "ru": "https://prostostone.github.io/map/",
-            "en": "https://prostostone.github.io/map/en.html"
-          },
-          "action": "review_not_replace"
-        },
-        {
-          "id": "phenomenon",
-          "ru": "Явление",
-          "en": "Phenomenon",
-          "urls": {
-            "ru": "https://prostostone.github.io/yavlenie/",
-            "en": "https://prostostone.github.io/yavlenie/en/"
-          },
-          "action": "review_not_replace"
-        },
-        {
-          "id": "second-reading",
-          "ru": "Второе чтение",
-          "en": "Second Reading",
-          "urls": {
-            "ru": "https://prostostone.github.io/second-reading/",
-            "en": "https://prostostone.github.io/second-reading/en/"
-          },
-          "action": "review_not_replace"
-        },
-        {
-          "id": "ordinary-life",
-          "ru": "Обычное дело",
-          "en": "Everyday Things",
-          "urls": {
-            "ru": "https://prostostone.github.io/Justresearch/",
-            "en": "https://prostostone.github.io/Justresearch/en/"
-          },
-          "action": "review_not_replace"
-        },
-        {
-          "id": "search",
-          "ru": "Поиск по работам",
-          "en": "Search the works",
-          "urls": {
-            "ru": "https://prostostone.github.io/search/",
-            "en": "https://prostostone.github.io/search/"
-          },
-          "action": "review_not_replace"
         }
       ]
     }

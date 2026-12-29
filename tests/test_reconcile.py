@@ -2,7 +2,11 @@ import hashlib
 import io
 import json
 import unittest
-from scripts.reconcile import reconcile, with_primary_html, load_primary_corpus
+from unittest.mock import patch
+from types import SimpleNamespace
+from scripts.reconcile import (reconcile, with_primary_html, load_primary_corpus,
+                               with_yavlenie_editions, with_project_reviews,
+                               load_project_catalogue, load_yavlenie_catalogues, check_publication)
 
 
 class ReconcileTests(unittest.TestCase):
@@ -83,6 +87,111 @@ class PrimaryHtmlTests(unittest.TestCase):
         self.assertEqual(load_primary_corpus(inv, lambda url, timeout: io.BytesIO(raw)), self.corpus)
         with self.assertRaisesRegex(ValueError, "changed during"):
             load_primary_corpus(inv, lambda url, timeout: io.BytesIO(b"wrong"))
+
+
+class DerivedPlanTests(unittest.TestCase):
+    def setUp(self):
+        self.base = "https://prostostone.github.io"
+        self.catalogues = {}
+        reps = []
+        for lang, suffix in (("ru", ""), ("en", "en/")):
+            prefix = self.base + "/yavlenie/" + suffix
+            primary = self.base + "/Monophenomenalism/model" + ("_en" if lang == "en" else "") + "-1.html"
+            html = prefix + "works/model/"
+            reps.append({"repository": "ProstoStone/Monophenomenalism", "language": lang,
+                         "format": "html", "url": primary})
+            reps.append({"repository": "ProstoStone/yavlenie", "language": lang, "format": "html",
+                         "publication_kind": "generated", "role": "mirror", "action": "verify_and_sync",
+                         "url": html, "path": suffix + "works/model/index.html",
+                         "output_path": suffix + "works/model/index.html",
+                         "source_paths": ["originals/model-1.html"],
+                         "generator_paths": ["build.py", "pdf_export.py"]})
+            self.catalogues[lang] = {
+                "language": lang, "url": prefix, "reading_editions": [
+                    {"html": html, "official_html": primary, "txt": prefix + "text/work-model.txt",
+                     "pdf": prefix + "pdf/work-model.pdf"}]}
+        self.works = {"works": [{"id": "model", "representations": reps}]}
+        self.root_catalogue = {
+            "schema_version": 1, "works": [{"id": "model"}],
+            "projects": [{"id": "criticism-catalogue", "ru": "Каталог критики", "en": "Catalog of Criticism",
+                          "related": ["model"], "urls": {"ru": self.base + "/objections/",
+                                                          "en": self.base + "/objections/en/"}},
+                         {"id": "other", "related": []}]}
+
+    def test_derives_reading_outputs_and_retains_build_inputs(self):
+        result = with_yavlenie_editions(self.works, self.catalogues)
+        reps = result["works"][0]["representations"]
+        self.assertEqual(len(reps), 8)
+        self.assertEqual(len(self.works["works"][0]["representations"]), 4)
+        for lang, suffix in (("ru", ""), ("en", "en/")):
+            local = [r for r in reps if r.get("publication_kind") == "generated" and r["language"] == lang]
+            self.assertEqual([r["format"] for r in local], ["html", "txt", "pdf"])
+            self.assertEqual([r["path"] for r in local[1:]], [suffix + "text/work-model.txt",
+                                                               suffix + "pdf/work-model.pdf"])
+            for item in local[1:]:
+                self.assertEqual(item["path"], item["output_path"])
+                self.assertEqual(item["source_paths"], local[0]["source_paths"])
+                self.assertEqual(item["generator_paths"], local[0]["generator_paths"])
+                self.assertEqual(item["action"], "verify_and_sync")
+        self.assertEqual(with_yavlenie_editions(result, self.catalogues), result)
+
+    def test_rejects_missing_editions_and_wrong_origin_language_or_format(self):
+        row = self.catalogues["en"]["reading_editions"][0]
+        for field, url in (("txt", "https://example.org/text/work-model.txt"),
+                           ("pdf", self.base + "/yavlenie/pdf/work-model.pdf"),
+                           ("pdf", self.base + "/yavlenie/en/pdf/work-model.txt"),
+                           ("official_html", self.base + "/Monophenomenalism/model-1.html"),
+                           ("html", self.base + "/yavlenie/works/model/")):
+            with self.subTest(field=field, url=url):
+                old = row[field]
+                row[field] = url
+                with self.assertRaises(ValueError):
+                    with_yavlenie_editions(self.works, self.catalogues)
+                row[field] = old
+        self.catalogues["en"]["reading_editions"] = []
+        with self.assertRaises(ValueError):
+            with_yavlenie_editions(self.works, self.catalogues)
+
+    def test_review_only_links_follow_project_catalogue_and_ignore_unrelated(self):
+        result = with_project_reviews(self.works, self.root_catalogue)
+        review = result["works"][0]["review"]
+        self.assertEqual(len(review), 1)
+        self.assertEqual(review[0]["id"], "criticism-catalogue")
+        self.assertEqual(review[0]["action"], "review_not_replace")
+        self.assertEqual(review[0]["urls"]["en"], self.base + "/objections/en/")
+        self.root_catalogue["projects"][0]["en"] = "New label"
+        self.assertEqual(with_project_reviews(result, self.root_catalogue)["works"][0]["review"][0]["en"], "New label")
+        self.root_catalogue["projects"][0]["related"] = ["unknown"]
+        with self.assertRaises(ValueError):
+            with_project_reviews(result, self.root_catalogue)
+
+    def test_catalogue_loads_pinned_root_blob_and_two_published_language_catalogues(self):
+        raw = json.dumps(self.root_catalogue).encode()
+        sha = hashlib.sha1(b"blob %d\0" % len(raw) + raw).hexdigest()
+        inv = {"files": [{"repository": "ProstoStone/prostostone.github.io",
+                          "path": "projects/catalog.json", "branch": "main", "sha": sha}]}
+        self.assertEqual(load_project_catalogue(inv, lambda url, timeout: io.BytesIO(raw)), self.root_catalogue)
+        with self.assertRaisesRegex(ValueError, "changed during"):
+            load_project_catalogue(inv, lambda url, timeout: io.BytesIO(b"wrong"))
+        urls = []
+        def read(url, timeout):
+            urls.append(url)
+            lang = "en" if "/en/" in url else "ru"
+            return io.BytesIO(json.dumps(self.catalogues[lang]).encode())
+        self.assertEqual(load_yavlenie_catalogues(read), self.catalogues)
+        self.assertEqual(urls, [self.base + "/yavlenie/catalog.json", self.base + "/yavlenie/en/catalog.json"])
+
+    def test_publication_check_requires_expected_media_type(self):
+        for suffix, mime in (("/work/", "text/html"), ("/work.txt", "text/plain"),
+                             ("/work.pdf", "application/pdf")):
+            url = self.base + suffix
+            response = SimpleNamespace(status=200, headers=SimpleNamespace(get_content_type=lambda: mime),
+                                       geturl=lambda: url)
+            with patch("scripts.reconcile.urlopen") as mock:
+                mock.return_value.__enter__.return_value = response
+                self.assertEqual(check_publication(url)["publication_status"], "reachable")
+                response.headers.get_content_type = lambda: "image/png"
+                self.assertEqual(check_publication(url)["publication_status"], "unverified")
 
 
 if __name__ == "__main__":
