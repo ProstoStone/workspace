@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "scanned_at": "2026-12-29T00:47:47.851146+00:00",
+  "scanned_at": "2026-12-29T04:16:23.268518+00:00",
   "projects": [
     {
       "repository": "ProstoStone/Justresearch",
@@ -3851,8 +3851,8 @@
       "repository": "ProstoStone/search",
       "branch": "main",
       "path": "data/criticism-en.json",
-      "sha": "d12dce321b0a44087e934de2e8b4ff8e6cc3274d",
-      "size": 317849,
+      "sha": "106c78d19bf6940fe329c71db75af42ef4ff5ab2",
+      "size": 317960,
       "github_url": "https://github.com/ProstoStone/search/blob/main/data/criticism-en.json",
       "public_url": null
     },
