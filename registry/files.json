@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "scanned_at": "2026-12-29T12:49:36.055819+00:00",
+  "scanned_at": "2026-12-29T16:14:16.526586+00:00",
   "projects": [
     {
       "repository": "ProstoStone/Justresearch",
@@ -1565,8 +1565,8 @@
       "repository": "ProstoStone/Justresearch",
       "branch": "main",
       "path": "en/index.html",
-      "sha": "983d999aced216f33621768a4c45430604272175",
-      "size": 86677,
+      "sha": "6ed3a8871f4ad242cfa7eda5821cda22452f44c3",
+      "size": 86598,
       "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/index.html",
       "public_url": null
     },
@@ -1673,8 +1673,8 @@
       "repository": "ProstoStone/Justresearch",
       "branch": "main",
       "path": "index.html",
-      "sha": "b723b00c7538b1dc26142750908614dc72d0a644",
-      "size": 51910,
+      "sha": "a88be2ba6235af021d22c7b30cc0b0a7b4289656",
+      "size": 51659,
       "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/index.html",
       "public_url": null
     },
@@ -5912,8 +5912,8 @@
       "repository": "ProstoStone/workspace",
       "branch": "main",
       "path": "docs/registry-architecture.md",
-      "sha": "1ecb01636bbfc895ff1ebb16b8455f2f80f04b9b",
-      "size": 18198,
+      "sha": "2175b76923c8293feb85cbc4389b8f0b9b70772b",
+      "size": 18386,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/docs/registry-architecture.md",
       "public_url": null
     },
@@ -6065,8 +6065,8 @@
       "repository": "ProstoStone/workspace",
       "branch": "main",
       "path": "scripts/dependencies.py",
-      "sha": "2ea3c2919ef66287e4b0f938c42defeda86a7660",
-      "size": 15377,
+      "sha": "d24af0e06eb141f3a955b472c7db04300c8f2c6c",
+      "size": 17161,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/scripts/dependencies.py",
       "public_url": null
     },
@@ -6119,8 +6119,8 @@
       "repository": "ProstoStone/workspace",
       "branch": "main",
       "path": "tests/test_dependencies.py",
-      "sha": "8d0591183f7f323589e6274a36c32bf0694b7ce0",
-      "size": 24946,
+      "sha": "adf6e30b8119ed9bd49ecc0168ae9c566858a7fe",
+      "size": 28921,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/tests/test_dependencies.py",
       "public_url": null
     },
