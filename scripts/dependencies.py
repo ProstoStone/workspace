@@ -20,14 +20,49 @@ def styles(text):
     return re.findall(r"""(?:url\(\s*|@import\s+)['"]?([^'")\s;]+)""", re.sub(r'/\*.*?\*/', '', text, flags=re.S))
 
 
+# Read only the two explicit relationship fields present in published JSON-LD.
+# Do not follow contexts, expand arbitrary properties or scrape text for URLs.
+HTML_PARSER_VERSION = 1
+
+
+def jsonld_refs(text):
+    def nodes(value):
+        if isinstance(value, list):
+            for item in value:
+                yield from nodes(item)
+        elif isinstance(value, dict):
+            yield value
+            if '@graph' in value:
+                yield from nodes(value['@graph'])
+
+    for node in nodes(json.loads(text)):
+        for field, url_fields in (('isPartOf', ('url', '@id')),
+                                  ('encoding', ('contentUrl',))):
+            values = node.get(field, [])
+            if not isinstance(values, list):
+                values = [values]
+            for value in values:
+                if not isinstance(value, dict):
+                    continue
+                for url_field in url_fields:
+                    ref = value.get(url_field)
+                    if isinstance(ref, str):
+                        url = urlsplit(ref)
+                        if url.scheme in ('http', 'https') and url.netloc:
+                            yield ref
+
+
 class Page(HTMLParser):
     def __init__(self):
         super().__init__()
         self.refs = []
         self.tag = self.base = ''
+        self.jsonld = None
 
     def handle_starttag(self, tag, attrs):
         self.tag = tag
+        if tag == 'script' and (dict(attrs).get('type') or '').strip().lower() == 'application/ld+json':
+            self.jsonld = []
         for name, val in attrs:
             if not val:
                 continue
@@ -39,11 +74,17 @@ class Page(HTMLParser):
                 self.refs.extend(styles(val))
 
     def handle_endtag(self, tag):
+        if tag == 'script' and self.jsonld is not None:
+            self.refs.extend(jsonld_refs(''.join(self.jsonld)))
+            self.jsonld = None
         self.tag = ''
 
     def handle_data(self, text):
         if self.tag == 'script':
-            self.refs.extend(scripts(text))
+            if self.jsonld is not None:
+                self.jsonld.append(text)
+            else:
+                self.refs.extend(scripts(text))
         if self.tag == 'style':
             self.refs.extend(styles(text))
 
@@ -279,6 +320,9 @@ def links(path, text):
     elif path.endswith('.html'):
         page = Page()
         page.feed(text)
+        page.close()
+        if page.jsonld is not None:
+            raise ValueError('Unclosed JSON-LD script')
         base = urljoin(base, page.base)
         refs = page.refs
     else:
@@ -312,6 +356,7 @@ def scan(files):
                           else CRITICISM_PARSER_VERSION if path in CRITICISM_TARGETS
                           else STRUCTURED_JSON_PARSER_VERSION if path in STRUCTURED_JSON_FILES
                           else ARTICLE_MARKDOWN_PARSER_VERSION if ARTICLE_MARKDOWN_PATH.fullmatch(path)
+                          else HTML_PARSER_VERSION if path.endswith('.html')
                           else None)
         if cached.get('sha') == sha and cached.get('parser_version') == parser_version:
             return path, cached

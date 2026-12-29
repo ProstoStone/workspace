@@ -10,7 +10,7 @@ from unittest.mock import patch
 from scripts.dependencies import (links, SEARCH_FILES, search_refs, scan,
                                   MAP_CATALOGUE_PARSER_VERSION, CRITICISM_PARSER_VERSION,
                                   STRUCTURED_JSON_FILES, STRUCTURED_JSON_PARSER_VERSION,
-                                  ARTICLE_MARKDOWN_PARSER_VERSION)
+                                  ARTICLE_MARKDOWN_PARSER_VERSION, HTML_PARSER_VERSION)
 
 
 class SearchDependencyTests(unittest.TestCase):
@@ -285,6 +285,48 @@ class ArticleMarkdownTests(unittest.TestCase):
             links('/yavlenie/content/article.md', 'Incomplete heading')
 
 
+class HtmlJsonLdTests(unittest.TestCase):
+    def test_explicit_relationships_merge_with_regular_links(self):
+        for suffix in ('', '_en'):
+            with self.subTest(suffix=suffix):
+                root = ROOT + '/Monophenomenalism/'
+                path = '/Monophenomenalism/model' + suffix + '-1.html'
+                full = root + 'model' + suffix + '.html'
+                txt = root + 'model' + suffix + '.txt'
+                pdf = root + 'Work%20' + ('EN' if suffix else 'RU') + '.pdf'
+                data = {
+                    '@context': ROOT + '/ignore-context.json',
+                    'url': ROOT + '/ignore-self.html',
+                    'description': ROOT + '/ignore-description.html',
+                    'author': {'url': ROOT + '/ignore-author.html'},
+                    'isPartOf': {'url': full},
+                    'encoding': [{'contentUrl': txt}, {'contentUrl': pdf},
+                                 {'contentUrl': 'https://external.example/file.pdf'}],
+                }
+                html = ('<a href="' + txt + '">TXT</a>'
+                        '<script type="application/ld+json">' + json.dumps(data) + '</script>'
+                        '<script src="/ordinary.js"></script>')
+                self.assertEqual(links(path, html), sorted([
+                    full.removeprefix(ROOT), txt.removeprefix(ROOT),
+                    pdf.removeprefix(ROOT).replace('%20', ' '), '/ordinary.js']))
+
+    def test_graph_and_object_encoding_only(self):
+        data = {'@graph': [
+            {'isPartOf': [{'@id': ROOT + '/whole/'}, {'url': ROOT + '/whole/#x'}]},
+            {'encoding': {'contentUrl': ROOT + '/one.pdf'}},
+            {'author': {'isPartOf': {'url': ROOT + '/ignore-author-relation.html'}}},
+        ]}
+        html = ('<script type="application/ld+json">' + json.dumps(data) + '</script>'
+                '<script type="application/json">{"isPartOf":{"url":"' + ROOT + '/ignore.html"}}</script>')
+        self.assertEqual(links('/part.html', html), ['/one.pdf', '/whole/index.html'])
+
+    def test_broken_jsonld_is_not_a_partial_graph(self):
+        for html in ('<script type="application/ld+json">{bad}</script>',
+                     '<script type="application/ld+json">{"isPartOf":{}}'):
+            with self.subTest(html=html), self.assertRaises(ValueError):
+                links('/part.html', html)
+
+
 class SnapshotTests(unittest.TestCase):
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory()
@@ -299,7 +341,8 @@ class SnapshotTests(unittest.TestCase):
         }))
         self.out = Path('registry/dependencies.json')
         self.original = {'/a.html': {'sha': 'old', 'refs': ['/work.html']},
-                         '/b.html': {'sha': 'B', 'refs': ['/other.html']}}
+                         '/b.html': {'sha': 'B', 'refs': ['/other.html'],
+                                     'parser_version': HTML_PARSER_VERSION}}
         self.out.write_text(json.dumps(self.original))
         self.raw = b'<a href="new.html">new</a>'
         self.sha = hashlib.sha1(b'blob %d\0' % len(self.raw) + self.raw).hexdigest()
@@ -450,6 +493,32 @@ class SnapshotTests(unittest.TestCase):
         with patch('scripts.dependencies.urlopen', return_value=io.BytesIO(invalid)):
             with self.assertRaisesRegex(RuntimeError, 'Incomplete dependency scan'):
                 scan([{**file, 'sha': invalid_sha}])
+        self.assertEqual(self.out.read_bytes(), before)
+
+    def test_html_cache_rebuilds_old_records_and_reuses_current_records(self):
+        path = '/a.html'
+        raw = ('<script type="application/ld+json">' +
+               json.dumps({'isPartOf': {'url': ROOT + '/whole.html'}}) + '</script>').encode()
+        sha = hashlib.sha1(b'blob %d\0' % len(raw) + raw).hexdigest()
+        file = {**self.files[0], 'sha': sha}
+        self.out.write_text(json.dumps({path: {'sha': sha, 'refs': []}}))
+        with patch('scripts.dependencies.urlopen', return_value=io.BytesIO(raw)) as read:
+            scan([file])
+            read.assert_called_once()
+        expected = {path: {'sha': sha, 'refs': ['/whole.html'],
+                           'parser_version': HTML_PARSER_VERSION}}
+        self.assertEqual(json.loads(self.out.read_text()), expected)
+        with patch('scripts.dependencies.urlopen', side_effect=AssertionError('cache should be used')):
+            scan([file])
+        self.assertEqual(json.loads(self.out.read_text()), expected)
+
+    def test_malformed_jsonld_keeps_previous_snapshot(self):
+        before = self.out.read_bytes()
+        raw = b'<script type="application/ld+json">{bad}</script>'
+        sha = hashlib.sha1(b'blob %d\0' % len(raw) + raw).hexdigest()
+        with patch('scripts.dependencies.urlopen', return_value=io.BytesIO(raw)):
+            with self.assertRaisesRegex(RuntimeError, 'Incomplete dependency scan'):
+                scan([{**self.files[0], 'sha': sha}])
         self.assertEqual(self.out.read_bytes(), before)
 
     def test_successful_retry_replaces_edges_and_deletions_are_removed(self):
