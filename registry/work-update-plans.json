@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "inventory_scanned_at": "2026-12-30T13:49:14.303858+00:00",
+  "inventory_scanned_at": "2026-12-30T15:10:08.998313+00:00",
   "note": "Primary HTML renditions derive from library corpus.json; generated reading TXT/PDF addresses from Yavlenie catalogues; review-only projects from projects/catalog.json. Found confirms a repository path, generated_sources_found confirms listed build inputs, and reachable confirms HTTP access with the expected media type. None establishes version or content parity. Preserve historical references; review projects, do not replace them.",
   "works": [
     {
@@ -43,8 +43,8 @@
             "repository": "ProstoStone/Monophenomenalism",
             "branch": "main",
             "path": "monophenomenalism_en.txt",
-            "sha": "2c69220bdee2e4a6ea7c106d4541a12603ebc0e7",
-            "size": 51911,
+            "sha": "227b78caec16a9dc24a633455ff9d274015c7ae6",
+            "size": 51903,
             "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/monophenomenalism_en.txt",
             "public_url": null
           }
@@ -83,8 +83,8 @@
             "repository": "ProstoStone/Monophenomenalism",
             "branch": "main",
             "path": "Monophenomenalism. English Translation. Draft v1.pdf",
-            "sha": "e688c5483a80f9374259aaadbdb2463124d9b43e",
-            "size": 708147,
+            "sha": "112d8f8f1f45d19e12d9257116fc3c690ecd2406",
+            "size": 708246,
             "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/Monophenomenalism.%20English%20Translation.%20Draft%20v1.pdf",
             "public_url": null
           }
@@ -103,8 +103,8 @@
             "repository": "ProstoStone/Monophenomenalism",
             "branch": "main",
             "path": "monophenomenalism-1.html",
-            "sha": "aa1fde319047bf8b0edd778ff5359dcb32d14295",
-            "size": 30873,
+            "sha": "0a975fceb2a2b22ef02b5f10f1110099a5b737b6",
+            "size": 30851,
             "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/monophenomenalism-1.html",
             "public_url": null
           }
@@ -123,8 +123,8 @@
             "repository": "ProstoStone/Monophenomenalism",
             "branch": "main",
             "path": "monophenomenalism-2.html",
-            "sha": "48ddec6cc6a34fc7de6d2a74ccd4052dc52a2244",
-            "size": 39139,
+            "sha": "245ad10571f2b684b85243225360eb9d45ed4156",
+            "size": 39127,
             "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/monophenomenalism-2.html",
             "public_url": null
           }
@@ -143,8 +143,8 @@
             "repository": "ProstoStone/Monophenomenalism",
             "branch": "main",
             "path": "monophenomenalism-3.html",
-            "sha": "cf03f669c80dd7e885e0b2bf0fd0d87e9a73b425",
-            "size": 38984,
+            "sha": "967e3383e8e937ec61bc00e61360cdf56c4160e8",
+            "size": 38964,
             "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/monophenomenalism-3.html",
             "public_url": null
           }
@@ -163,8 +163,8 @@
             "repository": "ProstoStone/Monophenomenalism",
             "branch": "main",
             "path": "monophenomenalism.html",
-            "sha": "18b126da78f2126af92b74302b13bb74598df043",
-            "size": 97247,
+            "sha": "4fcb7453b81c2170665d58d6c51c76fae73842fb",
+            "size": 97201,
             "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/monophenomenalism.html",
             "public_url": null
           }
@@ -183,8 +183,8 @@
             "repository": "ProstoStone/Monophenomenalism",
             "branch": "main",
             "path": "monophenomenalism_en-1.html",
-            "sha": "b435a04d17735ddcd93c6fb5d149871d7ec69773",
-            "size": 20395,
+            "sha": "19b79f4a7a533fc3254241ef8af90accb4b624f1",
+            "size": 20391,
             "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/monophenomenalism_en-1.html",
             "public_url": null
           }
@@ -203,8 +203,8 @@
             "repository": "ProstoStone/Monophenomenalism",
             "branch": "main",
             "path": "monophenomenalism_en-2.html",
-            "sha": "dff08f378ef36ea9e6c0c579b4d3029e555c6864",
-            "size": 24397,
+            "sha": "61c651de54d8838927c40cca3a4e6521fcc2fd08",
+            "size": 24389,
             "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/monophenomenalism_en-2.html",
             "public_url": null
           }
@@ -223,8 +223,8 @@
             "repository": "ProstoStone/Monophenomenalism",
             "branch": "main",
             "path": "monophenomenalism_en-3.html",
-            "sha": "6ea1966d5ff0370451434dd7c3855ca38dbb42c6",
-            "size": 26139,
+            "sha": "3ed1832c2035f49104df4431d467886b3bca3037",
+            "size": 26131,
             "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/monophenomenalism_en-3.html",
             "public_url": null
           }
@@ -243,8 +243,8 @@
             "repository": "ProstoStone/Monophenomenalism",
             "branch": "main",
             "path": "monophenomenalism_en.html",
-            "sha": "3b22477646a8d13c8152335fb42f3f1e975f3e50",
-            "size": 59400,
+            "sha": "1696c1c3719c4a8ec5cfa0b7745937936525efeb",
+            "size": 59388,
             "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/monophenomenalism_en.html",
             "public_url": null
           }
@@ -282,8 +282,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/monophenomenalism-1.html",
-                "sha": "1dad6794f24c217023fe3bc347b699b618e4bde6",
-                "size": 27968,
+                "sha": "2adc14a24104505b1358935006b15d9e56b94fe7",
+                "size": 27946,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/monophenomenalism-1.html",
                 "public_url": null
               }
@@ -294,8 +294,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/monophenomenalism-2.html",
-                "sha": "f9c161446c909b6a0aedcae9425deb11324a169e",
-                "size": 37197,
+                "sha": "4580370c6694d47a264b200f6a3326dc8ce973b8",
+                "size": 37185,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/monophenomenalism-2.html",
                 "public_url": null
               }
@@ -306,8 +306,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/monophenomenalism-3.html",
-                "sha": "62b6e8034a183e01eecbcfc8cb43d5f5b65c347b",
-                "size": 37003,
+                "sha": "26c307e6ea000a101724f6d2bbf2098128069179",
+                "size": 36983,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/monophenomenalism-3.html",
                 "public_url": null
               }
@@ -332,8 +332,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "build.py",
-                "sha": "c116916442f0f7bc6b888df9fe1718af2a905d3a",
-                "size": 30699,
+                "sha": "a86d8bd34879486977b1d8d2b3a54bc9f45fb9d1",
+                "size": 30681,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/build.py",
                 "public_url": null
               }
@@ -423,8 +423,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/monophenomenalism-1.html",
-                "sha": "1dad6794f24c217023fe3bc347b699b618e4bde6",
-                "size": 27968,
+                "sha": "2adc14a24104505b1358935006b15d9e56b94fe7",
+                "size": 27946,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/monophenomenalism-1.html",
                 "public_url": null
               }
@@ -435,8 +435,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/monophenomenalism-2.html",
-                "sha": "f9c161446c909b6a0aedcae9425deb11324a169e",
-                "size": 37197,
+                "sha": "4580370c6694d47a264b200f6a3326dc8ce973b8",
+                "size": 37185,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/monophenomenalism-2.html",
                 "public_url": null
               }
@@ -447,8 +447,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/monophenomenalism-3.html",
-                "sha": "62b6e8034a183e01eecbcfc8cb43d5f5b65c347b",
-                "size": 37003,
+                "sha": "26c307e6ea000a101724f6d2bbf2098128069179",
+                "size": 36983,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/monophenomenalism-3.html",
                 "public_url": null
               }
@@ -473,8 +473,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "build.py",
-                "sha": "c116916442f0f7bc6b888df9fe1718af2a905d3a",
-                "size": 30699,
+                "sha": "a86d8bd34879486977b1d8d2b3a54bc9f45fb9d1",
+                "size": 30681,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/build.py",
                 "public_url": null
               }
@@ -564,8 +564,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/monophenomenalism-1.html",
-                "sha": "1dad6794f24c217023fe3bc347b699b618e4bde6",
-                "size": 27968,
+                "sha": "2adc14a24104505b1358935006b15d9e56b94fe7",
+                "size": 27946,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/monophenomenalism-1.html",
                 "public_url": null
               }
@@ -576,8 +576,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/monophenomenalism-2.html",
-                "sha": "f9c161446c909b6a0aedcae9425deb11324a169e",
-                "size": 37197,
+                "sha": "4580370c6694d47a264b200f6a3326dc8ce973b8",
+                "size": 37185,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/monophenomenalism-2.html",
                 "public_url": null
               }
@@ -588,8 +588,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/monophenomenalism-3.html",
-                "sha": "62b6e8034a183e01eecbcfc8cb43d5f5b65c347b",
-                "size": 37003,
+                "sha": "26c307e6ea000a101724f6d2bbf2098128069179",
+                "size": 36983,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/monophenomenalism-3.html",
                 "public_url": null
               }
@@ -614,8 +614,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "build.py",
-                "sha": "c116916442f0f7bc6b888df9fe1718af2a905d3a",
-                "size": 30699,
+                "sha": "a86d8bd34879486977b1d8d2b3a54bc9f45fb9d1",
+                "size": 30681,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/build.py",
                 "public_url": null
               }
@@ -705,8 +705,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/monophenomenalism_en-1.html",
-                "sha": "1f9bf13acf6339af797fb3572c62e2f93e496bcc",
-                "size": 17487,
+                "sha": "b93915bd5f81547627ba33db051f196868a4f041",
+                "size": 17483,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/monophenomenalism_en-1.html",
                 "public_url": null
               }
@@ -717,8 +717,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/monophenomenalism_en-2.html",
-                "sha": "1819336cb68d472ff640da9d9f70e8513f667b3c",
-                "size": 22498,
+                "sha": "0d32a46dd00c41ebd7e0862bed27ad16cf529a81",
+                "size": 22490,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/monophenomenalism_en-2.html",
                 "public_url": null
               }
@@ -729,8 +729,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/monophenomenalism_en-3.html",
-                "sha": "392b99b5ccd3506af93265e0034920b79f3b167b",
-                "size": 24153,
+                "sha": "da87cb5fbaa255f48118705f1ed77325c85ec775",
+                "size": 24145,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/monophenomenalism_en-3.html",
                 "public_url": null
               }
@@ -755,8 +755,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "build.py",
-                "sha": "c116916442f0f7bc6b888df9fe1718af2a905d3a",
-                "size": 30699,
+                "sha": "a86d8bd34879486977b1d8d2b3a54bc9f45fb9d1",
+                "size": 30681,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/build.py",
                 "public_url": null
               }
@@ -846,8 +846,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/monophenomenalism_en-1.html",
-                "sha": "1f9bf13acf6339af797fb3572c62e2f93e496bcc",
-                "size": 17487,
+                "sha": "b93915bd5f81547627ba33db051f196868a4f041",
+                "size": 17483,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/monophenomenalism_en-1.html",
                 "public_url": null
               }
@@ -858,8 +858,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/monophenomenalism_en-2.html",
-                "sha": "1819336cb68d472ff640da9d9f70e8513f667b3c",
-                "size": 22498,
+                "sha": "0d32a46dd00c41ebd7e0862bed27ad16cf529a81",
+                "size": 22490,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/monophenomenalism_en-2.html",
                 "public_url": null
               }
@@ -870,8 +870,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/monophenomenalism_en-3.html",
-                "sha": "392b99b5ccd3506af93265e0034920b79f3b167b",
-                "size": 24153,
+                "sha": "da87cb5fbaa255f48118705f1ed77325c85ec775",
+                "size": 24145,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/monophenomenalism_en-3.html",
                 "public_url": null
               }
@@ -896,8 +896,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "build.py",
-                "sha": "c116916442f0f7bc6b888df9fe1718af2a905d3a",
-                "size": 30699,
+                "sha": "a86d8bd34879486977b1d8d2b3a54bc9f45fb9d1",
+                "size": 30681,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/build.py",
                 "public_url": null
               }
@@ -987,8 +987,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/monophenomenalism_en-1.html",
-                "sha": "1f9bf13acf6339af797fb3572c62e2f93e496bcc",
-                "size": 17487,
+                "sha": "b93915bd5f81547627ba33db051f196868a4f041",
+                "size": 17483,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/monophenomenalism_en-1.html",
                 "public_url": null
               }
@@ -999,8 +999,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/monophenomenalism_en-2.html",
-                "sha": "1819336cb68d472ff640da9d9f70e8513f667b3c",
-                "size": 22498,
+                "sha": "0d32a46dd00c41ebd7e0862bed27ad16cf529a81",
+                "size": 22490,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/monophenomenalism_en-2.html",
                 "public_url": null
               }
@@ -1011,8 +1011,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/monophenomenalism_en-3.html",
-                "sha": "392b99b5ccd3506af93265e0034920b79f3b167b",
-                "size": 24153,
+                "sha": "da87cb5fbaa255f48118705f1ed77325c85ec775",
+                "size": 24145,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/monophenomenalism_en-3.html",
                 "public_url": null
               }
@@ -1037,8 +1037,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "build.py",
-                "sha": "c116916442f0f7bc6b888df9fe1718af2a905d3a",
-                "size": 30699,
+                "sha": "a86d8bd34879486977b1d8d2b3a54bc9f45fb9d1",
+                "size": 30681,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/build.py",
                 "public_url": null
               }
@@ -1209,8 +1209,8 @@
             "repository": "ProstoStone/Monophenomenalism",
             "branch": "main",
             "path": "model_en.txt",
-            "sha": "3b545dc29e3f1836297d90b1452c29f6afbd7890",
-            "size": 78338,
+            "sha": "81f7d2253d964e68e26b0d5cc6fc04c2c04803d0",
+            "size": 78294,
             "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/model_en.txt",
             "public_url": null
           }
@@ -1249,8 +1249,8 @@
             "repository": "ProstoStone/Monophenomenalism",
             "branch": "main",
             "path": "Model of the Phenomenon. English Translation. Draft v2.pdf",
-            "sha": "c2a808389e4593f1cc4bd640edc0557821998c67",
-            "size": 582808,
+            "sha": "4f80ca4e2ec63da5e8a10b97069fbe3d8c2eec6f",
+            "size": 582624,
             "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/Model%20of%20the%20Phenomenon.%20English%20Translation.%20Draft%20v2.pdf",
             "public_url": null
           }
@@ -1269,8 +1269,8 @@
             "repository": "ProstoStone/Monophenomenalism",
             "branch": "main",
             "path": "model-1.html",
-            "sha": "1f0c5cf8d1604bba29a147dae1991bc5423f5be3",
-            "size": 32375,
+            "sha": "701d82ef8a912774f014bbba89194645167a1b29",
+            "size": 32277,
             "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/model-1.html",
             "public_url": null
           }
@@ -1289,8 +1289,8 @@
             "repository": "ProstoStone/Monophenomenalism",
             "branch": "main",
             "path": "model-2.html",
-            "sha": "081837c3d9b7180b6992c031418fefa206ff31a2",
-            "size": 72201,
+            "sha": "ff726189c864788d31818d4720152fa91954cf62",
+            "size": 71719,
             "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/model-2.html",
             "public_url": null
           }
@@ -1309,8 +1309,8 @@
             "repository": "ProstoStone/Monophenomenalism",
             "branch": "main",
             "path": "model-3.html",
-            "sha": "b1d8aec631b6744dbf79f47023de7ae465199617",
-            "size": 49716,
+            "sha": "7450cb9ea8540385c0f47270f83928c31547f848",
+            "size": 49466,
             "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/model-3.html",
             "public_url": null
           }
@@ -1329,8 +1329,8 @@
             "repository": "ProstoStone/Monophenomenalism",
             "branch": "main",
             "path": "model.html",
-            "sha": "937c3662519f1c17dbc06a127ef9624feac61873",
-            "size": 125740,
+            "sha": "5faea76faddfb637a3be34664ff5c0f71ac66c75",
+            "size": 124918,
             "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/model.html",
             "public_url": null
           }
@@ -1349,8 +1349,8 @@
             "repository": "ProstoStone/Monophenomenalism",
             "branch": "main",
             "path": "model_en-1.html",
-            "sha": "25365848dca8870d5dc33883b22cb5fecf03f582",
-            "size": 29307,
+            "sha": "3fc278f993c62039f98c552a53131c76bc5ca9a3",
+            "size": 29291,
             "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/model_en-1.html",
             "public_url": null
           }
@@ -1369,8 +1369,8 @@
             "repository": "ProstoStone/Monophenomenalism",
             "branch": "main",
             "path": "model_en-2.html",
-            "sha": "f66c35f617d30135aed3d8756b6dc725b54935cd",
-            "size": 52604,
+            "sha": "f70e2d148b01c8bc98b292f3399c05954d186dd7",
+            "size": 52582,
             "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/model_en-2.html",
             "public_url": null
           }
@@ -1389,8 +1389,8 @@
             "repository": "ProstoStone/Monophenomenalism",
             "branch": "main",
             "path": "model_en-3.html",
-            "sha": "da51480c218501d6e25e8b336f5e5298b73071f7",
-            "size": 35691,
+            "sha": "b7a7204b6d18409876b2e1afe100f2319d0faddc",
+            "size": 35673,
             "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/model_en-3.html",
             "public_url": null
           }
@@ -1409,8 +1409,8 @@
             "repository": "ProstoStone/Monophenomenalism",
             "branch": "main",
             "path": "model_en.html",
-            "sha": "2da78eaca56a32e63edf8ce7b0ddcaab525d2960",
-            "size": 87845,
+            "sha": "9d0bbae096ea51a3aff058cba2b7692906c641ac",
+            "size": 87797,
             "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/model_en.html",
             "public_url": null
           }
@@ -1448,8 +1448,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/model-1.html",
-                "sha": "eed5e20b52d1f06265e2d53485302d1e2cb13daa",
-                "size": 20382,
+                "sha": "444d34c37cb6eccec27b5e0e25ec1f9e8f240417",
+                "size": 20284,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/model-1.html",
                 "public_url": null
               }
@@ -1460,8 +1460,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/model-2.html",
-                "sha": "8d9aa2ce478f243ff681b7f7ec42587e00dfbef8",
-                "size": 64601,
+                "sha": "ad69d4f7ee1c2ebc686a42b7f6eaf14a2b636e6c",
+                "size": 64119,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/model-2.html",
                 "public_url": null
               }
@@ -1472,8 +1472,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/model-3.html",
-                "sha": "866d4afb76fccea87986d4446048f6253934ac04",
-                "size": 45537,
+                "sha": "9937035ac676585c8dc6951e083a35fb30275d0b",
+                "size": 45287,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/model-3.html",
                 "public_url": null
               }
@@ -1498,8 +1498,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "build.py",
-                "sha": "c116916442f0f7bc6b888df9fe1718af2a905d3a",
-                "size": 30699,
+                "sha": "a86d8bd34879486977b1d8d2b3a54bc9f45fb9d1",
+                "size": 30681,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/build.py",
                 "public_url": null
               }
@@ -1589,8 +1589,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/model-1.html",
-                "sha": "eed5e20b52d1f06265e2d53485302d1e2cb13daa",
-                "size": 20382,
+                "sha": "444d34c37cb6eccec27b5e0e25ec1f9e8f240417",
+                "size": 20284,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/model-1.html",
                 "public_url": null
               }
@@ -1601,8 +1601,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/model-2.html",
-                "sha": "8d9aa2ce478f243ff681b7f7ec42587e00dfbef8",
-                "size": 64601,
+                "sha": "ad69d4f7ee1c2ebc686a42b7f6eaf14a2b636e6c",
+                "size": 64119,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/model-2.html",
                 "public_url": null
               }
@@ -1613,8 +1613,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/model-3.html",
-                "sha": "866d4afb76fccea87986d4446048f6253934ac04",
-                "size": 45537,
+                "sha": "9937035ac676585c8dc6951e083a35fb30275d0b",
+                "size": 45287,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/model-3.html",
                 "public_url": null
               }
@@ -1639,8 +1639,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "build.py",
-                "sha": "c116916442f0f7bc6b888df9fe1718af2a905d3a",
-                "size": 30699,
+                "sha": "a86d8bd34879486977b1d8d2b3a54bc9f45fb9d1",
+                "size": 30681,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/build.py",
                 "public_url": null
               }
@@ -1730,8 +1730,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/model-1.html",
-                "sha": "eed5e20b52d1f06265e2d53485302d1e2cb13daa",
-                "size": 20382,
+                "sha": "444d34c37cb6eccec27b5e0e25ec1f9e8f240417",
+                "size": 20284,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/model-1.html",
                 "public_url": null
               }
@@ -1742,8 +1742,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/model-2.html",
-                "sha": "8d9aa2ce478f243ff681b7f7ec42587e00dfbef8",
-                "size": 64601,
+                "sha": "ad69d4f7ee1c2ebc686a42b7f6eaf14a2b636e6c",
+                "size": 64119,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/model-2.html",
                 "public_url": null
               }
@@ -1754,8 +1754,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/model-3.html",
-                "sha": "866d4afb76fccea87986d4446048f6253934ac04",
-                "size": 45537,
+                "sha": "9937035ac676585c8dc6951e083a35fb30275d0b",
+                "size": 45287,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/model-3.html",
                 "public_url": null
               }
@@ -1780,8 +1780,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "build.py",
-                "sha": "c116916442f0f7bc6b888df9fe1718af2a905d3a",
-                "size": 30699,
+                "sha": "a86d8bd34879486977b1d8d2b3a54bc9f45fb9d1",
+                "size": 30681,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/build.py",
                 "public_url": null
               }
@@ -1871,8 +1871,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/model_en-1.html",
-                "sha": "10abca14f72afc3c31e9c4fd48cafec5e081c284",
-                "size": 16862,
+                "sha": "56c13790c29e2252475b416ae74248689bca7f26",
+                "size": 16846,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/model_en-1.html",
                 "public_url": null
               }
@@ -1883,8 +1883,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/model_en-2.html",
-                "sha": "06663cba3b6cf330497fb4ca649331298d2ddd90",
-                "size": 44569,
+                "sha": "61b70380d180ff2c47c0eeba4d688ae16abee5c9",
+                "size": 44547,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/model_en-2.html",
                 "public_url": null
               }
@@ -1895,8 +1895,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/model_en-3.html",
-                "sha": "688f8d8fd44cd5f5c7fd7a97cf38b94191c271ae",
-                "size": 31490,
+                "sha": "76a8a0ad2ef95975b3b786e57ee219e7832c26de",
+                "size": 31472,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/model_en-3.html",
                 "public_url": null
               }
@@ -1921,8 +1921,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "build.py",
-                "sha": "c116916442f0f7bc6b888df9fe1718af2a905d3a",
-                "size": 30699,
+                "sha": "a86d8bd34879486977b1d8d2b3a54bc9f45fb9d1",
+                "size": 30681,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/build.py",
                 "public_url": null
               }
@@ -2012,8 +2012,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/model_en-1.html",
-                "sha": "10abca14f72afc3c31e9c4fd48cafec5e081c284",
-                "size": 16862,
+                "sha": "56c13790c29e2252475b416ae74248689bca7f26",
+                "size": 16846,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/model_en-1.html",
                 "public_url": null
               }
@@ -2024,8 +2024,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/model_en-2.html",
-                "sha": "06663cba3b6cf330497fb4ca649331298d2ddd90",
-                "size": 44569,
+                "sha": "61b70380d180ff2c47c0eeba4d688ae16abee5c9",
+                "size": 44547,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/model_en-2.html",
                 "public_url": null
               }
@@ -2036,8 +2036,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/model_en-3.html",
-                "sha": "688f8d8fd44cd5f5c7fd7a97cf38b94191c271ae",
-                "size": 31490,
+                "sha": "76a8a0ad2ef95975b3b786e57ee219e7832c26de",
+                "size": 31472,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/model_en-3.html",
                 "public_url": null
               }
@@ -2062,8 +2062,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "build.py",
-                "sha": "c116916442f0f7bc6b888df9fe1718af2a905d3a",
-                "size": 30699,
+                "sha": "a86d8bd34879486977b1d8d2b3a54bc9f45fb9d1",
+                "size": 30681,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/build.py",
                 "public_url": null
               }
@@ -2153,8 +2153,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/model_en-1.html",
-                "sha": "10abca14f72afc3c31e9c4fd48cafec5e081c284",
-                "size": 16862,
+                "sha": "56c13790c29e2252475b416ae74248689bca7f26",
+                "size": 16846,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/model_en-1.html",
                 "public_url": null
               }
@@ -2165,8 +2165,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/model_en-2.html",
-                "sha": "06663cba3b6cf330497fb4ca649331298d2ddd90",
-                "size": 44569,
+                "sha": "61b70380d180ff2c47c0eeba4d688ae16abee5c9",
+                "size": 44547,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/model_en-2.html",
                 "public_url": null
               }
@@ -2177,8 +2177,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/model_en-3.html",
-                "sha": "688f8d8fd44cd5f5c7fd7a97cf38b94191c271ae",
-                "size": 31490,
+                "sha": "76a8a0ad2ef95975b3b786e57ee219e7832c26de",
+                "size": 31472,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/model_en-3.html",
                 "public_url": null
               }
@@ -2203,8 +2203,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "build.py",
-                "sha": "c116916442f0f7bc6b888df9fe1718af2a905d3a",
-                "size": 30699,
+                "sha": "a86d8bd34879486977b1d8d2b3a54bc9f45fb9d1",
+                "size": 30681,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/build.py",
                 "public_url": null
               }
@@ -2355,8 +2355,8 @@
             "repository": "ProstoStone/Monophenomenalism",
             "branch": "main",
             "path": "working_map_ru.txt",
-            "sha": "23adb71f246a1420721fe5795505da5622448432",
-            "size": 240821,
+            "sha": "ef1f4b091c1c5e53dd23600d55363adc8f6836a3",
+            "size": 240511,
             "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/working_map_ru.txt",
             "public_url": null
           }
@@ -2375,8 +2375,8 @@
             "repository": "ProstoStone/Monophenomenalism",
             "branch": "main",
             "path": "working_map_en.txt",
-            "sha": "f83b511d0444176b43d437933d703c5fef931fe1",
-            "size": 141876,
+            "sha": "17df90710835480de5a79634e37f7fd241d03a7f",
+            "size": 141788,
             "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/working_map_en.txt",
             "public_url": null
           }
@@ -2395,8 +2395,8 @@
             "repository": "ProstoStone/Monophenomenalism",
             "branch": "main",
             "path": "working_map.pdf",
-            "sha": "b7c123ce8953c7a00ba378689ffbd3fa11f404b6",
-            "size": 1169251,
+            "sha": "42e80aebd46f18c40a252fd0c9755e8750b634b7",
+            "size": 1304778,
             "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/working_map.pdf",
             "public_url": null
           }
@@ -2415,8 +2415,8 @@
             "repository": "ProstoStone/Monophenomenalism",
             "branch": "main",
             "path": "working_map_en.pdf",
-            "sha": "718417069a482de762fceeea5857a6ec62984d93",
-            "size": 1045402,
+            "sha": "36b36e79dee6451c4c3b2a183d33bdd662a6e1d5",
+            "size": 1045487,
             "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/working_map_en.pdf",
             "public_url": null
           }
@@ -2435,8 +2435,8 @@
             "repository": "ProstoStone/Monophenomenalism",
             "branch": "main",
             "path": "working_map-1.html",
-            "sha": "22648c8931c4c24431580e944f28b12d556a4d69",
-            "size": 83687,
+            "sha": "ad6945da7ec8634abd9021886d28f40ba616aa41",
+            "size": 83555,
             "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/working_map-1.html",
             "public_url": null
           }
@@ -2455,8 +2455,8 @@
             "repository": "ProstoStone/Monophenomenalism",
             "branch": "main",
             "path": "working_map-2.html",
-            "sha": "3413d4c22844989c2a142745895bb32ee3c5e7ab",
-            "size": 125204,
+            "sha": "f3769f4e23135885a9b963a78bb6fb4338b8bb22",
+            "size": 125076,
             "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/working_map-2.html",
             "public_url": null
           }
@@ -2475,8 +2475,8 @@
             "repository": "ProstoStone/Monophenomenalism",
             "branch": "main",
             "path": "working_map-3.html",
-            "sha": "46064b39f21809420a20a0c8f05e4347fb101a51",
-            "size": 90354,
+            "sha": "c70bda92e52e07f03f6098235c996299900b61be",
+            "size": 90270,
             "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/working_map-3.html",
             "public_url": null
           }
@@ -2495,8 +2495,8 @@
             "repository": "ProstoStone/Monophenomenalism",
             "branch": "main",
             "path": "working_map_en-1.html",
-            "sha": "3a8ca282735c12cc454e30efae15a5a4ddfd7c0e",
-            "size": 59805,
+            "sha": "e54de111162067fa7ca65555de923e25609365c9",
+            "size": 59747,
             "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/working_map_en-1.html",
             "public_url": null
           }
@@ -2515,8 +2515,8 @@
             "repository": "ProstoStone/Monophenomenalism",
             "branch": "main",
             "path": "working_map_en-2.html",
-            "sha": "d98a2cf3701b41cc06872ecf3d28723b5d84448f",
-            "size": 85601,
+            "sha": "3f9bc2313de9178452b3a98d5f962516e251700e",
+            "size": 85581,
             "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/working_map_en-2.html",
             "public_url": null
           }
@@ -2535,8 +2535,8 @@
             "repository": "ProstoStone/Monophenomenalism",
             "branch": "main",
             "path": "working_map_en-3.html",
-            "sha": "d8bc90816663b7b7210219d8dcf27932cbb78b61",
-            "size": 62920,
+            "sha": "35a7d8f4eda1670b277a64c8652bd3754b7a4a8e",
+            "size": 62888,
             "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/working_map_en-3.html",
             "public_url": null
           }
@@ -2574,8 +2574,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/working_map-1.html",
-                "sha": "221c97024da977dac1fce7d941b41c5e3e772560",
-                "size": 82594,
+                "sha": "352b104d4a1c6ea18f657f9531de5eeac5e771ef",
+                "size": 82462,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/working_map-1.html",
                 "public_url": null
               }
@@ -2586,8 +2586,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/working_map-2.html",
-                "sha": "bdab26f3af546946c239c1e32f9af4b12ae74004",
-                "size": 124804,
+                "sha": "34bd29a6e07d0888301cb48192445ccaa9afa05d",
+                "size": 124676,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/working_map-2.html",
                 "public_url": null
               }
@@ -2598,8 +2598,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/working_map-3.html",
-                "sha": "9f2a1762343f469d12f19b02a239d5d2523224b8",
-                "size": 89954,
+                "sha": "ac27ac850a9b419e37a3221373b5ef085d329b5b",
+                "size": 89870,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/working_map-3.html",
                 "public_url": null
               }
@@ -2624,8 +2624,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "build.py",
-                "sha": "c116916442f0f7bc6b888df9fe1718af2a905d3a",
-                "size": 30699,
+                "sha": "a86d8bd34879486977b1d8d2b3a54bc9f45fb9d1",
+                "size": 30681,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/build.py",
                 "public_url": null
               }
@@ -2715,8 +2715,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/working_map-1.html",
-                "sha": "221c97024da977dac1fce7d941b41c5e3e772560",
-                "size": 82594,
+                "sha": "352b104d4a1c6ea18f657f9531de5eeac5e771ef",
+                "size": 82462,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/working_map-1.html",
                 "public_url": null
               }
@@ -2727,8 +2727,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/working_map-2.html",
-                "sha": "bdab26f3af546946c239c1e32f9af4b12ae74004",
-                "size": 124804,
+                "sha": "34bd29a6e07d0888301cb48192445ccaa9afa05d",
+                "size": 124676,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/working_map-2.html",
                 "public_url": null
               }
@@ -2739,8 +2739,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/working_map-3.html",
-                "sha": "9f2a1762343f469d12f19b02a239d5d2523224b8",
-                "size": 89954,
+                "sha": "ac27ac850a9b419e37a3221373b5ef085d329b5b",
+                "size": 89870,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/working_map-3.html",
                 "public_url": null
               }
@@ -2765,8 +2765,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "build.py",
-                "sha": "c116916442f0f7bc6b888df9fe1718af2a905d3a",
-                "size": 30699,
+                "sha": "a86d8bd34879486977b1d8d2b3a54bc9f45fb9d1",
+                "size": 30681,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/build.py",
                 "public_url": null
               }
@@ -2856,8 +2856,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/working_map-1.html",
-                "sha": "221c97024da977dac1fce7d941b41c5e3e772560",
-                "size": 82594,
+                "sha": "352b104d4a1c6ea18f657f9531de5eeac5e771ef",
+                "size": 82462,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/working_map-1.html",
                 "public_url": null
               }
@@ -2868,8 +2868,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/working_map-2.html",
-                "sha": "bdab26f3af546946c239c1e32f9af4b12ae74004",
-                "size": 124804,
+                "sha": "34bd29a6e07d0888301cb48192445ccaa9afa05d",
+                "size": 124676,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/working_map-2.html",
                 "public_url": null
               }
@@ -2880,8 +2880,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/working_map-3.html",
-                "sha": "9f2a1762343f469d12f19b02a239d5d2523224b8",
-                "size": 89954,
+                "sha": "ac27ac850a9b419e37a3221373b5ef085d329b5b",
+                "size": 89870,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/working_map-3.html",
                 "public_url": null
               }
@@ -2906,8 +2906,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "build.py",
-                "sha": "c116916442f0f7bc6b888df9fe1718af2a905d3a",
-                "size": 30699,
+                "sha": "a86d8bd34879486977b1d8d2b3a54bc9f45fb9d1",
+                "size": 30681,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/build.py",
                 "public_url": null
               }
@@ -2997,8 +2997,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/working_map_en-1.html",
-                "sha": "bdf63725a501597846899954e9aae7bb6526f32c",
-                "size": 58843,
+                "sha": "47cf8063cc25623e377ae3d3da6dd025e6c4beaf",
+                "size": 58785,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/working_map_en-1.html",
                 "public_url": null
               }
@@ -3009,8 +3009,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/working_map_en-2.html",
-                "sha": "5c8f304e0e5c797106bb238b005bb50d810ec6f6",
-                "size": 85227,
+                "sha": "e57bbbb67ab3bfca4b297d5bde17c9eb0a10edc5",
+                "size": 85207,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/working_map_en-2.html",
                 "public_url": null
               }
@@ -3021,8 +3021,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/working_map_en-3.html",
-                "sha": "75fa2cd71a7fbf5ac5b3089b60de5e70736b8522",
-                "size": 62523,
+                "sha": "94af4d42cba5e5796731fe0aaea7fa6df83f1213",
+                "size": 62491,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/working_map_en-3.html",
                 "public_url": null
               }
@@ -3047,8 +3047,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "build.py",
-                "sha": "c116916442f0f7bc6b888df9fe1718af2a905d3a",
-                "size": 30699,
+                "sha": "a86d8bd34879486977b1d8d2b3a54bc9f45fb9d1",
+                "size": 30681,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/build.py",
                 "public_url": null
               }
@@ -3138,8 +3138,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/working_map_en-1.html",
-                "sha": "bdf63725a501597846899954e9aae7bb6526f32c",
-                "size": 58843,
+                "sha": "47cf8063cc25623e377ae3d3da6dd025e6c4beaf",
+                "size": 58785,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/working_map_en-1.html",
                 "public_url": null
               }
@@ -3150,8 +3150,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/working_map_en-2.html",
-                "sha": "5c8f304e0e5c797106bb238b005bb50d810ec6f6",
-                "size": 85227,
+                "sha": "e57bbbb67ab3bfca4b297d5bde17c9eb0a10edc5",
+                "size": 85207,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/working_map_en-2.html",
                 "public_url": null
               }
@@ -3162,8 +3162,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/working_map_en-3.html",
-                "sha": "75fa2cd71a7fbf5ac5b3089b60de5e70736b8522",
-                "size": 62523,
+                "sha": "94af4d42cba5e5796731fe0aaea7fa6df83f1213",
+                "size": 62491,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/working_map_en-3.html",
                 "public_url": null
               }
@@ -3188,8 +3188,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "build.py",
-                "sha": "c116916442f0f7bc6b888df9fe1718af2a905d3a",
-                "size": 30699,
+                "sha": "a86d8bd34879486977b1d8d2b3a54bc9f45fb9d1",
+                "size": 30681,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/build.py",
                 "public_url": null
               }
@@ -3279,8 +3279,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/working_map_en-1.html",
-                "sha": "bdf63725a501597846899954e9aae7bb6526f32c",
-                "size": 58843,
+                "sha": "47cf8063cc25623e377ae3d3da6dd025e6c4beaf",
+                "size": 58785,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/working_map_en-1.html",
                 "public_url": null
               }
@@ -3291,8 +3291,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/working_map_en-2.html",
-                "sha": "5c8f304e0e5c797106bb238b005bb50d810ec6f6",
-                "size": 85227,
+                "sha": "e57bbbb67ab3bfca4b297d5bde17c9eb0a10edc5",
+                "size": 85207,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/working_map_en-2.html",
                 "public_url": null
               }
@@ -3303,8 +3303,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "originals/working_map_en-3.html",
-                "sha": "75fa2cd71a7fbf5ac5b3089b60de5e70736b8522",
-                "size": 62523,
+                "sha": "94af4d42cba5e5796731fe0aaea7fa6df83f1213",
+                "size": 62491,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/originals/working_map_en-3.html",
                 "public_url": null
               }
@@ -3329,8 +3329,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "build.py",
-                "sha": "c116916442f0f7bc6b888df9fe1718af2a905d3a",
-                "size": 30699,
+                "sha": "a86d8bd34879486977b1d8d2b3a54bc9f45fb9d1",
+                "size": 30681,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/build.py",
                 "public_url": null
               }

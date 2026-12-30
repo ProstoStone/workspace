@@ -2029,7 +2029,7 @@
       "editions": {
         "ru": {
           "path": "content/about.md",
-          "sha": "a4c1783c0545c11b7b7be589e9351fa8653de21c",
+          "sha": "587b73d6b54fb7e9f2782c3185969e7c8583245b",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/about.md",
           "public_url": "https://prostostone.github.io/yavlenie/about/",
           "publication_kind": "generated"
@@ -2051,14 +2051,14 @@
       "editions": {
         "ru": {
           "path": "content/advaita-monophenomenalism.md",
-          "sha": "a95de9d07f1a16b63461b60bb53b98d9e39c24fe",
+          "sha": "d7ad2aee24d389c42b10a73d6562e6fdbacf4032",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/advaita-monophenomenalism.md",
           "public_url": "https://prostostone.github.io/yavlenie/advaita-monophenomenalism/",
           "publication_kind": "generated"
         },
         "en": {
           "path": "content/en/advaita-monophenomenalism.md",
-          "sha": "184faf3856bac03417ffae1cfadefc4e9f6b129e",
+          "sha": "58641e591228e0f423aedd0a7f02a196e83a41b9",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/advaita-monophenomenalism.md",
           "public_url": "https://prostostone.github.io/yavlenie/en/advaita-monophenomenalism/",
           "publication_kind": "generated"
@@ -2073,14 +2073,14 @@
       "editions": {
         "ru": {
           "path": "content/after-ubermensch.md",
-          "sha": "1d6835d5b5394738dabf284f602f938438a8e035",
+          "sha": "3baaf5209c9dccd67834dd43e488b3b25ce89d9d",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/after-ubermensch.md",
           "public_url": "https://prostostone.github.io/yavlenie/after-ubermensch/",
           "publication_kind": "generated"
         },
         "en": {
           "path": "content/en/after-ubermensch.md",
-          "sha": "8c7f34c80cceca15f8946fda21233cc2109577de",
+          "sha": "059a9c250bc14f822717dd79b24e22fe157e2978",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/after-ubermensch.md",
           "public_url": "https://prostostone.github.io/yavlenie/en/after-ubermensch/",
           "publication_kind": "generated"
@@ -2095,14 +2095,14 @@
       "editions": {
         "ru": {
           "path": "content/bol-ne-vydumka.md",
-          "sha": "758fc92cf5dd3386861bbcb61954111823711933",
+          "sha": "27f2a83bacd68a25ec81e5fe3ac30b716d542c92",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/bol-ne-vydumka.md",
           "public_url": "https://prostostone.github.io/yavlenie/bol-ne-vydumka/",
           "publication_kind": "generated"
         },
         "en": {
           "path": "content/en/bol-ne-vydumka.md",
-          "sha": "8feeb27959fa5c8bb6933591a7c7f311d4c23e81",
+          "sha": "ca1f8bad2fc07c68409433abe4a82196f895b6f5",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/bol-ne-vydumka.md",
           "public_url": "https://prostostone.github.io/yavlenie/en/bol-ne-vydumka/",
           "publication_kind": "generated"
@@ -2117,14 +2117,14 @@
       "editions": {
         "ru": {
           "path": "content/buddhism-monophenomenalism.md",
-          "sha": "e408ca98e40218a588e1883d3cff7a59fb8ba8f3",
+          "sha": "15e4cd2928523b0b43a2f4114a413ed4d53619b6",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/buddhism-monophenomenalism.md",
           "public_url": "https://prostostone.github.io/yavlenie/buddhism-monophenomenalism/",
           "publication_kind": "generated"
         },
         "en": {
           "path": "content/en/buddhism-monophenomenalism.md",
-          "sha": "2b091497cda7e6fe211a4f5eddf6f2548e7a3a26",
+          "sha": "c480bc94085749ae10ec9e9795d55f152fbfdc2a",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/buddhism-monophenomenalism.md",
           "public_url": "https://prostostone.github.io/yavlenie/en/buddhism-monophenomenalism/",
           "publication_kind": "generated"
@@ -2139,14 +2139,14 @@
       "editions": {
         "ru": {
           "path": "content/daoism-monophenomenalism.md",
-          "sha": "6a5935f5e250fbbbc2d94870f0deb03e1424da41",
+          "sha": "10a5f9226c334e47179f877863dafec12f94cd86",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/daoism-monophenomenalism.md",
           "public_url": "https://prostostone.github.io/yavlenie/daoism-monophenomenalism/",
           "publication_kind": "generated"
         },
         "en": {
           "path": "content/en/daoism-monophenomenalism.md",
-          "sha": "95c8e0225dcf6d0b2ae9ebc3eb9f5c0ce7098952",
+          "sha": "51c3f6f6abbe6de86782af2ec5c4580fab596c91",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/daoism-monophenomenalism.md",
           "public_url": "https://prostostone.github.io/yavlenie/en/daoism-monophenomenalism/",
           "publication_kind": "generated"
@@ -2161,14 +2161,14 @@
       "editions": {
         "en": {
           "path": "content/en/fear.md",
-          "sha": "5f98be3ad7ea8b93c4e7301cae58717128ea75f0",
+          "sha": "281351fc8ad21e3cdf08c5c7a468129f3be6bddb",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/fear.md",
           "public_url": "https://prostostone.github.io/yavlenie/en/fear/",
           "publication_kind": "generated"
         },
         "ru": {
           "path": "content/fear.md",
-          "sha": "20ca8e155973b564897b2c2c00f522d6f4a88258",
+          "sha": "972ea72387d9e167e65c3f3b0a79a0823201d4cd",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/fear.md",
           "public_url": "https://prostostone.github.io/yavlenie/fear/",
           "publication_kind": "generated"
@@ -2183,14 +2183,14 @@
       "editions": {
         "en": {
           "path": "content/en/freedom.md",
-          "sha": "8ee793189eddbd9e33192adc3a8fe8ca93e5a641",
+          "sha": "f470b3f0b7d8b84e69188ccd788aa288ab80970c",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/freedom.md",
           "public_url": "https://prostostone.github.io/yavlenie/en/freedom/",
           "publication_kind": "generated"
         },
         "ru": {
           "path": "content/freedom.md",
-          "sha": "fdc1149219d67a7d49d6b6a40548e12314ccee68",
+          "sha": "41e2a7e6b64faa3426714f086ed597e5c324ca8e",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/freedom.md",
           "public_url": "https://prostostone.github.io/yavlenie/freedom/",
           "publication_kind": "generated"
@@ -2205,14 +2205,14 @@
       "editions": {
         "en": {
           "path": "content/en/glossary.md",
-          "sha": "09788e3ea5a1c59a2a35448d84d6804bf70c2216",
+          "sha": "fb879a2eebd3b7743edf48c95fe9ba101685d1a3",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/glossary.md",
           "public_url": "https://prostostone.github.io/yavlenie/en/glossary/",
           "publication_kind": "generated"
         },
         "ru": {
           "path": "content/glossary.md",
-          "sha": "3c96a928e21810569ce36ece2065c6ff4165ed84",
+          "sha": "46c261d738d186e1a1d95612662fb598d6dbfc74",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/glossary.md",
           "public_url": "https://prostostone.github.io/yavlenie/glossary/",
           "publication_kind": "generated"
@@ -2234,7 +2234,7 @@
         },
         "ru": {
           "path": "content/gradient.md",
-          "sha": "37e1a71ad1feff33534755986a7f8face465a2ca",
+          "sha": "2fd5047d84175d2cc654f670be01c93009a4c52b",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/gradient.md",
           "public_url": "https://prostostone.github.io/yavlenie/gradient/",
           "publication_kind": "generated"
@@ -2249,14 +2249,14 @@
       "editions": {
         "en": {
           "path": "content/en/mistakes.md",
-          "sha": "9e470f5f91f8c92b6320d4c3508b049cee3e4b5a",
+          "sha": "51dae26f1153b4a4dd07019a6e65ab1c21f8117f",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/mistakes.md",
           "public_url": "https://prostostone.github.io/yavlenie/en/mistakes/",
           "publication_kind": "generated"
         },
         "ru": {
           "path": "content/mistakes.md",
-          "sha": "66a044e01341070015f46a513f2c152995ba8221",
+          "sha": "d55910027cce82116d7ba3c70bacc0b16bc611e6",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/mistakes.md",
           "public_url": "https://prostostone.github.io/yavlenie/mistakes/",
           "publication_kind": "generated"
@@ -2271,14 +2271,14 @@
       "editions": {
         "en": {
           "path": "content/en/monophenomenalism-boundaries.md",
-          "sha": "d6f7d38065b63b94add8b448c8cf73edda673e7c",
+          "sha": "261d4785304a28f5263ebb727eb99c03068c8e2a",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/monophenomenalism-boundaries.md",
           "public_url": "https://prostostone.github.io/yavlenie/en/monophenomenalism-boundaries/",
           "publication_kind": "generated"
         },
         "ru": {
           "path": "content/monophenomenalism-boundaries.md",
-          "sha": "953828732909b34d6630a6512a6b25373ccf6b29",
+          "sha": "b64b36afe0f129910a4d9220abda3010c88d1cd5",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/monophenomenalism-boundaries.md",
           "public_url": "https://prostostone.github.io/yavlenie/monophenomenalism-boundaries/",
           "publication_kind": "generated"
@@ -2293,14 +2293,14 @@
       "editions": {
         "en": {
           "path": "content/en/nihilism-without-verdict.md",
-          "sha": "d78966c5fd96bd281c72d07092bfeaa6fb275834",
+          "sha": "44641c8f9fb89626049a979f37f86e3947df9de9",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/nihilism-without-verdict.md",
           "public_url": "https://prostostone.github.io/yavlenie/en/nihilism-without-verdict/",
           "publication_kind": "generated"
         },
         "ru": {
           "path": "content/nihilism-without-verdict.md",
-          "sha": "b365937e3eca42eafea259dc0730574f523c40ac",
+          "sha": "09da9ede48128a0193f33ebad1e8acd11de323e5",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/nihilism-without-verdict.md",
           "public_url": "https://prostostone.github.io/yavlenie/nihilism-without-verdict/",
           "publication_kind": "generated"
@@ -2322,7 +2322,7 @@
         },
         "ru": {
           "path": "content/odno-ne-znachit-odinakovo.md",
-          "sha": "6c006d0c28da26610ec3b597b11e9b4f66a25d86",
+          "sha": "4cacd236b1414e3e484e64c91102d46a9fed8a9f",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/odno-ne-znachit-odinakovo.md",
           "public_url": "https://prostostone.github.io/yavlenie/odno-ne-znachit-odinakovo/",
           "publication_kind": "generated"
@@ -2337,14 +2337,14 @@
       "editions": {
         "en": {
           "path": "content/en/start.md",
-          "sha": "519deff384b528eda7f55a89c2a834e7477bcdf2",
+          "sha": "c75342b9305327164c2fde6536dfc6a60deedd82",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/start.md",
           "public_url": "https://prostostone.github.io/yavlenie/en/start/",
           "publication_kind": "generated"
         },
         "ru": {
           "path": "content/start.md",
-          "sha": "2bf5b427772a55d5f010bfedb8ee68e793ae9715",
+          "sha": "4715f1ce0ef5b9e58809c4f637c2c8cbe5b49ecb",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/start.md",
           "public_url": "https://prostostone.github.io/yavlenie/start/",
           "publication_kind": "generated"
@@ -2359,14 +2359,14 @@
       "editions": {
         "en": {
           "path": "content/en/weightlessness.md",
-          "sha": "17c3fd9774e722d302c779e40daefecfb86e16dc",
+          "sha": "2af0df679b3b91efddc91b29a4a4c939534b4114",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/weightlessness.md",
           "public_url": "https://prostostone.github.io/yavlenie/en/weightlessness/",
           "publication_kind": "generated"
         },
         "ru": {
           "path": "content/weightlessness.md",
-          "sha": "acd4081ca86dd6c4d0d87f2acf148840431387ff",
+          "sha": "4ccb56917b407ff86d63c422571bae6dd6544dca",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/weightlessness.md",
           "public_url": "https://prostostone.github.io/yavlenie/weightlessness/",
           "publication_kind": "generated"
@@ -2381,14 +2381,14 @@
       "editions": {
         "en": {
           "path": "content/en/ya-mir-drugie.md",
-          "sha": "d7aea1ed9543abc018d70b15139707effd66df06",
+          "sha": "3ea7a6deac755d894cf601269e6340cbc29f6438",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/ya-mir-drugie.md",
           "public_url": "https://prostostone.github.io/yavlenie/en/ya-mir-drugie/",
           "publication_kind": "generated"
         },
         "ru": {
           "path": "content/ya-mir-drugie.md",
-          "sha": "e212757dbaa67c4174efc67669e7b311ad613240",
+          "sha": "596a2de720ce42693db318c19192153e7eff7148",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/ya-mir-drugie.md",
           "public_url": "https://prostostone.github.io/yavlenie/ya-mir-drugie/",
           "publication_kind": "generated"
@@ -2403,14 +2403,14 @@
       "editions": {
         "en": {
           "path": "content/en/ya-ne-nuzhno-ustranyat.md",
-          "sha": "0888981d7e096e459f82d691ee2d8574e526699c",
+          "sha": "c303f54c4745537166f89ff560126dfc118e1d16",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/ya-ne-nuzhno-ustranyat.md",
           "public_url": "https://prostostone.github.io/yavlenie/en/ya-ne-nuzhno-ustranyat/",
           "publication_kind": "generated"
         },
         "ru": {
           "path": "content/ya-ne-nuzhno-ustranyat.md",
-          "sha": "622904da37ce6395c2caf868162f4a7a7ba7f588",
+          "sha": "ed3fec64c5361b4a917a9e88bf6e402a54c69cd5",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/ya-ne-nuzhno-ustranyat.md",
           "public_url": "https://prostostone.github.io/yavlenie/ya-ne-nuzhno-ustranyat/",
           "publication_kind": "generated"
@@ -2425,14 +2425,14 @@
       "editions": {
         "en": {
           "path": "content/en/yavlenie-chto-znachit-eto-slovo.md",
-          "sha": "ca95975f4476451626c4fdc397b6dfac7141be24",
+          "sha": "105c01ae02f61ffb7532cb2472540a3fc7de94cf",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/yavlenie-chto-znachit-eto-slovo.md",
           "public_url": "https://prostostone.github.io/yavlenie/en/yavlenie-chto-znachit-eto-slovo/",
           "publication_kind": "generated"
         },
         "ru": {
           "path": "content/yavlenie-chto-znachit-eto-slovo.md",
-          "sha": "41150bc1548a20759025e06063baa351bbaa05c8",
+          "sha": "d2ff16ccaefdb67471f421a08644a672cbb4b9fc",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/yavlenie-chto-znachit-eto-slovo.md",
           "public_url": "https://prostostone.github.io/yavlenie/yavlenie-chto-znachit-eto-slovo/",
           "publication_kind": "generated"
@@ -2454,7 +2454,7 @@
         },
         "ru": {
           "path": "content/zen-monophenomenalism.md",
-          "sha": "ed83f18306ce9cd2b6e72cbc00ac063b39a0a17b",
+          "sha": "422a006a364a1e9da8e2e3d81041dbd48808fa8b",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/zen-monophenomenalism.md",
           "public_url": "https://prostostone.github.io/yavlenie/zen-monophenomenalism/",
           "publication_kind": "generated"
