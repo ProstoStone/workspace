@@ -1989,13 +1989,13 @@
       "editions": {
         "ru": {
           "path": "50.html",
-          "sha": "90f6cfbe420e01930bf0bae8748973aa416b191e",
+          "sha": "9ba5e2441ba7f2692938d63f35c85b9dda6496c6",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/50.html",
           "public_url": "https://prostostone.github.io/second-reading/50.html"
         },
         "en": {
           "path": "en/50.html",
-          "sha": "16bdf1dcc0a181bc0b649c393f810196a4c5e113",
+          "sha": "cff96d64e3734f6b2499b0920f79747a5c6bba5a",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/50.html",
           "public_url": "https://prostostone.github.io/second-reading/en/50.html"
         }
@@ -2168,7 +2168,7 @@
         },
         "ru": {
           "path": "content/fear.md",
-          "sha": "b8068386261f84162f7b01d5b170adf1bf6462ef",
+          "sha": "20ca8e155973b564897b2c2c00f522d6f4a88258",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/fear.md",
           "public_url": "https://prostostone.github.io/yavlenie/fear/",
           "publication_kind": "generated"
@@ -2249,14 +2249,14 @@
       "editions": {
         "en": {
           "path": "content/en/mistakes.md",
-          "sha": "b5fe740eb53069ff5998a129437d38b5d4ec64b5",
+          "sha": "9e470f5f91f8c92b6320d4c3508b049cee3e4b5a",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/mistakes.md",
           "public_url": "https://prostostone.github.io/yavlenie/en/mistakes/",
           "publication_kind": "generated"
         },
         "ru": {
           "path": "content/mistakes.md",
-          "sha": "5fcdebbd891362cfb0b3010121126ae3a8f352fc",
+          "sha": "66a044e01341070015f46a513f2c152995ba8221",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/mistakes.md",
           "public_url": "https://prostostone.github.io/yavlenie/mistakes/",
           "publication_kind": "generated"
