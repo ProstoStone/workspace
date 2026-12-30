@@ -1,4 +1,4 @@
-# Монофеноменализм — Воркспейс / Monophenomenalism — Workspace
+# Монофеноменализм - Воркспейс / Monophenomenalism - Workspace
 
 Профессиональная документация экосистемы для разработчиков, исследователей, ИИ и автоматизированных систем. / Professional ecosystem documentation for developers, researchers, AI and automated systems.
 

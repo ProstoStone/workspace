@@ -9,14 +9,14 @@
 Назначение: дать разработчику и ИИ готовый перечень известных файлов и зависимостей перед изменением произведения. Это инструмент планирования, не автоматическая замена текстов.
 
 Источники и файлы:
-- registry/repositories.json — зарегистрированные проекты и их адреса.
-- registry/works.json — редактируемый смысловой реестр: идентификатор работы, язык, формат, роль, URL, путь, действие и сборочные зависимости.
-- scripts/inventory.py — сканирует публичные репозитории ProstoStone, их основные ветки и деревья файлов. Новые проекты отмечает pending_review.
-- registry/files.json — генерируемый инвентарь; SHA, путь, ветка, размер, GitHub URL. Публичный URL не выводится автоматически из пути.
-- registry/inventory-changes.json — изменения относительно предыдущего успешного снимка.
-- scripts/reconcile.py — подхватывает HTML-представления из corpus.json библиотеки, читательские TXT/PDF из опубликованных RU/EN catalog.json «Явления» и связанные проекты из projects/catalog.json (проверяет SHA двух исходных каталогов); сопоставляет представления с files.json.
-- registry/work-update-plans.json — генерируемые планы по произведениям, включая найденные и отсутствующие пути.
-- .github/workflows/inventory.yml — ручной и ежечасный запуск сканера и сверки; публикация результатов коммитом.
+- registry/repositories.json - зарегистрированные проекты и их адреса.
+- registry/works.json - редактируемый смысловой реестр: идентификатор работы, язык, формат, роль, URL, путь, действие и сборочные зависимости.
+- scripts/inventory.py - сканирует публичные репозитории ProstoStone, их основные ветки и деревья файлов. Новые проекты отмечает pending_review.
+- registry/files.json - генерируемый инвентарь; SHA, путь, ветка, размер, GitHub URL. Публичный URL не выводится автоматически из пути.
+- registry/inventory-changes.json - изменения относительно предыдущего успешного снимка.
+- scripts/reconcile.py - подхватывает HTML-представления из corpus.json библиотеки, читательские TXT/PDF из опубликованных RU/EN catalog.json «Явления» и связанные проекты из projects/catalog.json (проверяет SHA двух исходных каталогов); сопоставляет представления с files.json.
+- registry/work-update-plans.json - генерируемые планы по произведениям, включая найденные и отсутствующие пути.
+- .github/workflows/inventory.yml - ручной и ежечасный запуск сканера и сверки; публикация результатов коммитом.
 
 При обновлении «Модели явления» используется запись id model в work-update-plans.json. Проверке подлежат дата инвентаря и все значения inventory_status. found означает только существование пути, не совпадение версии. not_found требует исследования, не удаления записи. Проверке подлежат оригиналы, язык, версия и содержимое. Действия: replace для оригиналов, rebuild_or_replace для представлений, verify_and_sync для читательских копий; review_not_replace для связанных проектов. Исторические ссылки и независимые исследования не переписываются автоматически. После изменений актуализируются соответствующие исходные каталоги или ручные записи works.json, выполняется сверка и проверяются опубликованные версии и содержание.
 
@@ -26,14 +26,14 @@
 <!-- en -->
 Purpose: provide developers and AI with known files and dependencies before changing a work. This is a planning tool, not an automatic text replacement mechanism.
 
-- registry/repositories.json — registered projects.
-- registry/works.json — editable semantic registry: stable work ID, language, format, role, URL, path, action and build inputs.
-- scripts/inventory.py — scans public ProstoStone repositories, default branches and file trees; new projects are pending_review.
-- registry/files.json — generated inventory: SHA, path, branch, size and GitHub URL; public URLs are not inferred.
-- registry/inventory-changes.json — changes since the previous successful snapshot.
-- scripts/reconcile.py — derives HTML renditions from library corpus.json, reading TXT/PDF addresses from the published Russian and English Yavlenie catalog.json files, and review-only projects from projects/catalog.json (verifies source SHA for both tracked catalogues). Matches representations against files.json.
-- registry/work-update-plans.json — generated plans with found and missing paths.
-- .github/workflows/inventory.yml — hourly and manual scan and reconciliation, publishing results by commit.
+- registry/repositories.json - registered projects.
+- registry/works.json - editable semantic registry: stable work ID, language, format, role, URL, path, action and build inputs.
+- scripts/inventory.py - scans public ProstoStone repositories, default branches and file trees; new projects are pending_review.
+- registry/files.json - generated inventory: SHA, path, branch, size and GitHub URL; public URLs are not inferred.
+- registry/inventory-changes.json - changes since the previous successful snapshot.
+- scripts/reconcile.py - derives HTML renditions from library corpus.json, reading TXT/PDF addresses from the published Russian and English Yavlenie catalog.json files, and review-only projects from projects/catalog.json (verifies source SHA for both tracked catalogues). Matches representations against files.json.
+- registry/work-update-plans.json - generated plans with found and missing paths.
+- .github/workflows/inventory.yml - hourly and manual scan and reconciliation, publishing results by commit.
 
 Updates to the Model of the Phenomenon use the model entry in work-update-plans.json. Inventory date and statuses require verification. found confirms path existence only, not version parity; investigate not_found rather than deleting records. Language, version and content require verification. Actions are replace for originals, rebuild_or_replace for renditions, verify_and_sync for reading copies and review_not_replace for related projects. Historical citations and independent research are not rewritten automatically. Update the relevant source catalogues or curated works.json entries, rerun reconciliation and verify published editions and content.
 
@@ -59,7 +59,7 @@ registry-ui.js renders file inventory and update plans in index.html. The interf
 <!-- both -->
 
 <!-- ru -->
-Читательские HTML/TXT/PDF-версии «Явления» создаются при сборке, поэтому пути итоговых файлов отсутствуют в исходной ветке. TXT/PDF берутся из опубликованных каталогов по соответствующей HTML-версии и языку, без отдельного ручного списка. Запись `publication_kind: generated` отдельно хранит `output_path`, `source_paths` (три части соответствующего языка), `generator_paths` и публичный `url`. Сверка проверяет наличие исходных файлов и сборочных зависимостей (`generated_sources_found` / `generated_sources_incomplete`), а доступность опубликованного файла (HTTP и ожидаемый тип данных) — отдельной проверкой (`reachable` / `not_published` / `unverified`). Доступность не подтверждает совпадение содержания или версий. Генератор и тексты не изменяются этой проверкой.
+Читательские HTML/TXT/PDF-версии «Явления» создаются при сборке, поэтому пути итоговых файлов отсутствуют в исходной ветке. TXT/PDF берутся из опубликованных каталогов по соответствующей HTML-версии и языку, без отдельного ручного списка. Запись `publication_kind: generated` отдельно хранит `output_path`, `source_paths` (три части соответствующего языка), `generator_paths` и публичный `url`. Сверка проверяет наличие исходных файлов и сборочных зависимостей (`generated_sources_found` / `generated_sources_incomplete`), а доступность опубликованного файла (HTTP и ожидаемый тип данных) - отдельной проверкой (`reachable` / `not_published` / `unverified`). Доступность не подтверждает совпадение содержания или версий. Генератор и тексты не изменяются этой проверкой.
 
 <!-- en -->
 Phenomenon HTML/TXT/PDF reading editions are built from source files; their output paths do not exist in the source branch. TXT/PDF addresses are matched by the corresponding HTML edition and language in published catalogues, without a separate manual list. A `publication_kind: generated` entry separates the output path, three language-specific source paths, generator dependencies and the public URL. Reconciliation checks source and build-input existence independently of the HTTP publication and expected media-type check. Reachability does not establish version or content parity. This check changes neither generators nor philosophical texts.
@@ -71,7 +71,7 @@ Phenomenon HTML/TXT/PDF reading editions are built from source files; their outp
 <!-- both -->
 
 <!-- ru -->
-`scripts/docs_sync.py` собирает llms-full.txt из AGENTS.md и Markdown-документов Воркспейса, сообщает об отсутствующих парах RU/EN. Проверка наличия не подтверждает смысловое соответствие. `scripts/check_links.py` при плановом или ручном запуске проверяет зарегистрированные публичные URL, внешние публикации и DOI. HTTP 404/410 отмечаются как недоступность, прочие ошибки — как неподтверждённая доступность. Проверки не изменяют первоисточники. Результаты доступны в журнале GitHub Actions; отдельные отчёты не создаются.
+`scripts/docs_sync.py` собирает llms-full.txt из AGENTS.md и Markdown-документов Воркспейса, сообщает об отсутствующих парах RU/EN. Проверка наличия не подтверждает смысловое соответствие. `scripts/check_links.py` при плановом или ручном запуске проверяет зарегистрированные публичные URL, внешние публикации и DOI. HTTP 404/410 отмечаются как недоступность, прочие ошибки - как неподтверждённая доступность. Проверки не изменяют первоисточники. Результаты доступны в журнале GitHub Actions; отдельные отчёты не создаются.
 
 <!-- en -->
 `scripts/docs_sync.py` builds llms-full.txt from AGENTS.md and Workspace Markdown documents and reports missing RU/EN pairs. Presence does not establish semantic parity. `scripts/check_links.py` checks registered public URLs, external deposits and DOIs on scheduled or manual runs. HTTP 404/410 indicate unavailability; other errors are unverified reachability. Checks do not modify primary sources. Results appear in GitHub Actions logs without separate reports.
@@ -83,7 +83,7 @@ Phenomenon HTML/TXT/PDF reading editions are built from source files; their outp
 <!-- both -->
 
 <!-- ru -->
-`registry/materials.json` формируется скриптом `scripts/materials.py` из реестра файлов. Нумерованные HTML-файлы Justresearch и second-reading, а также Markdown-файлы content/ и content/en/ проекта yavlenie группируются по идентификатору и языку. Адреса генерируемых статей «Явления» извлекаются из уже загружаемых RU/EN catalog.json по идентификатору и языку, с проверкой полного соответствия инвентарю. Поле public_url относится к опубликованной статье, а path, sha и github_url — к её Markdown-исходнику; publication_kind: generated различает их. Проверка содержимого и версий, названия, критика и прочие форматы не охвачены. Каталог не редактируется вручную.
+`registry/materials.json` формируется скриптом `scripts/materials.py` из реестра файлов. Нумерованные HTML-файлы Justresearch и second-reading, а также Markdown-файлы content/ и content/en/ проекта yavlenie группируются по идентификатору и языку. Адреса генерируемых статей «Явления» извлекаются из уже загружаемых RU/EN catalog.json по идентификатору и языку, с проверкой полного соответствия инвентарю. Поле public_url относится к опубликованной статье, а path, sha и github_url - к её Markdown-исходнику; publication_kind: generated различает их. Проверка содержимого и версий, названия, критика и прочие форматы не охвачены. Каталог не редактируется вручную.
 
 <!-- en -->
 `scripts/materials.py` derives `registry/materials.json` from the file inventory, grouping numbered HTML files in Justresearch and second-reading and Markdown content in yavlenie by identifier and language. Generated Phenomenon article URLs come from the already loaded RU/EN catalog.json files, matched by slug and language against the complete inventory. The public_url is the published article; path, sha and github_url refer to its Markdown source, distinguished by publication_kind: generated. Titles, content and version parity, criticism and other formats are not covered. The catalog is not manually edited.

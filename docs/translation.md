@@ -93,7 +93,7 @@ Primary texts: https://prostostone.github.io/Monophenomenalism/corpus.json
 <!-- en -->
 4. Compare source and translation paragraph by paragraph; back-translate difficult passages as an additional check, not proof of equivalence.
 <!-- ru -->
-5. Проверка терминологии, модальности, отрицаний, выводов, полноты и естественности языка. Английские заголовки — sentence case.
+5. Проверка терминологии, модальности, отрицаний, выводов, полноты и естественности языка. Английские заголовки - sentence case.
 <!-- en -->
 5. Check terminology, modality, negation, conclusions, completeness and natural language. English headings use sentence case.
 <!-- ru -->

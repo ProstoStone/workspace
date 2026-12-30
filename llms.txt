@@ -1,4 +1,4 @@
-# Monophenomenalism — Workspace
+# Monophenomenalism - Workspace
 
 > Professional documentation for contributors and automated systems. Primary works remain authoritative.
 

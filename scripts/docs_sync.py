@@ -12,7 +12,7 @@ paths = [Path("AGENTS.md")]
 for lang in ("ru", "en"):
     paths.extend(sorted((root / lang).glob("*.md")))
 paths.extend(sorted(root.glob("*.md")))
-header = "# Monophenomenalism — Workspace / Монофеноменализм — Воркспейс\n\nConsolidated documentation / Объединённая документация\n"
+header = "# Monophenomenalism - Workspace / Монофеноменализм - Воркспейс\n\nConsolidated documentation / Объединённая документация\n"
 output = header + "".join(
     "\n---\n\nSource / Источник: " + p.as_posix() + "\n\n" +
     p.read_text(encoding="utf-8").rstrip() + "\n" for p in paths
