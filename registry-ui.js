@@ -1,4 +1,10 @@
-async function renderRegistry(root, kind, lang, load, node, link) {
+function restoreRegistryFilters(input,select,filters){
+ input.value=filters.query||'';
+ select.value=Array.from(select.options).some(o=>o.value===filters.filter)?filters.filter:'';
+}
+function selectedRegistryFilters(input,select){return {query:input.value,filter:select.value}}
+
+async function renderRegistry(root, kind, lang, load, node, link, filters={}, saveFilters=()=>{}) {
  const ru=lang==='ru', tr=(a,b)=>ru?a:b;
  const read=async p=>JSON.parse(await load(p));
  const source=kind==='files'?'registry/files.json':'registry/work-update-plans.json';
@@ -29,7 +35,8 @@ async function renderRegistry(root, kind, lang, load, node, link) {
    box.append(details);
  }
  list.append(box)}more.hidden=found.length<=limit}
- input.oninput=select.onchange=()=>{limit=100;draw()};more.onclick=()=>{limit+=100;draw()};const toolbar=node('div','');toolbar.className='registry-toolbar';toolbar.append(input,select);if(jsonLink)toolbar.append(jsonLink);status.className='registry-count';list.className='registry-list';more.className='registry-more';root.append(toolbar);
+ if(kind==='files')restoreRegistryFilters(input,select,filters);
+ input.oninput=select.onchange=()=>{if(kind==='files')saveFilters(selectedRegistryFilters(input,select));limit=100;draw()};more.onclick=()=>{limit+=100;draw()};const toolbar=node('div','');toolbar.className='registry-toolbar';toolbar.append(input,select);if(jsonLink)toolbar.append(jsonLink);status.className='registry-count';list.className='registry-list';more.className='registry-more';root.append(toolbar);
  if(kind==='files'){
    const label=node('label',''), toggle=node('input',''), note=node('p','');
    toggle.type='checkbox';
@@ -59,7 +66,7 @@ async function renderRegistry(root, kind, lang, load, node, link) {
  if(kind==='works'&&data){for(const w of data.works){const h=node('h2',w[lang]);root.append(h,node('p',tr('Связанные проекты: проверка, не автоматическая замена.','Related projects: review, not automatic replacement.')));for(const p of w.review||[]){const url=p.urls[lang]||p.urls.ru||p.urls.en;const line=node('p','');if(url)line.append(link(url,p[lang]));else line.textContent=p[lang];root.append(line)}}}
 }
 
-async function renderMaterials(root,lang,load,node,link){
+async function renderMaterials(root,lang,load,node,link,filters={},saveFilters=()=>{}){
  const tr=(a,b)=>lang==='ru'?a:b;
  root.append(node('h1',tr('Каталог материалов','Material catalog')));
  let data;try{data=JSON.parse(await load('registry/materials.json'))}catch(e){root.append(node('p',tr('Каталог ещё не опубликован.','Catalog has not been published yet.')));return}
@@ -69,7 +76,8 @@ async function renderMaterials(root,lang,load,node,link){
  const toolbar=node('div','');toolbar.className='registry-toolbar';const download=link('registry/materials.json',tr('Скачать JSON','Download JSON'));download.download='';toolbar.append(input,select,download);
  const status=node('p','');status.className='registry-count';const list=node('div','');list.className='registry-list';root.append(node('p',tr('Группировка по исходным файлам; смысловое соответствие переводов не проверено.','Grouped by source files; semantic translation parity is not verified.')),toolbar,status,list);
  function draw(){const q=input.value.toLowerCase();const rows=data.materials.filter(m=>(!select.value||m.project===select.value)&&[m.id,...Object.values(m.editions).map(e=>e.path)].join(' ').toLowerCase().includes(q));status.textContent=tr('Найдено: ','Matches: ')+rows.length;list.replaceChildren();for(const m of rows){const row=node('div','');row.className='registry-row';row.append(node('strong',m.id));const links=node('div','');for(const l of ['ru','en']){const e=m.editions[l];if(links.childNodes.length)links.append(document.createTextNode(' · '));if(e){links.append(link(e.public_url||e.github_url,l.toUpperCase()));if(e.public_url)links.append(document.createTextNode(' ('),link(e.github_url,tr('исходник','source')),document.createTextNode(')'))}else links.append(node('span',l.toUpperCase()+tr(' — нет',' — missing')))}row.append(links);list.append(row)}}
- input.oninput=select.onchange=draw;draw();
+ restoreRegistryFilters(input,select,filters);
+ input.oninput=select.onchange=()=>{saveFilters(selectedRegistryFilters(input,select));draw()};draw();
 }
 
 function connections({works},{materials},lang='en',inventory,sites,refs){

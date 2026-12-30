@@ -42,3 +42,94 @@ test('Website links use the root catalog for English and fall back safely',()=>{
   assert.equal(website(catalog.home,'en',null),catalog.home);
   assert.equal(website(catalog.home,'en',{...catalog,home_en:'https://other.example/'}),catalog.home);
 });
+
+const routeContext={URLSearchParams,ids:['start','materials','files','works','architecture'],lang:'en',current:'materials',renderVersion:1,location:{hash:'#lang=en&section=materials'},history:{state:{kept:true},replaceState(state,title,hash){this.replaces=(this.replaces||0)+1;routeContext.location.hash=hash;assert.equal(state,this.state)}},$:()=>({value:''})};
+const routes=runInNewContext(js.slice(js.indexOf('function registryFilterParam('),js.indexOf('function applyRoute('))+';({readRoute,sectionHash,replaceRegistryFilters})',routeContext);
+test('Registry URL carries exactly scoped filters and survives language changes',()=>{
+  const query='Карта & model + # ß',filter='ProstoStone/yavlenie';
+  for(const [section,name,value] of [['files','repository',filter],['materials','project','yavlenie']]){
+    const en=routes.sectionHash(section,'en',{query,filter:value});
+    const parsed=routes.readRoute(en);
+    assert.equal(parsed.query,query);
+    assert.equal(parsed.filter,value);
+    assert.equal(new URLSearchParams(en.slice(1)).get(name),value);
+    const ru=routes.sectionHash(section,'ru',parsed);
+    assert.equal(routes.readRoute(ru).lang,'ru');
+    assert.equal(routes.readRoute(ru).query,query);
+    assert.equal(routes.readRoute(ru).filter,value);
+  }
+  assert.equal(routes.sectionHash('architecture','en',{query,filter}),'#lang=en&section=architecture');
+  assert.equal(routes.sectionHash('works','ru',{query,filter}),'#lang=ru&section=works');
+  assert.equal(routes.readRoute('#lang=en&section=materials').query,'');
+  assert.equal(routes.readRoute('#lang=en&section=files').filter,'');
+  assert.equal(routes.readRoute('#lang=en&section=unknown&q=abc&project=x').section,'start');
+  assert.equal(routes.readRoute('#lang=en&section=works&q=abc&repository=x').query,'');
+});
+test('Filter edits replace only the active route, without a new history entry',()=>{
+  routes.replaceRegistryFilters('materials',{query:'a',filter:'yavlenie'},1);
+  assert.equal(routeContext.history.replaces,1);
+  assert.equal(routeContext.location.hash,'#lang=en&section=materials&q=a&project=yavlenie');
+  routes.replaceRegistryFilters('materials',{query:'a',filter:'yavlenie'},1);
+  routes.replaceRegistryFilters('materials',{query:'b',filter:'yavlenie'},0);
+  routes.replaceRegistryFilters('files',{query:'b',filter:'yavlenie'},1);
+  assert.equal(routeContext.history.replaces,1);
+  routes.replaceRegistryFilters('materials',{query:'',filter:''},1);
+  assert.equal(routeContext.location.hash,'#lang=en&section=materials');
+  assert.equal(routeContext.history.replaces,2);
+});
+test('Registry controls restore recognized filters and safely fall back for obsolete ones',()=>{
+  const ui=read('registry-ui.js');
+  const state=runInNewContext(ui.slice(0,ui.indexOf('async function renderRegistry('))+';({restoreRegistryFilters,selectedRegistryFilters})',{});
+  const input={value:''},select={value:'',options:[{value:''},{value:'ProstoStone/yavlenie'}]};
+  state.restoreRegistryFilters(input,select,{query:'вопрос & test',filter:'ProstoStone/yavlenie'});
+  assert.equal(state.selectedRegistryFilters(input,select).query,'вопрос & test');
+  assert.equal(state.selectedRegistryFilters(input,select).filter,'ProstoStone/yavlenie');
+  state.restoreRegistryFilters(input,select,{query:'',filter:'obsolete'});
+  assert.equal(input.value,'');
+  assert.equal(select.value,'');
+});
+
+function registryDOM(tag,textContent=''){
+  return {tag,textContent,children:[],value:'',style:{},
+    get options(){return this.children},get childNodes(){return this.children},
+    append(...items){this.children.push(...items)},replaceChildren(...items){this.children=items},
+    setAttribute(){}};
+}
+const registryUI=runInNewContext(read('registry-ui.js')+';({renderRegistry,renderMaterials})',{
+  document:{createTextNode:text=>registryDOM('text',text)},URL
+});
+const findTag=(root,tag)=>root.tag===tag?root:root.children.filter(x=>typeof x==='object').map(x=>findTag(x,tag)).find(Boolean);
+const findClass=(root,cls)=>root.className===cls?root:root.children.filter(x=>typeof x==='object').map(x=>findClass(x,cls)).find(Boolean);
+const registryLink=(url,title)=>Object.assign(registryDOM('a',title),{href:url});
+for(const lang of ['en','ru']) test('Registry entry restores actual result lists and emits filter edits: '+lang,async()=>{
+  const materials=[
+    {project:'yavlenie',id:'weightlessness',editions:{ru:{path:'content/weightlessness.md',github_url:'https://example.org/source'},en:{path:'content/en/weightlessness.md',github_url:'https://example.org/en/source'}}},
+    {project:'yavlenie',id:'mistakes',editions:{ru:{path:'content/mistakes.md',github_url:'https://example.org/other'}}},
+    {project:'second-reading',id:'weightlessness',editions:{ru:{path:'other.md',github_url:'https://example.org/another'}}}
+  ];
+  const files=[
+    {repository:'ProstoStone/yavlenie',path:'content/weightlessness.md'},
+    {repository:'ProstoStone/yavlenie',path:'content/en/weightlessness.md'},
+    {repository:'ProstoStone/yavlenie',path:'content/mistakes.md'},
+    {repository:'ProstoStone/second-reading',path:'weightlessness.md'}
+  ];
+  for(const kind of ['materials','files']){
+    const root=registryDOM('main'),saved=[],filter=kind==='materials'?'yavlenie':'ProstoStone/yavlenie';
+    const load=async()=>JSON.stringify(kind==='materials'?{materials}:{files});
+    const state={query:'weightlessness',filter};
+    const save=state=>saved.push(state);
+    if(kind==='materials')await registryUI.renderMaterials(root,lang,load,registryDOM,registryLink,state,save);
+    else await registryUI.renderRegistry(root,kind,lang,load,registryDOM,registryLink,state,save);
+    const input=findTag(root,'input'),select=findTag(root,'select'),list=findClass(root,'registry-list');
+    assert.equal(input.value,'weightlessness');
+    assert.equal(select.value,filter);
+    assert.equal(list.children.length,kind==='materials'?1:2);
+    assert.equal(saved.length,0);
+    input.value='mistakes';input.oninput();
+    assert.equal(list.children.length,1);
+    assert.equal(saved[0].query,'mistakes');
+    assert.equal(saved[0].filter,filter);
+    select.value='';select.onchange();
+    assert.equal(saved[1].filter,'');
+  }
+});
