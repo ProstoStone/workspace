@@ -44,10 +44,10 @@ Documentation evolves with the project. Current sources and versions require ver
 <!-- both -->
 
 <!-- ru -->
-При написании и редактировании философских текстов применяются [правила философского текста](docs/writing.md).
+При написании и редактировании философских текстов применяются [правила для текстов](docs/writing.md).
 
 <!-- en -->
-The [guidelines for philosophical writing](docs/writing.md) apply to both writing and editing philosophical texts.
+The [text guidelines](docs/writing.md) apply to both writing and editing philosophical texts.
 
 <!-- en -->
 Before editing, consultation of docs/ru/start.md or docs/en/start.md and registry/repositories.json is required, together with inspection of the target repository and, for philosophical content, the relevant primary texts. Claims of reading or testing inaccessible material are prohibited. The five theses constitute the author-controlled philosophical core; rewriting them or presenting the conceptual framework as established truth is not permitted. Primary works, explanations, independent research and objections remain distinct. RU/EN semantic parity and author terminology are preserved. Unannounced changes to philosophical meaning, content deletion and changes to unrelated repositories are not permitted. Technical fixes within scope are allowed; substantive philosophical changes require approval. Diffs, links and relevant behavior require verification, and unverified checks are reported. Credentials and private data must not be published.

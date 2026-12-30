@@ -52,10 +52,10 @@ Documentation evolves with the project. Current sources and versions require ver
 <!-- both -->
 
 <!-- ru -->
-При написании и редактировании философских текстов применяются [правила философского текста](docs/writing.md).
+При написании и редактировании философских текстов применяются [правила для текстов](docs/writing.md).
 
 <!-- en -->
-The [guidelines for philosophical writing](docs/writing.md) apply to both writing and editing philosophical texts.
+The [text guidelines](docs/writing.md) apply to both writing and editing philosophical texts.
 
 <!-- en -->
 Before editing, consultation of docs/ru/start.md or docs/en/start.md and registry/repositories.json is required, together with inspection of the target repository and, for philosophical content, the relevant primary texts. Claims of reading or testing inaccessible material are prohibited. The five theses constitute the author-controlled philosophical core; rewriting them or presenting the conceptual framework as established truth is not permitted. Primary works, explanations, independent research and objections remain distinct. RU/EN semantic parity and author terminology are preserved. Unannounced changes to philosophical meaning, content deletion and changes to unrelated repositories are not permitted. Technical fixes within scope are allowed; substantive philosophical changes require approval. Diffs, links and relevant behavior require verification, and unverified checks are reported. Credentials and private data must not be published.
@@ -365,7 +365,7 @@ Source / Источник: docs/ru/workflows.md
 ## Любая задача
 Порядок работы: ознакомление с AGENTS.md и соответствующим разделом, определение целевого репозитория, актуальной ветки и файлов, сверка исходников, минимальное изменение в пределах задачи, проверка diff, зависимостей и RU/EN. В отчёте фиксируются коммит, результат и непроверенные аспекты.
 
-При подготовке и редактуре философских материалов применяются [правила философского текста](https://prostostone.github.io/workspace/#lang=ru&section=writing).
+При подготовке и редактуре философских материалов применяются [правила для текстов](https://prostostone.github.io/workspace/#lang=ru&section=writing).
 
 ## Новая статья
 Определяется статус материала: авторская работа, пояснение, исследование или критика. Изучаются соответствующие первоисточники. Цитаты отделяются от интерпретаций. Проверяются ссылки, перевод, навигация и при необходимости включение в каталог поиска.
@@ -620,7 +620,7 @@ Source / Источник: docs/en/workflows.md
 ## Any task
 The workflow comprises consultation of AGENTS.md and the relevant guide, identification of the target repository, current branch and files, source verification, minimal changes within scope, and checks of the diff, dependencies and RU/EN parity. Reports record the commit, result and unverified checks.
 
-The preparation and revision of philosophical texts follow the [guidelines for philosophical writing](https://prostostone.github.io/workspace/#lang=en&section=writing).
+The preparation and revision of philosophical texts follow the [text guidelines](https://prostostone.github.io/workspace/#lang=en&section=writing).
 
 ## New article
 The material is classified as an author work, explanation, research or criticism. Relevant primary sources are consulted. Quotations are distinguished from interpretations. Checks cover links, translation, navigation and search catalog inclusion where applicable.
@@ -971,10 +971,10 @@ New equivalents are added when needed, with source context and status: author-es
 Source / Источник: docs/writing.md
 
 <!-- ru -->
-# Правила философского текста
+# Правила для текстов
 
 <!-- en -->
-# Guidelines for philosophical writing
+# Text guidelines
 
 <!-- ru -->
 ## Общий принцип

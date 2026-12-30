@@ -3,7 +3,7 @@
 ## Any task
 The workflow comprises consultation of AGENTS.md and the relevant guide, identification of the target repository, current branch and files, source verification, minimal changes within scope, and checks of the diff, dependencies and RU/EN parity. Reports record the commit, result and unverified checks.
 
-The preparation and revision of philosophical texts follow the [guidelines for philosophical writing](https://prostostone.github.io/workspace/#lang=en&section=writing).
+The preparation and revision of philosophical texts follow the [text guidelines](https://prostostone.github.io/workspace/#lang=en&section=writing).
 
 ## New article
 The material is classified as an author work, explanation, research or criticism. Relevant primary sources are consulted. Quotations are distinguished from interpretations. Checks cover links, translation, navigation and search catalog inclusion where applicable.

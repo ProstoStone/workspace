@@ -1,8 +1,8 @@
 <!-- ru -->
-# Правила философского текста
+# Правила для текстов
 
 <!-- en -->
-# Guidelines for philosophical writing
+# Text guidelines
 
 <!-- ru -->
 ## Общий принцип
