@@ -10,7 +10,8 @@ from unittest.mock import patch
 from scripts.dependencies import (links, SEARCH_FILES, search_refs, scan,
                                   MAP_CATALOGUE_PARSER_VERSION, CRITICISM_PARSER_VERSION,
                                   STRUCTURED_JSON_FILES, STRUCTURED_JSON_PARSER_VERSION,
-                                  ARTICLE_MARKDOWN_PARSER_VERSION, HTML_PARSER_VERSION)
+                                  ARTICLE_MARKDOWN_PARSER_VERSION, HTML_PARSER_VERSION,
+                                  MACHINE_GUIDE_PARSER_VERSION)
 
 
 class SearchDependencyTests(unittest.TestCase):
@@ -285,6 +286,26 @@ class ArticleMarkdownTests(unittest.TestCase):
             links('/yavlenie/content/article.md', 'Incomplete heading')
 
 
+class MachineGuideTests(unittest.TestCase):
+    def test_plain_and_markdown_links_use_local_file_targets(self):
+        text = """
+[English map](https://prostostone.github.io/map/en.html#node).
+https://prostostone.github.io/map/en.html?version=2
+(https://prostostone.github.io/search/)
+«https://prostostone.github.io/Monophenomenalism.»
+<https://prostostone.github.io/Monophenomenalism/model_ru.txt>
+[Other](https://example.org/not-local.html)
+https://prostostone.github.io.example.org/not-local.html
+https://prostostone.github.io/ai_guide_en.txt
+"""
+        self.assertEqual(links('/ai_guide_en.txt', text), [
+            '/Monophenomenalism/index.html',
+            '/Monophenomenalism/model_ru.txt',
+            '/map/en.html',
+            '/search/index.html',
+        ])
+
+
 class HtmlJsonLdTests(unittest.TestCase):
     def test_explicit_relationships_merge_with_regular_links(self):
         for suffix in ('', '_en'):
@@ -493,6 +514,32 @@ class SnapshotTests(unittest.TestCase):
         with patch('scripts.dependencies.urlopen', return_value=io.BytesIO(invalid)):
             with self.assertRaisesRegex(RuntimeError, 'Incomplete dependency scan'):
                 scan([{**file, 'sha': invalid_sha}])
+        self.assertEqual(self.out.read_bytes(), before)
+
+    def test_machine_guides_selected_cached_and_fail_closed(self):
+        raw = b'[Map](https://prostostone.github.io/map/)'
+        sha = hashlib.sha1(b'blob %d\0' % len(raw) + raw).hexdigest()
+        file = {**self.files[0], 'sha': sha}
+        names = ['llms.txt', 'map/llms-en.txt', 'ai_guide.txt',
+                 'ai_guide_ru.txt', 'ai_guide_en.txt']
+        candidates = [{**file, 'path': name} for name in names +
+                      ['llms-full.txt', 'model_ru.txt', 'README.txt']]
+        old = {('/' + name): {'sha': sha, 'refs': []} for name in names}
+        self.out.write_text(json.dumps(old))
+        with patch('scripts.dependencies.urlopen', side_effect=lambda *a, **k: io.BytesIO(raw)) as read:
+            scan(candidates)
+            self.assertEqual(read.call_count, len(names))
+        expected = {('/' + name): {'sha': sha, 'refs': ['/map/index.html'],
+                                  'parser_version': MACHINE_GUIDE_PARSER_VERSION}
+                    for name in names}
+        self.assertEqual(json.loads(self.out.read_text()), expected)
+        with patch('scripts.dependencies.urlopen', side_effect=AssertionError('cache should be used')):
+            scan(candidates)
+        self.assertEqual(json.loads(self.out.read_text()), expected)
+        before = self.out.read_bytes()
+        with patch('scripts.dependencies.urlopen', return_value=io.BytesIO(b'changed')):
+            with self.assertRaisesRegex(RuntimeError, 'Incomplete dependency scan'):
+                scan([{**candidates[0], 'sha': '0' * 40}])
         self.assertEqual(self.out.read_bytes(), before)
 
     def test_html_cache_rebuilds_old_records_and_reuses_current_records(self):

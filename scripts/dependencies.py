@@ -128,6 +128,27 @@ STRUCTURED_JSON_PARSER_VERSION = 1
 ARTICLE_MARKDOWN_PATH = re.compile(r'/yavlenie/content/(?:en/)?[a-z0-9-]+\.md\Z')
 ARTICLE_MARKDOWN_PARSER_VERSION = 1
 
+# Only the tracked machine-navigation guides; never scan primary-work TXT,
+# generated llms-full.txt, or other prose. The inventory selects existing files.
+MACHINE_GUIDE_PATH = re.compile(r'/(?:llms(?:-en)?|ai_guide(?:_ru|_en)?)\.txt\Z')
+MACHINE_GUIDE_PARSER_VERSION = 1
+
+
+def machine_guide_refs(text):
+    # Markdown link destinations and plain absolute URLs use the same syntax
+    # in the published guides. Closing delimiters do not belong to the URL.
+    for match in re.finditer(r"""https?://[^\s<>"'\x60\[\]«»“”‘’()]+""", text):
+        ref = match.group().rstrip('.,;:!?')
+        url = urlsplit(ref)
+        if url.netloc.lower() != 'prostostone.github.io':
+            continue
+        # Some existing guides link to the library without its trailing slash.
+        # The published redirect resolves to the tracked directory index.
+        if url.path == '/Monophenomenalism':
+            ref = url._replace(path='/Monophenomenalism/').geturl()
+        yield ref
+
+
 
 def article_markdown_refs(text):
     fields = text.replace('\r\n', '\n').split('\n', 4)
@@ -317,6 +338,8 @@ def links(path, text):
         refs = structured_json_refs(path, text)
     elif ARTICLE_MARKDOWN_PATH.fullmatch(path):
         refs = article_markdown_refs(text)
+    elif MACHINE_GUIDE_PATH.search(path):
+        refs = machine_guide_refs(text)
     elif path.endswith('.html'):
         page = Page()
         page.feed(text)
@@ -356,6 +379,7 @@ def scan(files):
                           else CRITICISM_PARSER_VERSION if path in CRITICISM_TARGETS
                           else STRUCTURED_JSON_PARSER_VERSION if path in STRUCTURED_JSON_FILES
                           else ARTICLE_MARKDOWN_PARSER_VERSION if ARTICLE_MARKDOWN_PATH.fullmatch(path)
+                          else MACHINE_GUIDE_PARSER_VERSION if MACHINE_GUIDE_PATH.search(path)
                           else HTML_PARSER_VERSION if path.endswith('.html')
                           else None)
         if cached.get('sha') == sha and cached.get('parser_version') == parser_version:
@@ -377,6 +401,7 @@ def scan(files):
 
     sources = sorted(p for p in paths if (p in SEARCH_FILES or p in STRUCTURED_JSON_FILES
                                       or ARTICLE_MARKDOWN_PATH.fullmatch(p)
+                                      or MACHINE_GUIDE_PATH.search(p)
                                       or p.endswith(('.html','.js','.mjs','.css')))
                      and '/tests/' not in p and '/templates/' not in p)
     with ThreadPoolExecutor(max_workers=6) as pool:
