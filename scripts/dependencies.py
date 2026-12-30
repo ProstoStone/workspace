@@ -5,7 +5,7 @@ import re
 from concurrent.futures import ThreadPoolExecutor
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import quote, unquote, urljoin, urlsplit
+from urllib.parse import parse_qs, quote, unquote, urljoin, urlsplit
 from urllib.request import urlopen
 
 
@@ -133,6 +133,11 @@ ARTICLE_MARKDOWN_PARSER_VERSION = 1
 MACHINE_GUIDE_PATH = re.compile(r'/(?:llms(?:-en)?|ai_guide(?:_ru|_en)?)\.txt\Z')
 MACHINE_GUIDE_PARSER_VERSION = 1
 
+# The Workspace renders AGENTS.md and existing docs Markdown in its root UI.
+# Its documentation links are distinct sources from articles and machine guides.
+WORKSPACE_DOC_PATH = re.compile(r'/workspace/(?:AGENTS\.md|docs/(?:ru/|en/)?[a-z0-9-]+\.md)\Z')
+WORKSPACE_DOC_PARSER_VERSION = 1
+
 
 def machine_guide_refs(text):
     # Markdown link destinations and plain absolute URLs use the same syntax
@@ -148,6 +153,44 @@ def machine_guide_refs(text):
             ref = url._replace(path='/Monophenomenalism/').geturl()
         yield ref
 
+
+
+def workspace_document_refs(text):
+    # Markdown destinations plus ordinary URLs, not example code or prose paths.
+    link = re.compile(r'\[[^\]\n]+\]\((https?://[^\s)]+|(?:\.{0,2}/)?[\w][\w./-]*(?:#[\w.-]+)?)\)')
+    fence = None
+    for line in text.splitlines():
+        marker = re.match(r'\s*(`{3,}|~{3,})', line)
+        if marker:
+            token = marker.group(1)
+            if fence is None:
+                fence = token
+            elif token[0] == fence[0] and len(token) >= len(fence):
+                fence = None
+            continue
+        if fence is not None:
+            continue
+        line = re.sub(r'(`+).*?\1', ' ', line)
+        for match in link.finditer(line):
+            yield match.group(1)
+        yield from machine_guide_refs(link.sub(' ', line))
+
+
+def workspace_document_target(url):
+    # These two section routes occur in the published docs. Resolve them to
+    # the actual data/document file shown by the UI rather than its HTML shell.
+    if url.path not in ('/workspace/', '/workspace/index.html') or not url.fragment:
+        return None
+    params = parse_qs(url.fragment, keep_blank_values=True)
+    if any(len(values) != 1 for values in params.values()):
+        return None
+    if params.get('lang') not in (['ru'], ['en']):
+        return None
+    if params.get('section') == ['writing'] and set(params) == {'lang', 'section'}:
+        return '/workspace/docs/writing.md'
+    if params.get('section') == ['files'] and set(params) <= {'lang', 'section', 'q', 'repository'}:
+        return '/workspace/registry/files.json'
+    return None
 
 
 def article_markdown_refs(text):
@@ -338,6 +381,9 @@ def links(path, text):
         refs = structured_json_refs(path, text)
     elif ARTICLE_MARKDOWN_PATH.fullmatch(path):
         refs = article_markdown_refs(text)
+    elif WORKSPACE_DOC_PATH.fullmatch(path):
+        base = 'https://prostostone.github.io/workspace/'
+        refs = workspace_document_refs(text)
     elif MACHINE_GUIDE_PATH.search(path):
         refs = machine_guide_refs(text)
     elif path.endswith('.html'):
@@ -359,7 +405,7 @@ def links(path, text):
             if (path in SEARCH_FILES and path not in CRITICISM_TARGETS and '/supplement-' not in path
                     and not url.path.startswith('/Monophenomenalism/')):
                 continue
-            target = unquote(url.path)
+            target = (workspace_document_target(url) if WORKSPACE_DOC_PATH.fullmatch(path) else None) or unquote(url.path)
             result.add(target + 'index.html' if target.endswith('/') else target)
     return sorted(result - {path})
 
@@ -379,6 +425,7 @@ def scan(files):
                           else CRITICISM_PARSER_VERSION if path in CRITICISM_TARGETS
                           else STRUCTURED_JSON_PARSER_VERSION if path in STRUCTURED_JSON_FILES
                           else ARTICLE_MARKDOWN_PARSER_VERSION if ARTICLE_MARKDOWN_PATH.fullmatch(path)
+                          else WORKSPACE_DOC_PARSER_VERSION if WORKSPACE_DOC_PATH.fullmatch(path)
                           else MACHINE_GUIDE_PARSER_VERSION if MACHINE_GUIDE_PATH.search(path)
                           else HTML_PARSER_VERSION if path.endswith('.html')
                           else None)
@@ -401,6 +448,7 @@ def scan(files):
 
     sources = sorted(p for p in paths if (p in SEARCH_FILES or p in STRUCTURED_JSON_FILES
                                       or ARTICLE_MARKDOWN_PATH.fullmatch(p)
+                                      or WORKSPACE_DOC_PATH.fullmatch(p)
                                       or MACHINE_GUIDE_PATH.search(p)
                                       or p.endswith(('.html','.js','.mjs','.css')))
                      and '/tests/' not in p and '/templates/' not in p)

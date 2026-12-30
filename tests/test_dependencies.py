@@ -11,7 +11,8 @@ from scripts.dependencies import (links, SEARCH_FILES, search_refs, scan,
                                   MAP_CATALOGUE_PARSER_VERSION, CRITICISM_PARSER_VERSION,
                                   STRUCTURED_JSON_FILES, STRUCTURED_JSON_PARSER_VERSION,
                                   ARTICLE_MARKDOWN_PARSER_VERSION, HTML_PARSER_VERSION,
-                                  MACHINE_GUIDE_PARSER_VERSION)
+                                  MACHINE_GUIDE_PARSER_VERSION,
+                                  WORKSPACE_DOC_PARSER_VERSION)
 
 
 class SearchDependencyTests(unittest.TestCase):
@@ -306,6 +307,36 @@ https://prostostone.github.io/ai_guide_en.txt
         ])
 
 
+class WorkspaceDocumentTests(unittest.TestCase):
+    def test_workspace_markdown_links_and_plain_urls(self):
+        text = '''[Rules](docs/writing.md) [Self](AGENTS.md)
+[File](registry/files.json) [Again](/workspace/registry/files.json)
+https://prostostone.github.io/map/ and https://prostostone.github.io/Monophenomenalism/model_ru.txt.
+[External](https://example.org/no) https://prostostone.github.io.example.org/no
+`https://prostostone.github.io/ignore-inline.html`
+```md
+[Example](https://prostostone.github.io/ignore-code.html)
+```
+Plain docs/ignore.md is not a link.
+'''
+        self.assertEqual(links('/workspace/AGENTS.md', text), [
+            '/Monophenomenalism/model_ru.txt', '/map/index.html',
+            '/workspace/docs/writing.md', '/workspace/registry/files.json'])
+
+    def test_workspace_document_routes_use_source_files(self):
+        for lang in ('ru', 'en'):
+            with self.subTest(lang=lang):
+                text = ('[Rules](https://prostostone.github.io/workspace/#lang=' + lang
+                        + '&section=writing)\n[Inventory](https://prostostone.github.io/workspace/#lang=' + lang
+                        + '&section=files&repository=ProstoStone%2Fworkspace)\n')
+                self.assertEqual(links('/workspace/docs/' + lang + '/workflows.md', text),
+                                 ['/workspace/docs/writing.md', '/workspace/registry/files.json'])
+        for fragment in ('lang=ru&section=writing&section=files', 'lang=unknown&section=writing',
+                         'lang=ru&section=writing&q=x', 'lang=ru&section=unknown'):
+            self.assertEqual(links('/workspace/docs/ru/workflows.md',
+                                   ROOT + '/workspace/#' + fragment), ['/workspace/index.html'])
+
+
 class HtmlJsonLdTests(unittest.TestCase):
     def test_explicit_relationships_merge_with_regular_links(self):
         for suffix in ('', '_en'):
@@ -532,6 +563,32 @@ class SnapshotTests(unittest.TestCase):
         expected = {('/' + name): {'sha': sha, 'refs': ['/map/index.html'],
                                   'parser_version': MACHINE_GUIDE_PARSER_VERSION}
                     for name in names}
+        self.assertEqual(json.loads(self.out.read_text()), expected)
+        with patch('scripts.dependencies.urlopen', side_effect=AssertionError('cache should be used')):
+            scan(candidates)
+        self.assertEqual(json.loads(self.out.read_text()), expected)
+        before = self.out.read_bytes()
+        with patch('scripts.dependencies.urlopen', return_value=io.BytesIO(b'changed')):
+            with self.assertRaisesRegex(RuntimeError, 'Incomplete dependency scan'):
+                scan([{**candidates[0], 'sha': '0' * 40}])
+        self.assertEqual(self.out.read_bytes(), before)
+
+    def test_workspace_docs_selected_cached_and_fail_closed(self):
+        raw = b'[Rules](docs/writing.md) https://prostostone.github.io/map/'
+        sha = hashlib.sha1(b'blob %d\0' % len(raw) + raw).hexdigest()
+        file = {'repository': 'ProstoStone/workspace', 'branch': 'main', 'sha': sha}
+        names = ['AGENTS.md', 'docs/ru/workflows.md', 'docs/en/workflows.md', 'docs/translation.md']
+        candidates = [{**file, 'path': name} for name in names +
+                      ['README.md', 'scratch/draft.md', 'docs/private/draft.md', 'llms-full.txt']]
+        Path('registry/repositories.json').write_text(json.dumps({
+            'repositories': [{'name': 'workspace', 'website': ROOT + '/workspace/'}]}))
+        self.out.write_text(json.dumps({('/workspace/' + name): {'sha': sha, 'refs': []} for name in names}))
+        with patch('scripts.dependencies.urlopen', side_effect=lambda *a, **k: io.BytesIO(raw)) as read:
+            scan(candidates)
+            self.assertEqual(read.call_count, len(names))
+        expected = {('/workspace/' + name): {'sha': sha,
+                    'refs': ['/map/index.html', '/workspace/docs/writing.md'],
+                    'parser_version': WORKSPACE_DOC_PARSER_VERSION} for name in names}
         self.assertEqual(json.loads(self.out.read_text()), expected)
         with patch('scripts.dependencies.urlopen', side_effect=AssertionError('cache should be used')):
             scan(candidates)
