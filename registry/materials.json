@@ -1435,7 +1435,7 @@
         },
         "en": {
           "path": "en/22.html",
-          "sha": "2e473fd9530b4612c4e607e45b54e57463739d10",
+          "sha": "4df01ec9a7ad963de05890ef9ccf1424a65fdb0e",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/22.html",
           "public_url": "https://prostostone.github.io/second-reading/en/22.html"
         }
@@ -2388,7 +2388,7 @@
         },
         "ru": {
           "path": "content/ya-mir-drugie.md",
-          "sha": "6fe3cd7d70a201b6e1e7ea8b9574b49f7de5b562",
+          "sha": "e212757dbaa67c4174efc67669e7b311ad613240",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/ya-mir-drugie.md",
           "public_url": "https://prostostone.github.io/yavlenie/ya-mir-drugie/",
           "publication_kind": "generated"
