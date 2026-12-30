@@ -1,14 +1,50 @@
 {
-  "scanned_at": "2026-12-30T17:45:58.231673+00:00",
+  "scanned_at": "2026-12-30T19:10:54.263269+00:00",
   "added": [],
   "removed": [],
   "modified": [
     {
+      "repository": "ProstoStone/objections",
+      "branch": "main",
+      "path": "en/index.html",
+      "sha": "dcec956910ef4dd2a936ba9161995d03a954fb97",
+      "size": 3087181,
+      "github_url": "https://github.com/ProstoStone/objections/blob/main/en/index.html",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/prostostone.github.io",
+      "branch": "main",
+      "path": "en/index.html",
+      "sha": "ef114cb0b3b1f827df7ba7d14d5818f6407b3399",
+      "size": 55756,
+      "github_url": "https://github.com/ProstoStone/prostostone.github.io/blob/main/en/index.html",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/prostostone.github.io",
+      "branch": "main",
+      "path": "index.html",
+      "sha": "08236e4ad89821b2ab51a3c8bdcc26a5aaf12fe0",
+      "size": 55899,
+      "github_url": "https://github.com/ProstoStone/prostostone.github.io/blob/main/index.html",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/prostostone.github.io",
+      "branch": "main",
+      "path": "scripts/build_language_entries.py",
+      "sha": "f933fb13735b28d4ce87edc1dd9d3baf1620b670",
+      "size": 11878,
+      "github_url": "https://github.com/ProstoStone/prostostone.github.io/blob/main/scripts/build_language_entries.py",
+      "public_url": null
+    },
+    {
       "repository": "ProstoStone/search",
       "branch": "main",
       "path": "data/en.json",
-      "sha": "97bf73ec0827143fe354279472f818910d829c36",
-      "size": 342535,
+      "sha": "fe70cf0ca20aad630f0239b88e41b1a7e820ba55",
+      "size": 343128,
       "github_url": "https://github.com/ProstoStone/search/blob/main/data/en.json",
       "public_url": null
     },
@@ -16,8 +52,8 @@
       "repository": "ProstoStone/search",
       "branch": "main",
       "path": "data/extra.json",
-      "sha": "92410741c6055d7bf34cca02503336479de78b6a",
-      "size": 68225,
+      "sha": "86624b80d8d495fcc6f7f66e229efce38c1178c9",
+      "size": 69939,
       "github_url": "https://github.com/ProstoStone/search/blob/main/data/extra.json",
       "public_url": null
     },
@@ -25,8 +61,8 @@
       "repository": "ProstoStone/search",
       "branch": "main",
       "path": "data/ru.json",
-      "sha": "18439e00e5b7485b1c83df6da71901757c3b2d19",
-      "size": 571712,
+      "sha": "2883b65cc26ead8f1c91fbca531413fd2c6e2158",
+      "size": 572617,
       "github_url": "https://github.com/ProstoStone/search/blob/main/data/ru.json",
       "public_url": null
     },
@@ -34,8 +70,8 @@
       "repository": "ProstoStone/search",
       "branch": "main",
       "path": "questions-en.html",
-      "sha": "3106a2eeee2df9eb36d0ff44a8610617aa685db8",
-      "size": 84455,
+      "sha": "c120b9998a65e94819af830b5b017af60e748d08",
+      "size": 85243,
       "github_url": "https://github.com/ProstoStone/search/blob/main/questions-en.html",
       "public_url": null
     },
@@ -43,8 +79,8 @@
       "repository": "ProstoStone/search",
       "branch": "main",
       "path": "questions-ru.html",
-      "sha": "5652900f7df8bc354897329967de036053fb19f9",
-      "size": 124313,
+      "sha": "9de823149f7e4d105a6cbfb2218af21111c19596",
+      "size": 125428,
       "github_url": "https://github.com/ProstoStone/search/blob/main/questions-ru.html",
       "public_url": null
     },
@@ -52,9 +88,180 @@
       "repository": "ProstoStone/search",
       "branch": "main",
       "path": "tests/search.test.mjs",
-      "sha": "67ad642dcbc9b67747918e09d1fca9489c81392c",
-      "size": 27819,
+      "sha": "f6b979c14c5d83fa81ed34872ffad8585f65dc40",
+      "size": 29241,
       "github_url": "https://github.com/ProstoStone/search/blob/main/tests/search.test.mjs",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/second-reading",
+      "branch": "main",
+      "path": "en/48.html",
+      "sha": "bb7d635bd239d2f51c01516d4ace80ac05710ab1",
+      "size": 27294,
+      "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/48.html",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/second-reading",
+      "branch": "main",
+      "path": "en/50.html",
+      "sha": "63f2fc023a116e4dd96828c95fe57bc66b92901d",
+      "size": 80033,
+      "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/50.html",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/workspace",
+      "branch": "main",
+      "path": "docs/registry-architecture.md",
+      "sha": "bff98fefddb370367969a0cf369f0400bdbe3485",
+      "size": 18841,
+      "github_url": "https://github.com/ProstoStone/workspace/blob/main/docs/registry-architecture.md",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/yavlenie",
+      "branch": "main",
+      "path": "content/buddhism-monophenomenalism.md",
+      "sha": "2dab12af11eed05553211fcbd3debe945f2f8d88",
+      "size": 108923,
+      "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/buddhism-monophenomenalism.md",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/yavlenie",
+      "branch": "main",
+      "path": "content/en/advaita-monophenomenalism.md",
+      "sha": "6bcae01354b5b6fd473f06f14fb8991570bb50ae",
+      "size": 22838,
+      "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/advaita-monophenomenalism.md",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/yavlenie",
+      "branch": "main",
+      "path": "content/en/after-ubermensch.md",
+      "sha": "d98bf70e0bb0ac175714a197ea6589a7457bab5c",
+      "size": 27582,
+      "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/after-ubermensch.md",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/yavlenie",
+      "branch": "main",
+      "path": "content/en/bol-ne-vydumka.md",
+      "sha": "251523de78c35eb4872ff6d2e92b9877bf0c73ca",
+      "size": 5827,
+      "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/bol-ne-vydumka.md",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/yavlenie",
+      "branch": "main",
+      "path": "content/en/buddhism-monophenomenalism.md",
+      "sha": "3a0f841088467d3d9381be03b05034828f5a2d7e",
+      "size": 62506,
+      "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/buddhism-monophenomenalism.md",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/yavlenie",
+      "branch": "main",
+      "path": "content/en/daoism-monophenomenalism.md",
+      "sha": "b00357d8318a988d245347dca0038fd4f587361e",
+      "size": 71067,
+      "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/daoism-monophenomenalism.md",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/yavlenie",
+      "branch": "main",
+      "path": "content/en/fear.md",
+      "sha": "13228c70bdab3cb4673459a9587b7e70a0ebc372",
+      "size": 16213,
+      "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/fear.md",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/yavlenie",
+      "branch": "main",
+      "path": "content/en/freedom.md",
+      "sha": "1ce93eb213bbc3ec2e4dde828dfd3f4dbd65ebb9",
+      "size": 19858,
+      "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/freedom.md",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/yavlenie",
+      "branch": "main",
+      "path": "content/en/glossary.md",
+      "sha": "63f52ddb06e16c209335a3d6f15e777147286bb7",
+      "size": 23490,
+      "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/glossary.md",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/yavlenie",
+      "branch": "main",
+      "path": "content/en/mistakes.md",
+      "sha": "77bb40914a9cbe8f03a2c2db0786e60de2eed498",
+      "size": 15042,
+      "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/mistakes.md",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/yavlenie",
+      "branch": "main",
+      "path": "content/en/monophenomenalism-boundaries.md",
+      "sha": "dcb2441fef32c0fb7c7bf88cfcd6b4cd7a90b77f",
+      "size": 34718,
+      "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/monophenomenalism-boundaries.md",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/yavlenie",
+      "branch": "main",
+      "path": "content/en/nihilism-without-verdict.md",
+      "sha": "242c7628bfe00f6b5752083f700a255fbffa6cc6",
+      "size": 31370,
+      "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/nihilism-without-verdict.md",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/yavlenie",
+      "branch": "main",
+      "path": "content/en/start.md",
+      "sha": "1eea6d887aa28802a34d4fd4b004e9c76a38948c",
+      "size": 21273,
+      "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/start.md",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/yavlenie",
+      "branch": "main",
+      "path": "content/en/weightlessness.md",
+      "sha": "bc30d39612f90b749eaace634ea2458a2532f2ac",
+      "size": 22399,
+      "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/weightlessness.md",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/yavlenie",
+      "branch": "main",
+      "path": "content/en/ya-mir-drugie.md",
+      "sha": "c06f0f82599b5e8489f686a37934cca7673a8351",
+      "size": 26547,
+      "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/ya-mir-drugie.md",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/yavlenie",
+      "branch": "main",
+      "path": "content/en/ya-ne-nuzhno-ustranyat.md",
+      "sha": "3dad877e7f4a1eeb27a3b7c3af7e540783c6cb54",
+      "size": 7824,
+      "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/ya-ne-nuzhno-ustranyat.md",
       "public_url": null
     }
   ]

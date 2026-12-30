@@ -4572,7 +4572,7 @@
   "parser_version": 1
  },
  "/en/index.html": {
-  "sha": "0ad55450563b1e6f12b859e063d528fb05c4dbef",
+  "sha": "ef114cb0b3b1f827df7ba7d14d5818f6407b3399",
   "refs": [
    "/Justresearch/en/index.html",
    "/Justresearch/index.html",
@@ -4616,7 +4616,7 @@
   "parser_version": 1
  },
  "/index.html": {
-  "sha": "30b6b739df94bb8cfc0b6c9d830a896c57c04fa2",
+  "sha": "08236e4ad89821b2ab51a3c8bdcc26a5aaf12fe0",
   "refs": [
    "/Justresearch/en/index.html",
    "/Justresearch/index.html",
@@ -5325,7 +5325,7 @@
   "refs": []
  },
  "/objections/en/index.html": {
-  "sha": "fbc45968d0f8515ad3c95222d636c1f266eba682",
+  "sha": "dcec956910ef4dd2a936ba9161995d03a954fb97",
   "refs": [
    "/Justresearch/01.html",
    "/Justresearch/02.html",
@@ -5594,7 +5594,7 @@
   "parser_version": 1
  },
  "/search/data/en.json": {
-  "sha": "97bf73ec0827143fe354279472f818910d829c36",
+  "sha": "fe70cf0ca20aad630f0239b88e41b1a7e820ba55",
   "refs": [
    "/Monophenomenalism/model_en-1.html",
    "/Monophenomenalism/model_en-2.html",
@@ -5608,7 +5608,7 @@
   ]
  },
  "/search/data/extra.json": {
-  "sha": "92410741c6055d7bf34cca02503336479de78b6a",
+  "sha": "86624b80d8d495fcc6f7f66e229efce38c1178c9",
   "refs": [
    "/Monophenomenalism/model-1.html",
    "/Monophenomenalism/model-2.html",
@@ -5627,7 +5627,7 @@
   "refs": []
  },
  "/search/data/ru.json": {
-  "sha": "18439e00e5b7485b1c83df6da71901757c3b2d19",
+  "sha": "2883b65cc26ead8f1c91fbca531413fd2c6e2158",
   "refs": [
    "/Monophenomenalism/model-1.html",
    "/Monophenomenalism/model-2.html",
@@ -5973,7 +5973,7 @@
   "refs": []
  },
  "/search/questions-en.html": {
-  "sha": "3106a2eeee2df9eb36d0ff44a8610617aa685db8",
+  "sha": "c120b9998a65e94819af830b5b017af60e748d08",
   "refs": [
    "/Justresearch/en/01.html",
    "/Justresearch/en/02.html",
@@ -6122,7 +6122,7 @@
   "parser_version": 1
  },
  "/search/questions-ru.html": {
-  "sha": "5652900f7df8bc354897329967de036053fb19f9",
+  "sha": "9de823149f7e4d105a6cbfb2218af21111c19596",
   "refs": [
    "/Justresearch/01.html",
    "/Justresearch/02.html",
@@ -12928,7 +12928,7 @@
   "parser_version": 1
  },
  "/second-reading/en/48.html": {
-  "sha": "2206210507565c0ef084cface36c6960b1619d92",
+  "sha": "bb7d635bd239d2f51c01516d4ace80ac05710ab1",
   "refs": [
    "/Monophenomenalism/model_en-2.html",
    "/Monophenomenalism/monophenomenalism_en-2.html",
@@ -13060,7 +13060,7 @@
   "parser_version": 1
  },
  "/second-reading/en/50.html": {
-  "sha": "cff96d64e3734f6b2499b0920f79747a5c6bba5a",
+  "sha": "63f2fc023a116e4dd96828c95fe57bc66b92901d",
   "refs": [
    "/Monophenomenalism/model_en-3.html",
    "/Monophenomenalism/monophenomenalism_en-3.html",
@@ -13821,7 +13821,7 @@
   "parser_version": 1
  },
  "/workspace/docs/registry-architecture.md": {
-  "sha": "f8311e5f9265c10e34d8367a44476eb37c77bd4c",
+  "sha": "bff98fefddb370367969a0cf369f0400bdbe3485",
   "refs": [],
   "parser_version": 1
  },
@@ -14038,7 +14038,7 @@
   "parser_version": 1
  },
  "/yavlenie/content/buddhism-monophenomenalism.md": {
-  "sha": "15e4cd2928523b0b43a2f4114a413ed4d53619b6",
+  "sha": "2dab12af11eed05553211fcbd3debe945f2f8d88",
   "refs": [
    "/Monophenomenalism/model-1.html",
    "/Monophenomenalism/monophenomenalism-1.html",
@@ -14076,7 +14076,7 @@
   "parser_version": 1
  },
  "/yavlenie/content/en/advaita-monophenomenalism.md": {
-  "sha": "58641e591228e0f423aedd0a7f02a196e83a41b9",
+  "sha": "6bcae01354b5b6fd473f06f14fb8991570bb50ae",
   "refs": [
    "/Monophenomenalism/model_en-1.html",
    "/Monophenomenalism/monophenomenalism_en-1.html",
@@ -14085,17 +14085,17 @@
   "parser_version": 1
  },
  "/yavlenie/content/en/after-ubermensch.md": {
-  "sha": "059a9c250bc14f822717dd79b24e22fe157e2978",
+  "sha": "d98bf70e0bb0ac175714a197ea6589a7457bab5c",
   "refs": [],
   "parser_version": 1
  },
  "/yavlenie/content/en/bol-ne-vydumka.md": {
-  "sha": "ca1f8bad2fc07c68409433abe4a82196f895b6f5",
+  "sha": "251523de78c35eb4872ff6d2e92b9877bf0c73ca",
   "refs": [],
   "parser_version": 1
  },
  "/yavlenie/content/en/buddhism-monophenomenalism.md": {
-  "sha": "c480bc94085749ae10ec9e9795d55f152fbfdc2a",
+  "sha": "3a0f841088467d3d9381be03b05034828f5a2d7e",
   "refs": [
    "/Monophenomenalism/model_en-1.html",
    "/Monophenomenalism/monophenomenalism_en-1.html",
@@ -14104,7 +14104,7 @@
   "parser_version": 1
  },
  "/yavlenie/content/en/daoism-monophenomenalism.md": {
-  "sha": "51c3f6f6abbe6de86782af2ec5c4580fab596c91",
+  "sha": "b00357d8318a988d245347dca0038fd4f587361e",
   "refs": [
    "/Monophenomenalism/model_en-1.html",
    "/Monophenomenalism/monophenomenalism_en-1.html",
@@ -14117,17 +14117,17 @@
   "parser_version": 1
  },
  "/yavlenie/content/en/fear.md": {
-  "sha": "281351fc8ad21e3cdf08c5c7a468129f3be6bddb",
+  "sha": "13228c70bdab3cb4673459a9587b7e70a0ebc372",
   "refs": [],
   "parser_version": 1
  },
  "/yavlenie/content/en/freedom.md": {
-  "sha": "f470b3f0b7d8b84e69188ccd788aa288ab80970c",
+  "sha": "1ce93eb213bbc3ec2e4dde828dfd3f4dbd65ebb9",
   "refs": [],
   "parser_version": 1
  },
  "/yavlenie/content/en/glossary.md": {
-  "sha": "fb879a2eebd3b7743edf48c95fe9ba101685d1a3",
+  "sha": "63f52ddb06e16c209335a3d6f15e777147286bb7",
   "refs": [
    "/yavlenie/en/start/index.html"
   ],
@@ -14139,12 +14139,12 @@
   "parser_version": 1
  },
  "/yavlenie/content/en/mistakes.md": {
-  "sha": "51dae26f1153b4a4dd07019a6e65ab1c21f8117f",
+  "sha": "77bb40914a9cbe8f03a2c2db0786e60de2eed498",
   "refs": [],
   "parser_version": 1
  },
  "/yavlenie/content/en/monophenomenalism-boundaries.md": {
-  "sha": "261d4785304a28f5263ebb727eb99c03068c8e2a",
+  "sha": "dcb2441fef32c0fb7c7bf88cfcd6b4cd7a90b77f",
   "refs": [
    "/Monophenomenalism/model_en-1.html",
    "/Monophenomenalism/monophenomenalism_en-1.html",
@@ -14153,7 +14153,7 @@
   "parser_version": 1
  },
  "/yavlenie/content/en/nihilism-without-verdict.md": {
-  "sha": "44641c8f9fb89626049a979f37f86e3947df9de9",
+  "sha": "242c7628bfe00f6b5752083f700a255fbffa6cc6",
   "refs": [],
   "parser_version": 1
  },
@@ -14163,7 +14163,7 @@
   "parser_version": 1
  },
  "/yavlenie/content/en/start.md": {
-  "sha": "c75342b9305327164c2fde6536dfc6a60deedd82",
+  "sha": "1eea6d887aa28802a34d4fd4b004e9c76a38948c",
   "refs": [
    "/yavlenie/en/after-ubermensch/index.html",
    "/yavlenie/en/freedom/index.html",
@@ -14173,7 +14173,7 @@
   "parser_version": 1
  },
  "/yavlenie/content/en/weightlessness.md": {
-  "sha": "2af0df679b3b91efddc91b29a4a4c939534b4114",
+  "sha": "bc30d39612f90b749eaace634ea2458a2532f2ac",
   "refs": [
    "/yavlenie/en/after-ubermensch/index.html",
    "/yavlenie/en/nihilism-without-verdict/index.html"
@@ -14181,12 +14181,12 @@
   "parser_version": 1
  },
  "/yavlenie/content/en/ya-mir-drugie.md": {
-  "sha": "3ea7a6deac755d894cf601269e6340cbc29f6438",
+  "sha": "c06f0f82599b5e8489f686a37934cca7673a8351",
   "refs": [],
   "parser_version": 1
  },
  "/yavlenie/content/en/ya-ne-nuzhno-ustranyat.md": {
-  "sha": "c303f54c4745537166f89ff560126dfc118e1d16",
+  "sha": "3dad877e7f4a1eeb27a3b7c3af7e540783c6cb54",
   "refs": [],
   "parser_version": 1
  },
