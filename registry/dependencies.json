@@ -13689,6 +13689,257 @@
   ],
   "parser_version": 1
  },
+ "/workspace/AGENTS.md": {
+  "sha": "ee0c5ce753c90081e1789e54fb93f068bdb2adf1",
+  "refs": [
+   "/Monophenomenalism/index.html",
+   "/workspace/docs/abbreviations.md",
+   "/workspace/docs/writing.md",
+   "/workspace/index.html",
+   "/workspace/llms-full.txt",
+   "/workspace/llms.txt"
+  ],
+  "parser_version": 1
+ },
+ "/workspace/docs/abbreviations.md": {
+  "sha": "609f702545b7337afbe43afcc69d2c6773d00e3c",
+  "refs": [
+   "/Justresearch/index.html",
+   "/Monophenomenalism/model-1.html",
+   "/Monophenomenalism/model_en-1.html",
+   "/Monophenomenalism/model_en.txt",
+   "/Monophenomenalism/model_ru.txt",
+   "/Monophenomenalism/monophenomenalism-1.html",
+   "/Monophenomenalism/monophenomenalism_en-1.html",
+   "/Monophenomenalism/working_map-1.html",
+   "/Monophenomenalism/working_map_en-1.html",
+   "/index.html",
+   "/map/index.html",
+   "/mapobjections/index.html",
+   "/objections/en/index.html",
+   "/objections/index.html",
+   "/search/index.html",
+   "/second-reading/index.html",
+   "/workspace/index.html"
+  ],
+  "parser_version": 1
+ },
+ "/workspace/docs/en/architecture.md": {
+  "sha": "9190eaac5daabbdb77fca6134b7eb9cea4abbc7e",
+  "refs": [
+   "/Justresearch/en/index.html",
+   "/Justresearch/en/llms.txt",
+   "/Justresearch/index.html",
+   "/Justresearch/llms.txt",
+   "/map/ai_guide_en.txt",
+   "/map/ai_guide_ru.txt",
+   "/map/en.html",
+   "/map/index.html",
+   "/map/llms-en.txt",
+   "/map/llms.txt",
+   "/map/map-data-en.json",
+   "/map/map-data.json",
+   "/map/text/en/index.html",
+   "/map/text/index.html",
+   "/mapobjections/catalog.js",
+   "/mapobjections/index.html",
+   "/objections/en/index.html",
+   "/objections/index.html",
+   "/projects/catalog.json",
+   "/search/index.html",
+   "/search/llms.txt",
+   "/search/questions-en.html",
+   "/search/questions-ru.html",
+   "/second-reading/ai_guide_en.txt",
+   "/second-reading/ai_guide_ru.txt",
+   "/second-reading/en/index.html",
+   "/second-reading/en/llms.txt",
+   "/second-reading/index.html",
+   "/second-reading/llms.txt",
+   "/yavlenie/ai_guide.txt",
+   "/yavlenie/en/ai_guide.txt",
+   "/yavlenie/en/index.html",
+   "/yavlenie/en/llms.txt",
+   "/yavlenie/index.html",
+   "/yavlenie/llms.txt"
+  ],
+  "parser_version": 1
+ },
+ "/workspace/docs/en/author.md": {
+  "sha": "43e9c06db19f20c44e6fd9db88d8fabc5302e762",
+  "refs": [
+   "/Monophenomenalism/corpus.json",
+   "/Monophenomenalism/index.html",
+   "/index.html"
+  ],
+  "parser_version": 1
+ },
+ "/workspace/docs/en/core.md": {
+  "sha": "0ee871af6f2358c239af8ceadca2071a29dd6519",
+  "refs": [],
+  "parser_version": 1
+ },
+ "/workspace/docs/en/sources.md": {
+  "sha": "b9aaa02fbc6c35fe9015f1223ee7ec2ef3277f57",
+  "refs": [
+   "/Monophenomenalism/Model of the Phenomenon. English Translation. Draft v2.pdf",
+   "/Monophenomenalism/Monophenomenalism. English Translation. Draft v1.pdf",
+   "/Monophenomenalism/model_en-1.html",
+   "/Monophenomenalism/model_en.txt",
+   "/Monophenomenalism/monophenomenalism_en-1.html",
+   "/Monophenomenalism/monophenomenalism_en.txt",
+   "/Monophenomenalism/working_map_en-1.html",
+   "/Monophenomenalism/working_map_en.pdf",
+   "/Monophenomenalism/working_map_en.txt",
+   "/yavlenie/en/works/model/index.html",
+   "/yavlenie/en/works/monophenomenalism/index.html",
+   "/yavlenie/en/works/working-map/index.html"
+  ],
+  "parser_version": 1
+ },
+ "/workspace/docs/en/standards.md": {
+  "sha": "ed482053ebba7f0fb42de45e3afcd87d6f894f3f",
+  "refs": [
+   "/workspace/docs/translation.md"
+  ],
+  "parser_version": 1
+ },
+ "/workspace/docs/en/start.md": {
+  "sha": "4f36d4b705021ad135898562ddc7d3e71167ecde",
+  "refs": [
+   "/workspace/docs/abbreviations.md",
+   "/workspace/registry/dependencies.json",
+   "/workspace/registry/files.json"
+  ],
+  "parser_version": 1
+ },
+ "/workspace/docs/en/workflows.md": {
+  "sha": "e4036425fef76321b50ca533cbc6ec5c3e4f67bb",
+  "refs": [
+   "/workspace/docs/writing.md"
+  ],
+  "parser_version": 1
+ },
+ "/workspace/docs/registry-architecture.md": {
+  "sha": "f8311e5f9265c10e34d8367a44476eb37c77bd4c",
+  "refs": [],
+  "parser_version": 1
+ },
+ "/workspace/docs/registry-policy.md": {
+  "sha": "07ff9925328deda8b0d350f0961dbdc837c945e0",
+  "refs": [],
+  "parser_version": 1
+ },
+ "/workspace/docs/ru/architecture.md": {
+  "sha": "3d6c299e0680ccf7f1788f36bb16e1550d80cc96",
+  "refs": [
+   "/Justresearch/en/index.html",
+   "/Justresearch/en/llms.txt",
+   "/Justresearch/index.html",
+   "/Justresearch/llms.txt",
+   "/map/ai_guide_en.txt",
+   "/map/ai_guide_ru.txt",
+   "/map/en.html",
+   "/map/index.html",
+   "/map/llms-en.txt",
+   "/map/llms.txt",
+   "/map/map-data-en.json",
+   "/map/map-data.json",
+   "/map/text/en/index.html",
+   "/map/text/index.html",
+   "/mapobjections/catalog.js",
+   "/mapobjections/index.html",
+   "/objections/en/index.html",
+   "/objections/index.html",
+   "/projects/catalog.json",
+   "/search/index.html",
+   "/search/llms.txt",
+   "/search/questions-en.html",
+   "/search/questions-ru.html",
+   "/second-reading/ai_guide_en.txt",
+   "/second-reading/ai_guide_ru.txt",
+   "/second-reading/en/index.html",
+   "/second-reading/en/llms.txt",
+   "/second-reading/index.html",
+   "/second-reading/llms.txt",
+   "/yavlenie/ai_guide.txt",
+   "/yavlenie/en/ai_guide.txt",
+   "/yavlenie/en/index.html",
+   "/yavlenie/en/llms.txt",
+   "/yavlenie/index.html",
+   "/yavlenie/llms.txt"
+  ],
+  "parser_version": 1
+ },
+ "/workspace/docs/ru/author.md": {
+  "sha": "f04bc2474aa4d4ad276086550151862692dc672e",
+  "refs": [
+   "/Monophenomenalism/corpus.json",
+   "/Monophenomenalism/index.html",
+   "/index.html"
+  ],
+  "parser_version": 1
+ },
+ "/workspace/docs/ru/core.md": {
+  "sha": "84c2dd4193ab83da73c6a152ef4e4b7693833b96",
+  "refs": [],
+  "parser_version": 1
+ },
+ "/workspace/docs/ru/sources.md": {
+  "sha": "c8cda226754157b6f3558a12ea94afb380fd04d7",
+  "refs": [
+   "/Monophenomenalism/model-1.html",
+   "/Monophenomenalism/model.pdf",
+   "/Monophenomenalism/model_ru.txt",
+   "/Monophenomenalism/monophenomenalism-1.html",
+   "/Monophenomenalism/monophenomenalism.pdf",
+   "/Monophenomenalism/monophenomenalism_ru.txt",
+   "/Monophenomenalism/working_map-1.html",
+   "/Monophenomenalism/working_map.pdf",
+   "/Monophenomenalism/working_map_ru.txt",
+   "/yavlenie/works/model/index.html",
+   "/yavlenie/works/monophenomenalism/index.html",
+   "/yavlenie/works/working-map/index.html"
+  ],
+  "parser_version": 1
+ },
+ "/workspace/docs/ru/standards.md": {
+  "sha": "e0f73e531dcc4f20b0a34752a057fc35d0542d39",
+  "refs": [
+   "/workspace/docs/translation.md"
+  ],
+  "parser_version": 1
+ },
+ "/workspace/docs/ru/start.md": {
+  "sha": "14d115a5b871db0fcb3d740b1aac0ca658ae2e6a",
+  "refs": [
+   "/workspace/docs/abbreviations.md",
+   "/workspace/registry/dependencies.json",
+   "/workspace/registry/files.json"
+  ],
+  "parser_version": 1
+ },
+ "/workspace/docs/ru/workflows.md": {
+  "sha": "4a6253f25c065c7e4ed412cb4884de52c76782f7",
+  "refs": [
+   "/workspace/docs/writing.md"
+  ],
+  "parser_version": 1
+ },
+ "/workspace/docs/translation.md": {
+  "sha": "2eb16cf3e5a7087c8b91fa232ada913b5a123c44",
+  "refs": [
+   "/Monophenomenalism/corpus.json",
+   "/workspace/docs/en/core.md",
+   "/workspace/docs/ru/core.md"
+  ],
+  "parser_version": 1
+ },
+ "/workspace/docs/writing.md": {
+  "sha": "6835594498d31f5a1b3130751cccb275bd9004d9",
+  "refs": [],
+  "parser_version": 1
+ },
  "/workspace/index.html": {
   "sha": "32a481d4ed223c65acf3c9e66f1113dc01e87987",
   "refs": [

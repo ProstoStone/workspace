@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "scanned_at": "2026-12-30T15:17:17.864930+00:00",
+  "scanned_at": "2026-12-30T15:36:26.317858+00:00",
   "projects": [
     {
       "repository": "ProstoStone/Justresearch",
@@ -6092,8 +6092,8 @@
       "repository": "ProstoStone/workspace",
       "branch": "main",
       "path": "scripts/dependencies.py",
-      "sha": "f796aee3bc9e58c9c6ee24a24e22a58503f8e38e",
-      "size": 18392,
+      "sha": "49b486ac595caa0411b60177006c18a1aa900c4d",
+      "size": 20684,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/scripts/dependencies.py",
       "public_url": null
     },
@@ -6146,8 +6146,8 @@
       "repository": "ProstoStone/workspace",
       "branch": "main",
       "path": "tests/test_dependencies.py",
-      "sha": "b491154c752e51c74ecc409e6d18e6a233914ced",
-      "size": 31368,
+      "sha": "8797e35628e2811b72fa769c5597e4c0731efa6c",
+      "size": 35025,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/tests/test_dependencies.py",
       "public_url": null
     },
