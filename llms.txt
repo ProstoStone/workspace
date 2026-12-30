@@ -22,4 +22,5 @@ Individual guides and registries are preferred for targeted tasks; the consolida
 - [Author and publications (EN)](https://prostostone.github.io/workspace/docs/en/author.md)
 - [Canonical publication records and DOI](https://prostostone.github.io/Monophenomenalism/corpus.json)
 
+- [Guidelines for philosophical writing (RU/EN)](https://prostostone.github.io/workspace/docs/writing.md)
 - [Semantic translation RU ↔ EN](https://prostostone.github.io/workspace/docs/translation.md)
