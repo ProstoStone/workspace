@@ -2359,14 +2359,14 @@
       "editions": {
         "en": {
           "path": "content/en/weightlessness.md",
-          "sha": "50057337439e628c2f8dd201413b9930d19abf34",
+          "sha": "17c3fd9774e722d302c779e40daefecfb86e16dc",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/weightlessness.md",
           "public_url": "https://prostostone.github.io/yavlenie/en/weightlessness/",
           "publication_kind": "generated"
         },
         "ru": {
           "path": "content/weightlessness.md",
-          "sha": "94b1861d4e073707ad6e70fe57f089b520280cfa",
+          "sha": "acd4081ca86dd6c4d0d87f2acf148840431387ff",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/weightlessness.md",
           "public_url": "https://prostostone.github.io/yavlenie/weightlessness/",
           "publication_kind": "generated"
