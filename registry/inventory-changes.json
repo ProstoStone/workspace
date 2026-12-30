@@ -1,60 +1,33 @@
 {
-  "scanned_at": "2026-12-30T04:41:42.240975+00:00",
+  "scanned_at": "2026-12-30T04:42:03.298563+00:00",
   "added": [],
   "removed": [],
   "modified": [
     {
-      "repository": "ProstoStone/mapobjections",
+      "repository": "ProstoStone/workspace",
       "branch": "main",
-      "path": "map.js",
-      "sha": "d245cb929f7a41b30b255cfeb48a9951c3772e3b",
-      "size": 112902,
-      "github_url": "https://github.com/ProstoStone/mapobjections/blob/main/map.js",
-      "public_url": null
-    },
-    {
-      "repository": "ProstoStone/objections",
-      "branch": "main",
-      "path": "catalog.js",
-      "sha": "c8963f2008bf615a556d13a9b27d795c213d286f",
-      "size": 23827,
-      "github_url": "https://github.com/ProstoStone/objections/blob/main/catalog.js",
+      "path": "index.html",
+      "sha": "636f1cd537e63c7a6e62a6b7c832a95d5893b42e",
+      "size": 21463,
+      "github_url": "https://github.com/ProstoStone/workspace/blob/main/index.html",
       "public_url": null
     },
     {
       "repository": "ProstoStone/workspace",
       "branch": "main",
-      "path": "scripts/dependencies.py",
-      "sha": "f796aee3bc9e58c9c6ee24a24e22a58503f8e38e",
-      "size": 18392,
-      "github_url": "https://github.com/ProstoStone/workspace/blob/main/scripts/dependencies.py",
+      "path": "registry-ui.js",
+      "sha": "b09cc2bd86bd828a47edce88229f88e4b925b0af",
+      "size": 12686,
+      "github_url": "https://github.com/ProstoStone/workspace/blob/main/registry-ui.js",
       "public_url": null
     },
     {
       "repository": "ProstoStone/workspace",
       "branch": "main",
-      "path": "tests/test_dependencies.py",
-      "sha": "b491154c752e51c74ecc409e6d18e6a233914ced",
-      "size": 31368,
-      "github_url": "https://github.com/ProstoStone/workspace/blob/main/tests/test_dependencies.py",
-      "public_url": null
-    },
-    {
-      "repository": "ProstoStone/yavlenie",
-      "branch": "main",
-      "path": "content/en/weightlessness.md",
-      "sha": "17c3fd9774e722d302c779e40daefecfb86e16dc",
-      "size": 22399,
-      "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/weightlessness.md",
-      "public_url": null
-    },
-    {
-      "repository": "ProstoStone/yavlenie",
-      "branch": "main",
-      "path": "content/weightlessness.md",
-      "sha": "acd4081ca86dd6c4d0d87f2acf148840431387ff",
-      "size": 38871,
-      "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/weightlessness.md",
+      "path": "tests/architecture-links.test.mjs",
+      "sha": "01a87a1e677ee7e90ae94f9d0ca652606dc1b4e6",
+      "size": 9295,
+      "github_url": "https://github.com/ProstoStone/workspace/blob/main/tests/architecture-links.test.mjs",
       "public_url": null
     }
   ]

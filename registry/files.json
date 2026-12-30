@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "scanned_at": "2026-12-30T04:41:42.240975+00:00",
+  "scanned_at": "2026-12-30T04:42:03.298563+00:00",
   "projects": [
     {
       "repository": "ProstoStone/Justresearch",
@@ -6029,8 +6029,8 @@
       "repository": "ProstoStone/workspace",
       "branch": "main",
       "path": "index.html",
-      "sha": "e566c4baec9ab3e1da068a6c24d5ca963e48a12d",
-      "size": 20653,
+      "sha": "636f1cd537e63c7a6e62a6b7c832a95d5893b42e",
+      "size": 21463,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/index.html",
       "public_url": null
     },
@@ -6047,8 +6047,8 @@
       "repository": "ProstoStone/workspace",
       "branch": "main",
       "path": "registry-ui.js",
-      "sha": "714df3b50b2fe0411de400aa1e2b092403bdf8e4",
-      "size": 12105,
+      "sha": "b09cc2bd86bd828a47edce88229f88e4b925b0af",
+      "size": 12686,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/registry-ui.js",
       "public_url": null
     },
@@ -6128,8 +6128,8 @@
       "repository": "ProstoStone/workspace",
       "branch": "main",
       "path": "tests/architecture-links.test.mjs",
-      "sha": "a46f0f86a774e01810cd44661d54792f7dd38557",
-      "size": 3090,
+      "sha": "01a87a1e677ee7e90ae94f9d0ca652606dc1b4e6",
+      "size": 9295,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/tests/architecture-links.test.mjs",
       "public_url": null
     },
