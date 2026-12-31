@@ -112,8 +112,18 @@ CRITICISM_MAP_TARGETS = {
     '/search/data/criticism-ru.json': '/mapobjections/',
     '/search/data/criticism-en.json': '/mapobjections/en/',
 }
-# Invalidate cached records made before the six-field index supported map URLs.
-CRITICISM_PARSER_VERSION = 1
+# Explicit inputs to Search's tools/sync_criticism.py; these are build
+# dependencies, not result URLs. Keep the runtime targets separately above.
+CRITICISM_BUILD_INPUTS = {
+    path: (
+        target + 'corpus.html',
+        CRITICISM_MAP_TARGETS[path] + 'catalog.js',
+        '/search/data/criticism-queries.json',
+    )
+    for path, target in CRITICISM_TARGETS.items()
+}
+# Invalidate only the two derived indexes when their build inputs are tracked.
+CRITICISM_PARSER_VERSION = 2
 SEARCH_FILES.update(CRITICISM_TARGETS)
 LIBRARY_BASE = 'https://prostostone.github.io/Monophenomenalism/'
 MAP_CATALOGUE_TARGETS = {
@@ -550,6 +560,7 @@ def links(path, text):
                 continue
             target = (workspace_document_target(url) if WORKSPACE_DOC_PATH.fullmatch(path) else None) or unquote(url.path)
             result.add(target + 'index.html' if target.endswith('/') else target)
+    result.update(CRITICISM_BUILD_INPUTS.get(path, ()))
     return sorted(result - {path})
 
 
@@ -608,5 +619,9 @@ def scan(files):
         for home, source in CRITICISM_CORPORA.items():
             if source not in paths or source not in records.get(home, {}).get('refs', []):
                 raise RuntimeError('Incomplete criticism corpus dependency; previous snapshot retained')
+    for index, inputs in CRITICISM_BUILD_INPUTS.items():
+        if index in paths and (not set(inputs) <= paths.keys()
+                               or not set(inputs) <= set(records.get(index, {}).get('refs', []))):
+            raise RuntimeError('Incomplete criticism index build dependency; previous snapshot retained')
     out.write_text(json.dumps(records, ensure_ascii=False, separators=(',', ':\u0020'), indent=1)+'\n')
     print('Static references scanned:', len(records), 'of', len(sources))

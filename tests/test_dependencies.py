@@ -100,8 +100,12 @@ class SearchDependencyTests(unittest.TestCase):
         for lang, target in (('ru', '/objections/index.html'), ('en', '/objections/en/index.html')):
             index = '/search/data/criticism-' + lang + '.json'
             self.assertIn(index, SEARCH_FILES)
-            self.assertEqual(links(index, json.dumps(rows)), [target])
-            self.assertEqual(links(index, '[]'), [])
+            suffix = '' if lang == 'ru' else 'en/'
+            inputs = ['/mapobjections/' + suffix + 'catalog.js',
+                      '/objections/' + suffix + 'corpus.html',
+                      '/search/data/criticism-queries.json']
+            self.assertEqual(links(index, json.dumps(rows)), sorted([target] + inputs))
+            self.assertEqual(links(index, '[]'), inputs)
 
     def test_criticism_map_rows_add_the_correct_language_map(self):
         for lang, suffix in (('ru', ''), ('en', 'en/')):
@@ -116,8 +120,11 @@ class SearchDependencyTests(unittest.TestCase):
                               '/objections/' + suffix + '#list/cr-003',
                               '/mapobjections/' + suffix + '#read-CR-003'])
             self.assertEqual(links(index, data),
-                             ['/mapobjections/' + suffix + 'index.html',
-                              '/objections/' + suffix + 'index.html'])
+                             ['/mapobjections/' + suffix + 'catalog.js',
+                              '/mapobjections/' + suffix + 'index.html',
+                              '/objections/' + suffix + 'corpus.html',
+                              '/objections/' + suffix + 'index.html',
+                              '/search/data/criticism-queries.json'])
 
     def test_criticism_index_rejects_unexpected_schema(self):
         index = '/search/data/criticism-ru.json'
@@ -580,22 +587,61 @@ class SnapshotTests(unittest.TestCase):
                 scan([file])
         self.assertEqual(self.out.read_bytes(), before)
 
-    def test_criticism_cache_invalidates_only_old_parser_records(self):
+    def criticism_index_fixture(self):
         path = '/search/data/criticism-en.json'
         raw = json.dumps([['001', 'title', 'keywords', [], [], ['question', 'answer']]]).encode()
         sha = hashlib.sha1(b'blob %d\0' % len(raw) + raw).hexdigest()
-        file = {'repository': 'ProstoStone/prostostone.github.io', 'branch': 'main',
-                'path': 'search/data/criticism-en.json', 'sha': sha}
-        self.out.write_text(json.dumps({path: {'sha': sha, 'refs': ['/objections/en/index.html']}}))
+        files = [{'repository': 'ProstoStone/prostostone.github.io', 'branch': 'main',
+                  'path': path[1:], 'sha': sha}]
+        cache = {path: {'sha': sha, 'refs': ['/objections/en/index.html'],
+                        'parser_version': 1}}
+
+        def source(path, refs=None, parser_version=None):
+            files.append({'repository': 'ProstoStone/prostostone.github.io',
+                          'branch': 'main', 'path': path[1:], 'sha': path})
+            if refs is not None:
+                cache[path] = {'sha': path, 'refs': refs,
+                               'parser_version': parser_version}
+
+        for suffix in ('', 'en/'):
+            base = '/objections/' + suffix
+            source(base + 'corpus.html')
+            source(base + 'index.html', [base + 'corpus.html'],
+                   CRITICISM_HOME_PARSER_VERSION)
+        source('/mapobjections/en/catalog.js', [], MAP_CATALOGUE_PARSER_VERSION)
+        source('/search/data/criticism-queries.json')
+        self.out.write_text(json.dumps(cache))
+        return path, raw, sha, files
+
+    def test_criticism_cache_invalidates_only_old_parser_records(self):
+        path, raw, sha, files = self.criticism_index_fixture()
         with patch('scripts.dependencies.urlopen', return_value=io.BytesIO(raw)) as read:
-            scan([file])
+            scan(files)
             read.assert_called_once()
-        expected = {'sha': sha, 'refs': ['/mapobjections/en/index.html', '/objections/en/index.html'],
-                    'parser_version': CRITICISM_PARSER_VERSION}
+        expected = {'sha': sha, 'refs': [
+            '/mapobjections/en/catalog.js', '/mapobjections/en/index.html',
+            '/objections/en/corpus.html', '/objections/en/index.html',
+            '/search/data/criticism-queries.json'],
+            'parser_version': CRITICISM_PARSER_VERSION}
         self.assertEqual(json.loads(self.out.read_text())[path], expected)
         with patch('scripts.dependencies.urlopen', side_effect=AssertionError('cache should be used')):
-            scan([file])
+            scan(files)
         self.assertEqual(json.loads(self.out.read_text())[path], expected)
+
+    def test_missing_criticism_index_input_keeps_previous_snapshot(self):
+        path, raw, sha, files = self.criticism_index_fixture()
+        with patch('scripts.dependencies.urlopen', return_value=io.BytesIO(raw)):
+            scan(files)
+        before = self.out.read_bytes()
+        for missing in ('/mapobjections/en/catalog.js', '/objections/en/corpus.html',
+                        '/search/data/criticism-queries.json'):
+            with self.subTest(missing=missing):
+                incomplete = [file for file in files if '/' + file['path'] != missing]
+                with patch('scripts.dependencies.urlopen',
+                           side_effect=AssertionError('cache should be used')):
+                    with self.assertRaisesRegex(RuntimeError, 'Incomplete criticism .* dependency'):
+                        scan(incomplete)
+                self.assertEqual(self.out.read_bytes(), before)
 
     def test_catalogue_cache_invalidates_only_old_parser_records(self):
         path = '/mapobjections/catalog.js'
