@@ -112,6 +112,8 @@ MAP_CATALOGUE_TARGETS = {
 }
 # Invalidate the previous generic-JS cache for these two files only.
 MAP_CATALOGUE_PARSER_VERSION = 1
+MAP_READINGS_FILES = {'/mapobjections/readings.js', '/mapobjections/en/readings.js'}
+MAP_READINGS_PARSER_VERSION = 1
 
 
 # These published JSON sources contain known, explicit addressing fields.
@@ -409,6 +411,83 @@ def map_catalogue_refs(path, text):
         yield item['article']
 
 
+class ReadingLinks(HTMLParser):
+    """Read hrefs from displayed reading HTML, not scripts or arbitrary prose."""
+    def __init__(self):
+        super().__init__()
+        self.refs = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag == 'a':
+            for name, value in attrs:
+                if name == 'href':
+                    self.refs.extend(json_url(value))
+
+
+def map_readings_refs(text):
+    # The two reading assignments contain JSON literals separated by comments.
+    # Do not execute JS or harvest apparent URLs from labels, notes or prose.
+    decoder = json.JSONDecoder()
+    gap = r'(?:\s|//[^\r\n]*(?:\r?\n|$))*'
+
+    def assignment(rest, name):
+        match = re.match(gap + r'mapCatalogue\.' + name + r'\s*=\s*', rest)
+        if not match:
+            raise ValueError('Unexpected map readings declaration')
+        value, end = decoder.raw_decode(rest, match.end())
+        semi = re.match(r'\s*;', rest[end:])
+        if not semi:
+            raise ValueError('Unexpected map readings assignment')
+        return value, rest[end + semi.end():]
+
+    references, rest = assignment(text, 'references')
+    readings, rest = assignment(rest, 'readings')
+    if not re.fullmatch(gap, rest):
+        raise ValueError('Unexpected map readings suffix')
+    if not isinstance(references, list) or not references:
+        raise ValueError('Unexpected map reading references')
+    for ref in references:
+        if (not isinstance(ref, list) or len(ref) not in (2, 5)
+                or any(not isinstance(value, str) for value in ref)):
+            raise ValueError('Unexpected map reading reference')
+        yield from json_url(ref[1])
+        if len(ref) == 5:
+            # Archived editions remain external evidence, not file dependencies.
+            list(json_url(ref[3]))
+
+    seen = set()
+    required = {'id', 'where', 'quote', 'reply', 'note', 'refs'}
+    for reading in json_rows(readings, 'map readings'):
+        if not required <= reading.keys() <= required | {'challenge'}:
+            raise ValueError('Unexpected map reading fields')
+        ident = reading['id']
+        if type(ident) is not int or not 1 <= ident <= 999 or ident in seen:
+            raise ValueError('Unexpected map reading ID')
+        seen.add(ident)
+        if not isinstance(reading['where'], list) or not reading['where']:
+            raise ValueError('Unexpected map reading locations')
+        for where in reading['where']:
+            if (not isinstance(where, list) or len(where) != 3
+                    or any(not isinstance(value, str) for value in where)):
+                raise ValueError('Unexpected map reading location')
+            yield from json_url(where[1])
+        indices = reading['refs']
+        if (not isinstance(indices, list) or not indices
+                or any(type(index) is not int or not 0 <= index < len(references)
+                       for index in indices)):
+            raise ValueError('Unexpected map reading reference indices')
+        if not isinstance(reading['note'], str):
+            raise ValueError('Unexpected map reading note')
+        for field in ('quote', 'reply', 'challenge'):
+            if field in reading:
+                if not isinstance(reading[field], str):
+                    raise ValueError('Unexpected map reading HTML')
+                parser = ReadingLinks()
+                parser.feed(reading[field])
+                parser.close()
+                yield from parser.refs
+
+
 def links(path, text):
     base = 'https://prostostone.github.io' + path
     if path in SEARCH_FILES:
@@ -416,6 +495,8 @@ def links(path, text):
         refs = search_refs(path, text)
     elif path in MAP_CATALOGUE_TARGETS:
         refs = map_catalogue_refs(path, text)
+    elif path in MAP_READINGS_FILES:
+        refs = map_readings_refs(text)
     elif path in STRUCTURED_JSON_FILES:
         refs = structured_json_refs(path, text)
     elif ARTICLE_MARKDOWN_PATH.fullmatch(path):
@@ -461,6 +542,7 @@ def scan(files):
         sha = f['sha']
         cached = old.get(path, {})
         parser_version = (MAP_CATALOGUE_PARSER_VERSION if path in MAP_CATALOGUE_TARGETS
+                          else MAP_READINGS_PARSER_VERSION if path in MAP_READINGS_FILES
                           else CRITICISM_PARSER_VERSION if path in CRITICISM_TARGETS
                           else STRUCTURED_JSON_PARSER_VERSION if path in STRUCTURED_JSON_FILES
                           else ARTICLE_MARKDOWN_PARSER_VERSION if ARTICLE_MARKDOWN_PATH.fullmatch(path)

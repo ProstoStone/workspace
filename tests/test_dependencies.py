@@ -9,6 +9,7 @@ from unittest.mock import patch
 
 from scripts.dependencies import (links, SEARCH_FILES, search_refs, scan,
                                   MAP_CATALOGUE_PARSER_VERSION, CRITICISM_PARSER_VERSION,
+                                  MAP_READINGS_FILES, MAP_READINGS_PARSER_VERSION,
                                   STRUCTURED_JSON_FILES, STRUCTURED_JSON_PARSER_VERSION,
                                   ARTICLE_MARKDOWN_PARSER_VERSION, HTML_PARSER_VERSION,
                                   MACHINE_GUIDE_PARSER_VERSION,
@@ -184,6 +185,58 @@ class MapCatalogueTests(unittest.TestCase):
         for malformed in inputs:
             with self.subTest(malformed=malformed), self.assertRaises(ValueError):
                 links(path, malformed)
+
+def map_readings(references, readings):
+    return ('// References\nmapCatalogue.references = ' + json.dumps(references) + ';\n'
+            '// Displayed readings\nmapCatalogue.readings = ' + json.dumps(readings) + ';\n')
+
+
+def reading_fixture():
+    root = 'https://prostostone.github.io'
+    references = [
+        ['Link', root + '/work.html#1', 'Title', root + '/ignore-pinned.html', 'Archive title'],
+        ['Duplicate file', root + '/work.html#2'],
+        ['External', 'https://example.org/article'],
+    ]
+    readings = [{'id': 1, 'where': [['Location', root + '/where/', 'Title']],
+                 'quote': '<a href="' + root + '/quote.html#x">quoted</a>',
+                 'reply': '<a href="' + root + '/reply.html">reply</a> '
+                          '<p>' + root + '/ignore-prose.html</p>',
+                 'challenge': '<a href="' + root + '/challenge.html">test</a>',
+                 'note': root + '/ignore-note.html', 'refs': [0, 1, 2, 1]}]
+    return references, readings
+
+
+class MapReadingsTests(unittest.TestCase):
+    def test_explicit_addresses_and_href_only_for_both_languages(self):
+        references, readings = reading_fixture()
+        for path in MAP_READINGS_FILES:
+            with self.subTest(path=path):
+                self.assertEqual(links(path, map_readings(references, readings)),
+                                 ['/challenge.html', '/quote.html', '/reply.html',
+                                  '/where/index.html', '/work.html'])
+
+    def test_unexpected_schema_fails_closed_without_executing(self):
+        path = '/mapobjections/readings.js'
+        references, readings = reading_fixture()
+        reading = readings[0]
+        malformed = [
+            map_readings([], readings),
+            map_readings([['Title', 1]], readings),
+            map_readings(references, []),
+            map_readings(references, [reading, reading]),
+            map_readings(references, [{**reading, 'id': True}]),
+            map_readings(references, [{**reading, 'where': [['Only title']]}]),
+            map_readings(references, [{**reading, 'refs': [3]}]),
+            map_readings(references, [{**reading, 'refs': [True]}]),
+            map_readings(references, [{**reading, 'quote': 1}]),
+            map_readings(references, [{**reading, 'reply': '<a href="javascript:evil()">bad</a>'}]),
+            map_readings(references, readings) + 'runCode();',
+        ]
+        for source in malformed:
+            with self.subTest(source=source[:60]), self.assertRaises(ValueError):
+                links(path, source)
+
 
 ROOT = 'https://prostostone.github.io'
 
@@ -510,6 +563,34 @@ class SnapshotTests(unittest.TestCase):
         with patch('scripts.dependencies.urlopen', side_effect=AssertionError('cache should be used')):
             scan([file])
         self.assertEqual(json.loads(self.out.read_text())[path], expected)
+
+    def test_map_readings_cache_invalidates_old_generic_js_records(self):
+        path = '/mapobjections/en/readings.js'
+        raw = map_readings(*reading_fixture()).encode()
+        sha = hashlib.sha1(b'blob %d\0' % len(raw) + raw).hexdigest()
+        file = {'repository': 'ProstoStone/prostostone.github.io', 'branch': 'main',
+                'path': path.lstrip('/'), 'sha': sha}
+        self.out.write_text(json.dumps({path: {'sha': sha, 'refs': []}}))
+        with patch('scripts.dependencies.urlopen', return_value=io.BytesIO(raw)) as read:
+            scan([file])
+            read.assert_called_once()
+        expected = {'sha': sha, 'refs': links(path, raw.decode()),
+                    'parser_version': MAP_READINGS_PARSER_VERSION}
+        self.assertEqual(json.loads(self.out.read_text())[path], expected)
+        with patch('scripts.dependencies.urlopen', side_effect=AssertionError('cache should be used')):
+            scan([file])
+        self.assertEqual(json.loads(self.out.read_text())[path], expected)
+
+    def test_bad_map_readings_keeps_previous_snapshot(self):
+        before = self.out.read_bytes()
+        raw = b'mapCatalogue.references = [];'
+        sha = hashlib.sha1(b'blob %d\0' % len(raw) + raw).hexdigest()
+        file = {'repository': 'ProstoStone/prostostone.github.io', 'branch': 'main',
+                'path': 'mapobjections/readings.js', 'sha': sha}
+        with patch('scripts.dependencies.urlopen', return_value=io.BytesIO(raw)):
+            with self.assertRaisesRegex(RuntimeError, 'Incomplete dependency scan'):
+                scan([file])
+        self.assertEqual(self.out.read_bytes(), before)
 
     def test_bad_map_catalogue_keeps_previous_snapshot(self):
         before = self.out.read_bytes()
