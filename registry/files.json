@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "scanned_at": "2026-12-31T01:12:23.942753+00:00",
+  "scanned_at": "2026-12-31T06:44:07.463510+00:00",
   "projects": [
     {
       "repository": "ProstoStone/Justresearch",
@@ -4220,8 +4220,8 @@
       "repository": "ProstoStone/search",
       "branch": "main",
       "path": "tests/test_sync_criticism.py",
-      "sha": "e23f35fe28861fdfeb8393214c4688a57df0ce45",
-      "size": 1154,
+      "sha": "3e4b55256755dd2243a5a7aa8cf10554df5297c5",
+      "size": 2067,
       "github_url": "https://github.com/ProstoStone/search/blob/main/tests/test_sync_criticism.py",
       "public_url": null
     },
@@ -4283,7 +4283,7 @@
       "repository": "ProstoStone/search",
       "branch": "main",
       "path": "tools/sync_criticism.py",
-      "sha": "d685825abfac2410c940761e5a7a62ce081adc6a",
+      "sha": "a0bb8fc02592a615538ad8dd740da33123c58e94",
       "size": 6087,
       "github_url": "https://github.com/ProstoStone/search/blob/main/tools/sync_criticism.py",
       "public_url": null
