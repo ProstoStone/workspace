@@ -6357,6 +6357,27 @@
   ],
   "parser_version": 1
  },
+ "/assets/ecosystem-footer-links.json": {
+  "sha": "ee76b5c5ed6616ce850eb7d48fbc45c20e971bdc",
+  "refs": [
+   "/Monophenomenalism/index.html",
+   "/Monophenomenalism/philarchive.html",
+   "/Monophenomenalism/preprints.html",
+   "/Monophenomenalism/texts.html",
+   "/Monophenomenalism/zenodo.html",
+   "/ai_guide_en.txt",
+   "/ai_guide_ru.txt",
+   "/en/index.html",
+   "/index.html",
+   "/llms.txt",
+   "/map/en.html",
+   "/map/index.html",
+   "/projects/catalog.json",
+   "/search/index.html",
+   "/workspace/index.html"
+  ],
+  "parser_version": 1
+ },
  "/assets/ecosystem-footer.css": {
   "sha": "f632262394b40b8f87d5690fd8d3bf6e48c6be3e",
   "refs": []
@@ -17158,7 +17179,7 @@
   "refs": []
  },
  "/second-reading/journal-menu.js": {
-  "sha": "1d54a26506017cf50e2b43ada9903bb4e097a09f",
+  "sha": "41c02c1ecc24c605bc798cf1d1b09c41ca4dcf7c",
   "refs": []
  },
  "/second-reading/journal.css": {
@@ -17366,7 +17387,7 @@
   "parser_version": 1
  },
  "/workspace/docs/registry-architecture.md": {
-  "sha": "bff98fefddb370367969a0cf369f0400bdbe3485",
+  "sha": "f476d9c571bcccd0ff93fa4530fcc4569745b5c6",
   "refs": [],
   "parser_version": 1
  },
