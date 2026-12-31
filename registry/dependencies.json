@@ -2112,7 +2112,7 @@
   "parser_version": 1
  },
  "/Justresearch/app.js": {
-  "sha": "60a713f9906c944ddb69c42975069c4f1d54594d",
+  "sha": "4f4aafd0d1f8ef406f06737c0a1a7e9d0e5c9383",
   "refs": []
  },
  "/Justresearch/bookmarks.html": {
@@ -4357,7 +4357,7 @@
   "parser_version": 1
  },
  "/Justresearch/en/app.js": {
-  "sha": "e3e831c7b482fc68399803c9e5e0295f1b15e66b",
+  "sha": "fff17b565e217915609e87148de8f452b976c09b",
   "refs": []
  },
  "/Justresearch/en/bookmarks.html": {
@@ -5220,7 +5220,7 @@
    "/Monophenomenalism/zenodo.html",
    "/projects/catalog.json"
   ],
-  "parser_version": 1
+  "parser_version": 2
  },
  "/Monophenomenalism/download.html": {
   "sha": "18d96c7addc29a326d02ffdd225ee355b1fb0978",
@@ -5360,7 +5360,7 @@
   "parser_version": 1
  },
  "/Monophenomenalism/model-1.html": {
-  "sha": "92863edb82ee0e5d023515e00096b6358f76c7b7",
+  "sha": "be293d6c23b0aafc718f7f97058292cb453e3258",
   "refs": [
    "/Monophenomenalism/ai_guide_ru.txt",
    "/Monophenomenalism/index.html",
@@ -5485,7 +5485,7 @@
   "parser_version": 1
  },
  "/Monophenomenalism/model_en-1.html": {
-  "sha": "3bbb74306673aa6efb427261775dadfbf32a74ba",
+  "sha": "f3c59001ead48ed3193660d2245e776f64f171b5",
   "refs": [
    "/Monophenomenalism/Model of the Phenomenon. English Translation. Draft v2.pdf",
    "/Monophenomenalism/ai_guide_en.txt",
@@ -6225,7 +6225,7 @@
   "parser_version": 1
  },
  "/ai_guide_en.txt": {
-  "sha": "e232c9c0d4c3292ba5d85b5d7e5863f8e6e7d5d5",
+  "sha": "97318c4dd0a35b62cdf4e3bc2ec59dae32b3bd0a",
   "refs": [
    "/Justresearch/about.html",
    "/Justresearch/en/about.html",
@@ -6264,7 +6264,9 @@
    "/mapobjections/catalog.js",
    "/mapobjections/en/catalog.js",
    "/mapobjections/en/index.html",
+   "/mapobjections/en/readings.js",
    "/mapobjections/index.html",
+   "/mapobjections/readings.js",
    "/objections/en/index.html",
    "/objections/index.html",
    "/projects/catalog.json",
@@ -6291,7 +6293,7 @@
   "parser_version": 1
  },
  "/ai_guide_ru.txt": {
-  "sha": "37085c86cea8481c8c7378df17c37987e9b7163b",
+  "sha": "22bd71f87b0ab0b4193a741b5bc4f56b3059819d",
   "refs": [
    "/Justresearch/about.html",
    "/Justresearch/en/about.html",
@@ -6330,7 +6332,9 @@
    "/mapobjections/catalog.js",
    "/mapobjections/en/catalog.js",
    "/mapobjections/en/index.html",
+   "/mapobjections/en/readings.js",
    "/mapobjections/index.html",
+   "/mapobjections/readings.js",
    "/objections/en/index.html",
    "/objections/index.html",
    "/projects/catalog.json",
@@ -6376,7 +6380,7 @@
    "/search/index.html",
    "/workspace/index.html"
   ],
-  "parser_version": 1
+  "parser_version": 2
  },
  "/assets/ecosystem-footer.css": {
   "sha": "f632262394b40b8f87d5690fd8d3bf6e48c6be3e",
@@ -6476,7 +6480,7 @@
   "parser_version": 1
  },
  "/llms.txt": {
-  "sha": "c9f84dfaa17895fd391c4f26cbc0e45ee6c83a81",
+  "sha": "30a70fd08b0eee93d8fd526bf13abdf253a3034c",
   "refs": [
    "/Justresearch/about.html",
    "/Justresearch/en/findings.html",
@@ -6514,7 +6518,9 @@
    "/mapobjections/catalog.js",
    "/mapobjections/en/catalog.js",
    "/mapobjections/en/index.html",
+   "/mapobjections/en/readings.js",
    "/mapobjections/index.html",
+   "/mapobjections/readings.js",
    "/objections/en/index.html",
    "/objections/index.html",
    "/projects/catalog.json",
@@ -6878,7 +6884,7 @@
    "/yavlenie/yavlenie-chto-znachit-eto-slovo/index.html",
    "/yavlenie/zen-monophenomenalism/index.html"
   ],
-  "parser_version": 1
+  "parser_version": 2
  },
  "/map/map-data.json": {
   "sha": "b2b921162d159d91ec4b513ba8f6c5ad4d3099dd",
@@ -6940,7 +6946,7 @@
    "/yavlenie/yavlenie-chto-znachit-eto-slovo/index.html",
    "/yavlenie/zen-monophenomenalism/index.html"
   ],
-  "parser_version": 1
+  "parser_version": 2
  },
  "/map/stardust.css": {
   "sha": "0896e1be196efd821b02395c56a3e27c61a6a4f4",
@@ -7043,7 +7049,7 @@
   "refs": []
  },
  "/mapobjections/catalog.js": {
-  "sha": "bae3d0a69b4d23477696e1464aa780bd38a94589",
+  "sha": "4d4e546eae5f9ee55cc7bcf947348ac2cde12bc2",
   "refs": [
    "/Justresearch/01.html",
    "/Justresearch/50.html",
@@ -7068,7 +7074,7 @@
   "parser_version": 1
  },
  "/mapobjections/en/catalog.js": {
-  "sha": "9fef6c530dc90bcdc96139f0344fabee514c9c5d",
+  "sha": "24f0159df034bdffb1b28c5752d290238cd19266",
   "refs": [
    "/Justresearch/en/01.html",
    "/Justresearch/en/50.html",
@@ -7107,7 +7113,7 @@
   "parser_version": 1
  },
  "/mapobjections/en/readings.js": {
-  "sha": "0160f4b5858255ef5124a12a293ee382329f01a5",
+  "sha": "fea3c5d4444f95c78c4b964985e1bedaa74903a5",
   "refs": [
    "/Justresearch/en/01.html",
    "/Justresearch/en/02.html",
@@ -7181,11 +7187,11 @@
   "parser_version": 1
  },
  "/mapobjections/map.js": {
-  "sha": "036d3dfc02575657db30c6354a88a01ea6351a16",
+  "sha": "94e835723020a3be336f66cc7feeea34a7417a29",
   "refs": []
  },
  "/mapobjections/readings.js": {
-  "sha": "f609055f8ca5928c516e5cd2a1c66f56bc75d386",
+  "sha": "13449f04ea5d83f97b329b78e27b1e9ef1d90d08",
   "refs": [
    "/Justresearch/01.html",
    "/Justresearch/02.html",
@@ -7266,7 +7272,7 @@
   "refs": []
  },
  "/objections/en/index.html": {
-  "sha": "4d9964a0d37031a55c7a1cbb32f42a2313b634c8",
+  "sha": "fe21c45b248d8776946841f1fef3c65c44d42570",
   "refs": [
    "/Justresearch/01.html",
    "/Justresearch/02.html",
@@ -7346,7 +7352,7 @@
   "parser_version": 1
  },
  "/objections/index.html": {
-  "sha": "0e196d77a4cab40a27a5718b9e76d94a17eb6a10",
+  "sha": "fa1b610bc85855d65ecb8fc8f9f5eb84764a0627",
   "refs": [
    "/Justresearch/01.html",
    "/Justresearch/02.html",
@@ -7439,7 +7445,7 @@
   ]
  },
  "/projects/catalog.json": {
-  "sha": "41d6d414740988c4d5e986d3ba29dc2cf73a17c9",
+  "sha": "73a31fd024e8f752d9ca927460a6f3dc0027a3a7",
   "refs": [
    "/Justresearch/en/index.html",
    "/Justresearch/en/llms.txt",
@@ -7487,7 +7493,9 @@
    "/mapobjections/catalog.js",
    "/mapobjections/en/catalog.js",
    "/mapobjections/en/index.html",
+   "/mapobjections/en/readings.js",
    "/mapobjections/index.html",
+   "/mapobjections/readings.js",
    "/objections/en/index.html",
    "/objections/index.html",
    "/search/index.html",
@@ -7515,7 +7523,7 @@
    "/yavlenie/works/monophenomenalism/index.html",
    "/yavlenie/works/working-map/index.html"
   ],
-  "parser_version": 1
+  "parser_version": 2
  },
  "/projects/index.html": {
   "sha": "4065e7ba63c81feeaab0c5d4fb03d0bd84b5ff17",
@@ -17627,7 +17635,7 @@
   "parser_version": 1
  },
  "/workspace/index.html": {
-  "sha": "32a481d4ed223c65acf3c9e66f1113dc01e87987",
+  "sha": "e6b04c343d7782b92119287d768860c099ca37a5",
   "refs": [
    "/index.html",
    "/portal-return.js",
@@ -17884,7 +17892,7 @@
   "parser_version": 1
  },
  "/yavlenie/content/en/zen-monophenomenalism.md": {
-  "sha": "14e98b994071d21142b2e58578a9e02aeea615df",
+  "sha": "09d4815fe4a42c6261018e18ea5b6192bef534a8",
   "refs": [
    "/Monophenomenalism/working_map_en-1.html"
   ],
@@ -17972,7 +17980,7 @@
   "parser_version": 1
  },
  "/yavlenie/content/zen-monophenomenalism.md": {
-  "sha": "723f86e68af65642666e8401b69d67010075eeaf",
+  "sha": "a6b757c105252ce19f9dc0f2e1b0c8ce6a1a85ad",
   "refs": [
    "/Monophenomenalism/working_map-1.html"
   ],

@@ -1,24 +1,195 @@
 {
-  "scanned_at": "2026-12-31T06:44:07.463510+00:00",
+  "scanned_at": "2026-12-31T07:35:00.033537+00:00",
   "added": [],
   "removed": [],
   "modified": [
     {
-      "repository": "ProstoStone/search",
+      "repository": "ProstoStone/Justresearch",
       "branch": "main",
-      "path": "tests/test_sync_criticism.py",
-      "sha": "3e4b55256755dd2243a5a7aa8cf10554df5297c5",
-      "size": 2067,
-      "github_url": "https://github.com/ProstoStone/search/blob/main/tests/test_sync_criticism.py",
+      "path": "app.js",
+      "sha": "4f4aafd0d1f8ef406f06737c0a1a7e9d0e5c9383",
+      "size": 64083,
+      "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/app.js",
       "public_url": null
     },
     {
-      "repository": "ProstoStone/search",
+      "repository": "ProstoStone/Justresearch",
       "branch": "main",
-      "path": "tools/sync_criticism.py",
-      "sha": "a0bb8fc02592a615538ad8dd740da33123c58e94",
-      "size": 6087,
-      "github_url": "https://github.com/ProstoStone/search/blob/main/tools/sync_criticism.py",
+      "path": "en/app.js",
+      "sha": "fff17b565e217915609e87148de8f452b976c09b",
+      "size": 46224,
+      "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/app.js",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/Monophenomenalism",
+      "branch": "main",
+      "path": "model-1.html",
+      "sha": "be293d6c23b0aafc718f7f97058292cb453e3258",
+      "size": 34299,
+      "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/model-1.html",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/Monophenomenalism",
+      "branch": "main",
+      "path": "model_en-1.html",
+      "sha": "f3c59001ead48ed3193660d2245e776f64f171b5",
+      "size": 31163,
+      "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/model_en-1.html",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/mapobjections",
+      "branch": "main",
+      "path": "catalog.js",
+      "sha": "4d4e546eae5f9ee55cc7bcf947348ac2cde12bc2",
+      "size": 613492,
+      "github_url": "https://github.com/ProstoStone/mapobjections/blob/main/catalog.js",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/mapobjections",
+      "branch": "main",
+      "path": "en/catalog.js",
+      "sha": "24f0159df034bdffb1b28c5752d290238cd19266",
+      "size": 399885,
+      "github_url": "https://github.com/ProstoStone/mapobjections/blob/main/en/catalog.js",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/mapobjections",
+      "branch": "main",
+      "path": "en/readings.js",
+      "sha": "fea3c5d4444f95c78c4b964985e1bedaa74903a5",
+      "size": 558533,
+      "github_url": "https://github.com/ProstoStone/mapobjections/blob/main/en/readings.js",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/mapobjections",
+      "branch": "main",
+      "path": "map.js",
+      "sha": "94e835723020a3be336f66cc7feeea34a7417a29",
+      "size": 124599,
+      "github_url": "https://github.com/ProstoStone/mapobjections/blob/main/map.js",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/mapobjections",
+      "branch": "main",
+      "path": "readings.js",
+      "sha": "13449f04ea5d83f97b329b78e27b1e9ef1d90d08",
+      "size": 767044,
+      "github_url": "https://github.com/ProstoStone/mapobjections/blob/main/readings.js",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/objections",
+      "branch": "main",
+      "path": "en/index.html",
+      "sha": "fe21c45b248d8776946841f1fef3c65c44d42570",
+      "size": 3078632,
+      "github_url": "https://github.com/ProstoStone/objections/blob/main/en/index.html",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/objections",
+      "branch": "main",
+      "path": "index.html",
+      "sha": "fa1b610bc85855d65ecb8fc8f9f5eb84764a0627",
+      "size": 4705895,
+      "github_url": "https://github.com/ProstoStone/objections/blob/main/index.html",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/prostostone.github.io",
+      "branch": "main",
+      "path": "ai_guide_en.txt",
+      "sha": "97318c4dd0a35b62cdf4e3bc2ec59dae32b3bd0a",
+      "size": 9513,
+      "github_url": "https://github.com/ProstoStone/prostostone.github.io/blob/main/ai_guide_en.txt",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/prostostone.github.io",
+      "branch": "main",
+      "path": "ai_guide_ru.txt",
+      "sha": "22bd71f87b0ab0b4193a741b5bc4f56b3059819d",
+      "size": 13746,
+      "github_url": "https://github.com/ProstoStone/prostostone.github.io/blob/main/ai_guide_ru.txt",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/prostostone.github.io",
+      "branch": "main",
+      "path": "llms.txt",
+      "sha": "30a70fd08b0eee93d8fd526bf13abdf253a3034c",
+      "size": 7969,
+      "github_url": "https://github.com/ProstoStone/prostostone.github.io/blob/main/llms.txt",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/prostostone.github.io",
+      "branch": "main",
+      "path": "projects/catalog.json",
+      "sha": "73a31fd024e8f752d9ca927460a6f3dc0027a3a7",
+      "size": 13439,
+      "github_url": "https://github.com/ProstoStone/prostostone.github.io/blob/main/projects/catalog.json",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/workspace",
+      "branch": "main",
+      "path": "index.html",
+      "sha": "e6b04c343d7782b92119287d768860c099ca37a5",
+      "size": 21893,
+      "github_url": "https://github.com/ProstoStone/workspace/blob/main/index.html",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/workspace",
+      "branch": "main",
+      "path": "scripts/dependencies.py",
+      "sha": "1fc26127ebc798b910dc8858fe8813a8e080699b",
+      "size": 26576,
+      "github_url": "https://github.com/ProstoStone/workspace/blob/main/scripts/dependencies.py",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/workspace",
+      "branch": "main",
+      "path": "tests/architecture-links.test.mjs",
+      "sha": "bb63a56741b40b21097a4d0fe47be073acd821b2",
+      "size": 12380,
+      "github_url": "https://github.com/ProstoStone/workspace/blob/main/tests/architecture-links.test.mjs",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/workspace",
+      "branch": "main",
+      "path": "tests/test_dependencies.py",
+      "sha": "049279dd53e446e0199d82fe7afdf4c1863e3bb4",
+      "size": 43509,
+      "github_url": "https://github.com/ProstoStone/workspace/blob/main/tests/test_dependencies.py",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/yavlenie",
+      "branch": "main",
+      "path": "content/en/zen-monophenomenalism.md",
+      "sha": "09d4815fe4a42c6261018e18ea5b6192bef534a8",
+      "size": 76397,
+      "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/zen-monophenomenalism.md",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/yavlenie",
+      "branch": "main",
+      "path": "content/zen-monophenomenalism.md",
+      "sha": "a6b757c105252ce19f9dc0f2e1b0c8ce6a1a85ad",
+      "size": 133502,
+      "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/zen-monophenomenalism.md",
       "public_url": null
     }
   ]
