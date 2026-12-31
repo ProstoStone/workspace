@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "inventory_scanned_at": "2026-12-31T10:03:24.212477+00:00",
+  "inventory_scanned_at": "2026-12-31T15:26:12.970364+00:00",
   "note": "Primary HTML renditions derive from library corpus.json; generated reading TXT/PDF addresses from Yavlenie catalogues; review-only projects from projects/catalog.json. Found confirms a repository path, generated_sources_found confirms listed build inputs, and reachable confirms HTTP access with the expected media type. None establishes version or content parity. Preserve historical references; review projects, do not replace them.",
   "works": [
     {
@@ -123,8 +123,8 @@
             "repository": "ProstoStone/Monophenomenalism",
             "branch": "main",
             "path": "monophenomenalism-2.html",
-            "sha": "4b101645efd8024c549b01243eaaba5e074a00e7",
-            "size": 41024,
+            "sha": "cacd90c1608b31b8a7dec93842dfd689381b3eb2",
+            "size": 41513,
             "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/monophenomenalism-2.html",
             "public_url": null
           }
@@ -143,8 +143,8 @@
             "repository": "ProstoStone/Monophenomenalism",
             "branch": "main",
             "path": "monophenomenalism-3.html",
-            "sha": "e2675ae391fca023ac68782efc115c932ccb7372",
-            "size": 40814,
+            "sha": "c621fb2d48a4fb631166946bd2b2333fa7c23a3e",
+            "size": 41303,
             "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/monophenomenalism-3.html",
             "public_url": null
           }
@@ -163,8 +163,8 @@
             "repository": "ProstoStone/Monophenomenalism",
             "branch": "main",
             "path": "monophenomenalism.html",
-            "sha": "f04f9dda674f441ae9c375e846455c0aa61dfa30",
-            "size": 99307,
+            "sha": "29382e8b9c9ff92cf35258b64dba44332c38afc8",
+            "size": 110261,
             "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/monophenomenalism.html",
             "public_url": null
           }
@@ -203,8 +203,8 @@
             "repository": "ProstoStone/Monophenomenalism",
             "branch": "main",
             "path": "monophenomenalism_en-2.html",
-            "sha": "1447943570efaf1eb4f3ea8a58a1061b75e1025b",
-            "size": 26010,
+            "sha": "4c0b170e8477d6ebe334275e07213e0bd7472317",
+            "size": 26487,
             "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/monophenomenalism_en-2.html",
             "public_url": null
           }
@@ -223,8 +223,8 @@
             "repository": "ProstoStone/Monophenomenalism",
             "branch": "main",
             "path": "monophenomenalism_en-3.html",
-            "sha": "9e78780a0d933a5b06eefbbb922921b90c697bf4",
-            "size": 27752,
+            "sha": "09c06170c189c286efd22e7d168a9fc95ad94550",
+            "size": 28229,
             "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/monophenomenalism_en-3.html",
             "public_url": null
           }
@@ -243,8 +243,8 @@
             "repository": "ProstoStone/Monophenomenalism",
             "branch": "main",
             "path": "monophenomenalism_en.html",
-            "sha": "5d8159c8ec374bccee9429c2466897464c6b9c16",
-            "size": 61322,
+            "sha": "6217407dcf3be65299b5a2685728662672455b9f",
+            "size": 71717,
             "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/monophenomenalism_en.html",
             "public_url": null
           }
@@ -1289,8 +1289,8 @@
             "repository": "ProstoStone/Monophenomenalism",
             "branch": "main",
             "path": "model-2.html",
-            "sha": "907bc6e9b239d8fa0b867648888fd276a1e3ad68",
-            "size": 73460,
+            "sha": "bf13954b2a35ca0213392e0c16385d5b85738884",
+            "size": 73908,
             "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/model-2.html",
             "public_url": null
           }
@@ -1309,8 +1309,8 @@
             "repository": "ProstoStone/Monophenomenalism",
             "branch": "main",
             "path": "model-3.html",
-            "sha": "3dc577f55056d1326beee64ecf25442f205f2025",
-            "size": 51207,
+            "sha": "9622426a38e42e5a66d8138def971032639cefef",
+            "size": 51655,
             "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/model-3.html",
             "public_url": null
           }
@@ -1329,8 +1329,8 @@
             "repository": "ProstoStone/Monophenomenalism",
             "branch": "main",
             "path": "model.html",
-            "sha": "116be225bff7fd5650749c21e9bd39165a0c0af8",
-            "size": 127002,
+            "sha": "329274eb43bfec2c11a7d1fa5b0922697239d32b",
+            "size": 166166,
             "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/model.html",
             "public_url": null
           }
@@ -1369,8 +1369,8 @@
             "repository": "ProstoStone/Monophenomenalism",
             "branch": "main",
             "path": "model_en-2.html",
-            "sha": "1e933afec3c9f9cf40e1fac7c5d2ab327f1c0228",
-            "size": 54209,
+            "sha": "57469378867dc3d0ad69591f6101f60d09b407b3",
+            "size": 54656,
             "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/model_en-2.html",
             "public_url": null
           }
@@ -1389,8 +1389,8 @@
             "repository": "ProstoStone/Monophenomenalism",
             "branch": "main",
             "path": "model_en-3.html",
-            "sha": "f63494ae6d7f5aa0781a1e150bf8bd636a42462f",
-            "size": 37300,
+            "sha": "a9703ab850d30c36d1b08a3376e914835034c559",
+            "size": 37747,
             "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/model_en-3.html",
             "public_url": null
           }
@@ -1409,8 +1409,8 @@
             "repository": "ProstoStone/Monophenomenalism",
             "branch": "main",
             "path": "model_en.html",
-            "sha": "12afbb429e0d5e0d6f1b1ef690a25d6f88f605fd",
-            "size": 89731,
+            "sha": "8c35be7d785efdbbe3e964b43e5d7850fdcc6caa",
+            "size": 128068,
             "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/model_en.html",
             "public_url": null
           }
@@ -2482,6 +2482,26 @@
           }
         },
         {
+          "language": "ru",
+          "role": "rendition",
+          "format": "html",
+          "url": "https://prostostone.github.io/Monophenomenalism/working_map.html",
+          "repository": "ProstoStone/Monophenomenalism",
+          "path": "working_map.html",
+          "status": "catalog_declared",
+          "action": "rebuild_or_replace",
+          "inventory_status": "found",
+          "file": {
+            "repository": "ProstoStone/Monophenomenalism",
+            "branch": "main",
+            "path": "working_map.html",
+            "sha": "74634dd2714c3e15439e2dcfdee025cc1c937e79",
+            "size": 274795,
+            "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/working_map.html",
+            "public_url": null
+          }
+        },
+        {
           "language": "en",
           "role": "rendition",
           "format": "html",
@@ -2538,6 +2558,26 @@
             "sha": "389d94f2e75af6c122be9a6e84704a6e88546f62",
             "size": 64610,
             "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/working_map_en-3.html",
+            "public_url": null
+          }
+        },
+        {
+          "language": "en",
+          "role": "rendition",
+          "format": "html",
+          "url": "https://prostostone.github.io/Monophenomenalism/working_map_en.html",
+          "repository": "ProstoStone/Monophenomenalism",
+          "path": "working_map_en.html",
+          "status": "catalog_declared",
+          "action": "rebuild_or_replace",
+          "inventory_status": "found",
+          "file": {
+            "repository": "ProstoStone/Monophenomenalism",
+            "branch": "main",
+            "path": "working_map_en.html",
+            "sha": "80082f397930e071108a0dace91c9e63268edce1",
+            "size": 179135,
+            "github_url": "https://github.com/ProstoStone/Monophenomenalism/blob/main/working_map_en.html",
             "public_url": null
           }
         },
