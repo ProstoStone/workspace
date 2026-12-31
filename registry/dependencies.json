@@ -6243,7 +6243,7 @@
   "parser_version": 1
  },
  "/ai_guide_en.txt": {
-  "sha": "3c87155b73461ced340cebd7384b3e1737495e3f",
+  "sha": "f5b5924213a33d2ffee9b2ef162a31f8ab3770aa",
   "refs": [
    "/Justresearch/about.html",
    "/Justresearch/en/about.html",
@@ -6286,8 +6286,11 @@
    "/mapobjections/en/readings.js",
    "/mapobjections/index.html",
    "/mapobjections/readings.js",
+   "/objections/cr-001.html",
+   "/objections/en/cr-001.html",
    "/objections/en/index.html",
    "/objections/index.html",
+   "/objections/sitemap.xml",
    "/projects/catalog.json",
    "/search/index.html",
    "/search/llms.txt",
@@ -6312,7 +6315,7 @@
   "parser_version": 1
  },
  "/ai_guide_ru.txt": {
-  "sha": "801b06acb4fd911ef8724c964c11731fa3286a53",
+  "sha": "4713c471133b502e47f1b00a5bfb58e3f7089fbe",
   "refs": [
    "/Justresearch/about.html",
    "/Justresearch/en/about.html",
@@ -6355,8 +6358,11 @@
    "/mapobjections/en/readings.js",
    "/mapobjections/index.html",
    "/mapobjections/readings.js",
+   "/objections/cr-001.html",
+   "/objections/en/cr-001.html",
    "/objections/en/index.html",
    "/objections/index.html",
+   "/objections/sitemap.xml",
    "/projects/catalog.json",
    "/search/index.html",
    "/search/llms.txt",
@@ -6587,7 +6593,7 @@
   "parser_version": 1
  },
  "/llms.txt": {
-  "sha": "021984c33eb9cd247499201528103587c7cbdad9",
+  "sha": "0810062273febe042ddf3dcdcfc2dee49b0522e5",
   "refs": [
    "/Justresearch/about.html",
    "/Justresearch/en/findings.html",
@@ -6630,8 +6636,11 @@
    "/mapobjections/en/readings.js",
    "/mapobjections/index.html",
    "/mapobjections/readings.js",
+   "/objections/cr-001.html",
+   "/objections/en/cr-001.html",
    "/objections/en/index.html",
    "/objections/index.html",
+   "/objections/sitemap.xml",
    "/projects/catalog.json",
    "/search/index.html",
    "/search/llms.txt",
@@ -22167,18 +22176,24 @@
  "/search/data/criticism-en.json": {
   "sha": "2229d85e52ac68197e87da9efffdbb80253c07aa",
   "refs": [
+   "/mapobjections/en/catalog.js",
    "/mapobjections/en/index.html",
-   "/objections/en/index.html"
+   "/objections/en/corpus.html",
+   "/objections/en/index.html",
+   "/search/data/criticism-queries.json"
   ],
-  "parser_version": 1
+  "parser_version": 2
  },
  "/search/data/criticism-ru.json": {
   "sha": "026532afcbb1193591461a0662d3c53c5e170ead",
   "refs": [
+   "/mapobjections/catalog.js",
    "/mapobjections/index.html",
-   "/objections/index.html"
+   "/objections/corpus.html",
+   "/objections/index.html",
+   "/search/data/criticism-queries.json"
   ],
-  "parser_version": 1
+  "parser_version": 2
  },
  "/search/data/en.json": {
   "sha": "fe70cf0ca20aad630f0239b88e41b1a7e820ba55",
@@ -32137,7 +32152,7 @@
   "parser_version": 1
  },
  "/workspace/docs/registry-architecture.md": {
-  "sha": "8b3353662808b52791ca9bdaf4600407b0fc420d",
+  "sha": "20e42e2e46c1eb531e861bab05e5ee00bfe7e856",
   "refs": [],
   "parser_version": 1
  },
@@ -32376,7 +32391,7 @@
   "parser_version": 1
  },
  "/yavlenie/content/daoism-monophenomenalism.md": {
-  "sha": "cca86bb93a47a8d87478794b5fdc50a14e86ae5f",
+  "sha": "e4249b7af76061dd490c4e8c039eda16ed8d6940",
   "refs": [
    "/Monophenomenalism/model-1.html",
    "/Monophenomenalism/monophenomenalism-1.html",
@@ -32433,7 +32448,7 @@
   "parser_version": 1
  },
  "/yavlenie/content/en/daoism-monophenomenalism.md": {
-  "sha": "20b770b1e61a031d34e54140fda283e2a75cc591",
+  "sha": "76e71c7d747d50518fa0441cc9540b19c6349339",
   "refs": [
    "/Monophenomenalism/model_en-1.html",
    "/Monophenomenalism/monophenomenalism_en-1.html",

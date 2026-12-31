@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "scanned_at": "2026-12-31T08:07:10.446853+00:00",
+  "scanned_at": "2026-12-31T10:03:24.212477+00:00",
   "projects": [
     {
       "repository": "ProstoStone/Justresearch",
@@ -7154,8 +7154,8 @@
       "repository": "ProstoStone/prostostone.github.io",
       "branch": "main",
       "path": "ai_guide_en.txt",
-      "sha": "3c87155b73461ced340cebd7384b3e1737495e3f",
-      "size": 9579,
+      "sha": "f5b5924213a33d2ffee9b2ef162a31f8ab3770aa",
+      "size": 9851,
       "github_url": "https://github.com/ProstoStone/prostostone.github.io/blob/main/ai_guide_en.txt",
       "public_url": null
     },
@@ -7163,8 +7163,8 @@
       "repository": "ProstoStone/prostostone.github.io",
       "branch": "main",
       "path": "ai_guide_ru.txt",
-      "sha": "801b06acb4fd911ef8724c964c11731fa3286a53",
-      "size": 13838,
+      "sha": "4713c471133b502e47f1b00a5bfb58e3f7089fbe",
+      "size": 14235,
       "github_url": "https://github.com/ProstoStone/prostostone.github.io/blob/main/ai_guide_ru.txt",
       "public_url": null
     },
@@ -7271,8 +7271,8 @@
       "repository": "ProstoStone/prostostone.github.io",
       "branch": "main",
       "path": "llms.txt",
-      "sha": "021984c33eb9cd247499201528103587c7cbdad9",
-      "size": 8076,
+      "sha": "0810062273febe042ddf3dcdcfc2dee49b0522e5",
+      "size": 8350,
       "github_url": "https://github.com/ProstoStone/prostostone.github.io/blob/main/llms.txt",
       "public_url": null
     },
@@ -9836,8 +9836,8 @@
       "repository": "ProstoStone/workspace",
       "branch": "main",
       "path": "docs/registry-architecture.md",
-      "sha": "8b3353662808b52791ca9bdaf4600407b0fc420d",
-      "size": 20947,
+      "sha": "20e42e2e46c1eb531e861bab05e5ee00bfe7e856",
+      "size": 21484,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/docs/registry-architecture.md",
       "public_url": null
     },
@@ -9998,8 +9998,8 @@
       "repository": "ProstoStone/workspace",
       "branch": "main",
       "path": "scripts/dependencies.py",
-      "sha": "223fd499b7fed6cae40ae4a9855fce7aed9e9d55",
-      "size": 28241,
+      "sha": "ecf0ceb1d6485013cd6f9cc0011529e415e6f1d8",
+      "size": 28996,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/scripts/dependencies.py",
       "public_url": null
     },
@@ -10052,8 +10052,8 @@
       "repository": "ProstoStone/workspace",
       "branch": "main",
       "path": "tests/test_dependencies.py",
-      "sha": "9b2ca85ddf40c356082099df1bf76cece5afb93a",
-      "size": 48191,
+      "sha": "700c9fb8f32bbfca8a6a2f5375b91e10d752ed55",
+      "size": 50632,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/tests/test_dependencies.py",
       "public_url": null
     },
@@ -10160,8 +10160,8 @@
       "repository": "ProstoStone/yavlenie",
       "branch": "main",
       "path": "build.py",
-      "sha": "65d5a2a842ed9a320dda97d547f15d8e763ae536",
-      "size": 32700,
+      "sha": "f2d414f240cad5fe94a897b3bb20bd10b07de88b",
+      "size": 32768,
       "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/build.py",
       "public_url": null
     },
@@ -10223,8 +10223,8 @@
       "repository": "ProstoStone/yavlenie",
       "branch": "main",
       "path": "content/daoism-monophenomenalism.md",
-      "sha": "cca86bb93a47a8d87478794b5fdc50a14e86ae5f",
-      "size": 117964,
+      "sha": "e4249b7af76061dd490c4e8c039eda16ed8d6940",
+      "size": 117968,
       "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/daoism-monophenomenalism.md",
       "public_url": null
     },
@@ -10277,7 +10277,7 @@
       "repository": "ProstoStone/yavlenie",
       "branch": "main",
       "path": "content/en/daoism-monophenomenalism.md",
-      "sha": "20b770b1e61a031d34e54140fda283e2a75cc591",
+      "sha": "76e71c7d747d50518fa0441cc9540b19c6349339",
       "size": 70457,
       "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/daoism-monophenomenalism.md",
       "public_url": null
