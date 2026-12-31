@@ -6541,7 +6541,7 @@
   "parser_version": 1
  },
  "/map/ai_guide_en.txt": {
-  "sha": "25170d18456e490edae01f6688fd7116d19681df",
+  "sha": "9286af6d34730af06a441be4cbfe9b0cf677b632",
   "refs": [
    "/Monophenomenalism/ai_guide_en.txt",
    "/Monophenomenalism/index.html",
@@ -6565,7 +6565,7 @@
   "parser_version": 1
  },
  "/map/ai_guide_ru.txt": {
-  "sha": "c373b54c49baf26554fb01f189a0d412d3844dd0",
+  "sha": "bfee93cd7d22a8f26f0c88260815cdc287192cbe",
   "refs": [
    "/Monophenomenalism/ai_guide_ru.txt",
    "/Monophenomenalism/index.html",
@@ -6589,7 +6589,7 @@
   "parser_version": 1
  },
  "/map/en.html": {
-  "sha": "c5994cda2f959af171ff95a9cd130ac2f1ad27e0",
+  "sha": "4d1696fa5f7a331122285142b8cd6e43dab0d815",
   "refs": [
    "/Justresearch/en/index.html",
    "/Justresearch/index.html",
@@ -6628,7 +6628,7 @@
   "refs": []
  },
  "/map/index.html": {
-  "sha": "d161c834ebd920fadd7623eea596093cf6de43a4",
+  "sha": "60d10b10cd9b5dab3072c9b44513e0e32321702d",
   "refs": [
    "/Justresearch/en/index.html",
    "/Justresearch/index.html",
@@ -6663,7 +6663,7 @@
   "parser_version": 1
  },
  "/map/llms-en.txt": {
-  "sha": "2f75f411c561e11c436c3e005f56cbf7668ab94e",
+  "sha": "af8eb8931cebef4558f0fc83dccccbfde357f2a2",
   "refs": [
    "/Monophenomenalism/index.html",
    "/Monophenomenalism/llms.txt",
@@ -6740,7 +6740,7 @@
   "parser_version": 1
  },
  "/map/llms.txt": {
-  "sha": "a2b81c7b2a7f6812e87d5cd51f0ae9fbb6559454",
+  "sha": "670fdbe036288796bd9c2af9012055e23534d5c2",
   "refs": [
    "/Monophenomenalism/index.html",
    "/Monophenomenalism/llms.txt",
@@ -6819,7 +6819,7 @@
   "parser_version": 1
  },
  "/map/map-data-en.json": {
-  "sha": "198cd7c49427d38197827499e94202c3c4cad03d",
+  "sha": "0df51458cb80191df3f9abd8193f3cdc458e5974",
   "refs": [
    "/Monophenomenalism/model-1.html",
    "/Monophenomenalism/model-2.html",
@@ -6881,7 +6881,7 @@
   "parser_version": 1
  },
  "/map/map-data.json": {
-  "sha": "2a536938f65e67e03635902d2433ad47020dafa6",
+  "sha": "b2b921162d159d91ec4b513ba8f6c5ad4d3099dd",
   "refs": [
    "/Monophenomenalism/model-1.html",
    "/Monophenomenalism/model-2.html",
@@ -6951,7 +6951,7 @@
   "refs": []
  },
  "/map/text/en/index.html": {
-  "sha": "f2cb8e3db7f3b7ee8fcfc9a2a998ccdeaf1948c9",
+  "sha": "700d8ff781ce0f45ea978d2968f606ac1ef2ff5f",
   "refs": [
    "/Monophenomenalism/index.html",
    "/Monophenomenalism/model_en-1.html",
@@ -6995,7 +6995,7 @@
   "parser_version": 1
  },
  "/map/text/index.html": {
-  "sha": "aa849a11bd48aa2679e73c10eec0eb145c4c4a8e",
+  "sha": "6b1f7abfca55300460a88218e687bfd6d7a64dfa",
   "refs": [
    "/Monophenomenalism/index.html",
    "/Monophenomenalism/model-1.html",
@@ -7043,7 +7043,7 @@
   "refs": []
  },
  "/mapobjections/catalog.js": {
-  "sha": "79de724996df85a48422acf831fef776d25e40e9",
+  "sha": "bae3d0a69b4d23477696e1464aa780bd38a94589",
   "refs": [
    "/Justresearch/01.html",
    "/Justresearch/50.html",
@@ -7068,7 +7068,7 @@
   "parser_version": 1
  },
  "/mapobjections/en/catalog.js": {
-  "sha": "5db4947d341db166284385c7284c5ed954486554",
+  "sha": "9fef6c530dc90bcdc96139f0344fabee514c9c5d",
   "refs": [
    "/Justresearch/en/01.html",
    "/Justresearch/en/50.html",
@@ -7092,10 +7092,11 @@
   "parser_version": 1
  },
  "/mapobjections/en/index.html": {
-  "sha": "e8747b67bb19e3fc9faaa87b33045732d385f8f4",
+  "sha": "ff30f8e744be5522915892930fac4f991c72f811",
   "refs": [
    "/mapobjections/assets/sky.webp",
    "/mapobjections/en/catalog.js",
+   "/mapobjections/en/readings.js",
    "/mapobjections/index.html",
    "/mapobjections/map.js",
    "/mapobjections/style.css",
@@ -7105,13 +7106,73 @@
   ],
   "parser_version": 1
  },
+ "/mapobjections/en/readings.js": {
+  "sha": "0160f4b5858255ef5124a12a293ee382329f01a5",
+  "refs": [
+   "/Justresearch/en/01.html",
+   "/Justresearch/en/02.html",
+   "/Justresearch/en/03.html",
+   "/Justresearch/en/04.html",
+   "/Justresearch/en/06.html",
+   "/Justresearch/en/08.html",
+   "/Justresearch/en/18.html",
+   "/Justresearch/en/19.html",
+   "/Justresearch/en/23.html",
+   "/Justresearch/en/32.html",
+   "/Justresearch/en/50.html",
+   "/Justresearch/en/index.html",
+   "/Monophenomenalism/model-3.html",
+   "/Monophenomenalism/model_en-1.html",
+   "/Monophenomenalism/model_en-2.html",
+   "/Monophenomenalism/model_en-3.html",
+   "/Monophenomenalism/monophenomenalism_en-1.html",
+   "/Monophenomenalism/monophenomenalism_en-2.html",
+   "/Monophenomenalism/monophenomenalism_en-3.html",
+   "/Monophenomenalism/working_map_en-1.html",
+   "/Monophenomenalism/working_map_en-2.html",
+   "/Monophenomenalism/working_map_en-3.html",
+   "/second-reading/en/02.html",
+   "/second-reading/en/03.html",
+   "/second-reading/en/05.html",
+   "/second-reading/en/08.html",
+   "/second-reading/en/10.html",
+   "/second-reading/en/13.html",
+   "/second-reading/en/16.html",
+   "/second-reading/en/19.html",
+   "/second-reading/en/21.html",
+   "/second-reading/en/24.html",
+   "/second-reading/en/25.html",
+   "/second-reading/en/26.html",
+   "/second-reading/en/27.html",
+   "/second-reading/en/29.html",
+   "/second-reading/en/31.html",
+   "/second-reading/en/32.html",
+   "/second-reading/en/34.html",
+   "/second-reading/en/35.html",
+   "/second-reading/en/36.html",
+   "/second-reading/en/37.html",
+   "/second-reading/en/39.html",
+   "/second-reading/en/42.html",
+   "/second-reading/en/43.html",
+   "/second-reading/en/44.html",
+   "/second-reading/en/49.html",
+   "/second-reading/en/50.html",
+   "/second-reading/en/51.html",
+   "/yavlenie/en/bol-ne-vydumka/index.html",
+   "/yavlenie/en/gradient/index.html",
+   "/yavlenie/en/odno-ne-znachit-odinakovo/index.html",
+   "/yavlenie/en/yavlenie-chto-znachit-eto-slovo/index.html"
+  ],
+  "parser_version": 1
+ },
  "/mapobjections/index.html": {
-  "sha": "b9ff12f1a4977911bd1bc56d847a58385691e698",
+  "sha": "551e64e166dae1748cbe094947efce12c61d92e5",
   "refs": [
    "/mapobjections/assets/sky.webp",
    "/mapobjections/catalog.js",
    "/mapobjections/en/index.html",
    "/mapobjections/map.js",
+   "/mapobjections/readings.js",
    "/mapobjections/style.css",
    "/objections/en/index.html",
    "/objections/index.html",
@@ -7120,11 +7181,70 @@
   "parser_version": 1
  },
  "/mapobjections/map.js": {
-  "sha": "a62eba0f46c74d2a6144c311c0093083ffb9a84b",
+  "sha": "036d3dfc02575657db30c6354a88a01ea6351a16",
   "refs": []
  },
+ "/mapobjections/readings.js": {
+  "sha": "f609055f8ca5928c516e5cd2a1c66f56bc75d386",
+  "refs": [
+   "/Justresearch/01.html",
+   "/Justresearch/02.html",
+   "/Justresearch/03.html",
+   "/Justresearch/04.html",
+   "/Justresearch/06.html",
+   "/Justresearch/08.html",
+   "/Justresearch/18.html",
+   "/Justresearch/19.html",
+   "/Justresearch/23.html",
+   "/Justresearch/32.html",
+   "/Justresearch/50.html",
+   "/Justresearch/index.html",
+   "/Monophenomenalism/model-1.html",
+   "/Monophenomenalism/model-2.html",
+   "/Monophenomenalism/model-3.html",
+   "/Monophenomenalism/model_en-3.html",
+   "/Monophenomenalism/monophenomenalism-1.html",
+   "/Monophenomenalism/monophenomenalism-2.html",
+   "/Monophenomenalism/monophenomenalism-3.html",
+   "/Monophenomenalism/working_map-1.html",
+   "/Monophenomenalism/working_map-2.html",
+   "/Monophenomenalism/working_map-3.html",
+   "/second-reading/02.html",
+   "/second-reading/03.html",
+   "/second-reading/05.html",
+   "/second-reading/08.html",
+   "/second-reading/10.html",
+   "/second-reading/13.html",
+   "/second-reading/16.html",
+   "/second-reading/19.html",
+   "/second-reading/21.html",
+   "/second-reading/24.html",
+   "/second-reading/25.html",
+   "/second-reading/26.html",
+   "/second-reading/27.html",
+   "/second-reading/29.html",
+   "/second-reading/31.html",
+   "/second-reading/32.html",
+   "/second-reading/34.html",
+   "/second-reading/35.html",
+   "/second-reading/36.html",
+   "/second-reading/37.html",
+   "/second-reading/39.html",
+   "/second-reading/42.html",
+   "/second-reading/43.html",
+   "/second-reading/44.html",
+   "/second-reading/49.html",
+   "/second-reading/50.html",
+   "/second-reading/51.html",
+   "/yavlenie/bol-ne-vydumka/index.html",
+   "/yavlenie/gradient/index.html",
+   "/yavlenie/odno-ne-znachit-odinakovo/index.html",
+   "/yavlenie/yavlenie-chto-znachit-eto-slovo/index.html"
+  ],
+  "parser_version": 1
+ },
  "/mapobjections/style.css": {
-  "sha": "6add1d6c85326327b36f6e4a9e313d9e7b4bd0da",
+  "sha": "7bae62a95916052ab9baf61a95884abee065e9fc",
   "refs": [
    "/mapobjections/assets/bold.woff",
    "/mapobjections/assets/book.woff"
@@ -7426,7 +7546,7 @@
   ]
  },
  "/search/data/criticism-en.json": {
-  "sha": "c9cf35a3ce5ef26195275c3ff72b568ca2382440",
+  "sha": "cacfe6ddb46a8df51181884bc3264a3b3a6b3756",
   "refs": [
    "/mapobjections/en/index.html",
    "/objections/en/index.html"
@@ -7434,7 +7554,7 @@
   "parser_version": 1
  },
  "/search/data/criticism-ru.json": {
-  "sha": "a0734881f1e9248191d29a35091d1c43fe3a4200",
+  "sha": "d469c76b6521a6247cde35a97f067299cba89f42",
   "refs": [
    "/mapobjections/index.html",
    "/objections/index.html"
@@ -7489,7 +7609,7 @@
   ]
  },
  "/search/data/supplement-en.json": {
-  "sha": "8448199c14892c8ecf13a923c868e190ee83c9f6",
+  "sha": "57939ca9275e99d50fcbfbacb6f220ca0c49a434",
   "refs": [
    "/Justresearch/en/01.html",
    "/Justresearch/en/02.html",
@@ -7812,7 +7932,7 @@
   ]
  },
  "/search/projects.mjs": {
-  "sha": "0efd0980d9f8649805b51d200aa11047941b4771",
+  "sha": "2e0787c02f8838a5f8a60fe6d70cba8d81971cf5",
   "refs": [
    "/search/data/project-catalog.mjs"
   ]
@@ -17387,7 +17507,7 @@
   "parser_version": 1
  },
  "/workspace/docs/registry-architecture.md": {
-  "sha": "f476d9c571bcccd0ff93fa4530fcc4569745b5c6",
+  "sha": "c660d5386742bec054c2c0422ae4012a1f7ebf44",
   "refs": [],
   "parser_version": 1
  },
@@ -17764,7 +17884,7 @@
   "parser_version": 1
  },
  "/yavlenie/content/en/zen-monophenomenalism.md": {
-  "sha": "d068534216e434f4772ecbb31ee6ce187dba5cd6",
+  "sha": "14e98b994071d21142b2e58578a9e02aeea615df",
   "refs": [
    "/Monophenomenalism/working_map_en-1.html"
   ],
@@ -17852,7 +17972,7 @@
   "parser_version": 1
  },
  "/yavlenie/content/zen-monophenomenalism.md": {
-  "sha": "17ea7bfacbfe1ac2f811fbf23dd9631a5437b01b",
+  "sha": "723f86e68af65642666e8401b69d67010075eeaf",
   "refs": [
    "/Monophenomenalism/working_map-1.html"
   ],

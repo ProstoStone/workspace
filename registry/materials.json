@@ -2447,14 +2447,14 @@
       "editions": {
         "en": {
           "path": "content/en/zen-monophenomenalism.md",
-          "sha": "d068534216e434f4772ecbb31ee6ce187dba5cd6",
+          "sha": "14e98b994071d21142b2e58578a9e02aeea615df",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/zen-monophenomenalism.md",
           "public_url": "https://prostostone.github.io/yavlenie/en/zen-monophenomenalism/",
           "publication_kind": "generated"
         },
         "ru": {
           "path": "content/zen-monophenomenalism.md",
-          "sha": "17ea7bfacbfe1ac2f811fbf23dd9631a5437b01b",
+          "sha": "723f86e68af65642666e8401b69d67010075eeaf",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/zen-monophenomenalism.md",
           "public_url": "https://prostostone.github.io/yavlenie/zen-monophenomenalism/",
           "publication_kind": "generated"
