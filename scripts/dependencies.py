@@ -120,7 +120,8 @@ MAP_CATALOGUE_PARSER_VERSION = 1
 PROJECT_CATALOGUE = '/projects/catalog.json'
 PRIMARY_CORPUS = '/Monophenomenalism/corpus.json'
 SEMANTIC_MAPS = {'/map/map-data.json', '/map/map-data-en.json'}
-STRUCTURED_JSON_FILES = {PROJECT_CATALOGUE, PRIMARY_CORPUS} | SEMANTIC_MAPS
+FOOTER_LINKS = '/assets/ecosystem-footer-links.json'
+STRUCTURED_JSON_FILES = {PROJECT_CATALOGUE, PRIMARY_CORPUS, FOOTER_LINKS} | SEMANTIC_MAPS
 STRUCTURED_JSON_PARSER_VERSION = 1
 
 # Yavlenie publishes articles from these Markdown files, not from tracked HTML.
@@ -281,6 +282,42 @@ def semantic_map_refs(path, data):
             yield from json_url(node.get(field), allow_empty=True)
 
 
+def footer_links_refs(data):
+    """Read the common footer manifest, not labels or other prose."""
+    if type(data.get('version')) is not int or data['version'] != 1:
+        raise ValueError('Unexpected footer links schema')
+
+    def labels(row):
+        if any(not isinstance(row.get(lang), str) or not row[lang].strip()
+               for lang in ('ru', 'en')):
+            raise ValueError('Unexpected footer link label')
+
+    for group in json_rows(data.get('groups'), 'footer groups'):
+        labels(group)
+        for link in json_rows(group.get('links'), 'footer links'):
+            labels(link)
+            fields = set(link) & {'url', 'ruUrl', 'enUrl'}
+            if fields not in ({'url'}, {'ruUrl', 'enUrl'}):
+                raise ValueError('Unexpected footer URL fields')
+            external = link.get('external', False)
+            if type(external) is not bool:
+                raise ValueError('Unexpected footer external flag')
+            for field in sorted(fields):
+                value = link[field]
+                if not isinstance(value, str) or not value or re.search(r'\s|\\', value):
+                    raise ValueError('Unexpected footer URL field')
+                url = urlsplit(value)
+                if external:
+                    if (url.scheme not in ('http', 'https') or not url.hostname
+                            or url.hostname.lower() == 'prostostone.github.io'):
+                        raise ValueError('Unexpected external footer URL')
+                    continue  # Third-party links are not file dependencies.
+                if (not value.startswith('/') or value.startswith('//')
+                        or url.scheme or url.netloc or not url.path):
+                    raise ValueError('Unexpected local footer URL')
+                yield value
+
+
 def structured_json_refs(path, text):
     data = json_object(json.loads(text), 'structured JSON')
     if path == PROJECT_CATALOGUE:
@@ -289,6 +326,8 @@ def structured_json_refs(path, text):
         yield from primary_corpus_refs(data)
     elif path in SEMANTIC_MAPS:
         yield from semantic_map_refs(path, data)
+    elif path == FOOTER_LINKS:
+        yield from footer_links_refs(data)
 
 
 def search_refs(path, text):

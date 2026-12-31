@@ -15,6 +15,52 @@ from scripts.dependencies import (links, SEARCH_FILES, search_refs, scan,
                                   WORKSPACE_DOC_PARSER_VERSION)
 
 
+def footer_fixture():
+    return {'version': 1, 'groups': [{
+        'ru': 'Экосистема', 'en': 'Ecosystem', 'note': '/not-a-dependency.html',
+        'links': [
+            {'ru': 'Проекты', 'en': 'Projects', 'ruUrl': '/', 'enUrl': '/en/'},
+            {'ru': 'Общие', 'en': 'Common', 'url': '/projects/catalog.json'},
+            {'ru': 'ВС', 'en': 'Workspace',
+             'ruUrl': '/workspace/#lang=ru&section=start',
+             'enUrl': '/workspace/#lang=en&section=start'},
+            {'ru': 'Внешняя ссылка', 'en': 'External',
+             'url': 'https://example.org/source', 'external': True},
+        ],
+    }]}
+
+
+class FooterDependencyTests(unittest.TestCase):
+    def test_footer_links_use_explicit_fields_only(self):
+        self.assertEqual(links('/assets/ecosystem-footer-links.json', json.dumps(footer_fixture())),
+                         ['/en/index.html', '/index.html', '/projects/catalog.json',
+                          '/workspace/index.html'])
+
+    def test_footer_links_reject_invalid_schema_and_urls(self):
+        bad_fields = (
+            {'url': '/common/', 'ruUrl': '/missing/'},
+            {'ruUrl': '/only-one/'},
+            {'url': '//example.org/path'},
+            {'url': 'https://example.org/path'},
+            {'url': '/local/', 'external': True},
+            {'url': 'https://prostostone.github.io/', 'external': True},
+            {'url': '/local/', 'external': 'false'},
+            {'url': 123},
+            {'url': '/contains whitespace'},
+        )
+        for fields in bad_fields:
+            with self.subTest(fields=fields):
+                data = footer_fixture()
+                data['groups'][0]['links'][0] = {'ru': 'Ссылка', 'en': 'Link', **fields}
+                with self.assertRaises(ValueError):
+                    links('/assets/ecosystem-footer-links.json', json.dumps(data))
+        for data in ({'version': True, 'groups': []}, {'version': 1, 'groups': []},
+                     {'version': 1, 'groups': [{'ru': 'Группа', 'links': []}]}):
+            with self.subTest(data=data):
+                with self.assertRaises(ValueError):
+                    links('/assets/ecosystem-footer-links.json', json.dumps(data))
+
+
 class SearchDependencyTests(unittest.TestCase):
     def test_primary_index_uses_library_base_and_deduplicates(self):
         for language, filename in (('ru', 'model-2.html'), ('en', 'model_en-2.html')):
@@ -483,6 +529,7 @@ class SnapshotTests(unittest.TestCase):
             '/Monophenomenalism/corpus.json': corpus_fixture(),
             '/map/map-data.json': semantic_fixture('/map/map-data.json'),
             '/map/map-data-en.json': semantic_fixture('/map/map-data-en.json'),
+            '/assets/ecosystem-footer-links.json': footer_fixture(),
         }
         self.assertEqual(set(fixtures), STRUCTURED_JSON_FILES)
         files, raws, stale = [], {}, {}
@@ -515,6 +562,19 @@ class SnapshotTests(unittest.TestCase):
         sha = hashlib.sha1(b'blob %d\0' % len(raw) + raw).hexdigest()
         file = {'repository': 'ProstoStone/prostostone.github.io', 'branch': 'main',
                 'path': 'map/map-data.json', 'sha': sha}
+        with patch('scripts.dependencies.urlopen', return_value=io.BytesIO(raw)):
+            with self.assertRaisesRegex(RuntimeError, 'Incomplete dependency scan'):
+                scan([file])
+        self.assertEqual(self.out.read_bytes(), before)
+
+    def test_malformed_footer_manifest_keeps_previous_snapshot(self):
+        before = self.out.read_bytes()
+        data = footer_fixture()
+        data['groups'][0]['links'][0].pop('enUrl')
+        raw = json.dumps(data).encode()
+        sha = hashlib.sha1(b'blob %d\0' % len(raw) + raw).hexdigest()
+        file = {'repository': 'ProstoStone/prostostone.github.io', 'branch': 'main',
+                'path': 'assets/ecosystem-footer-links.json', 'sha': sha}
         with patch('scripts.dependencies.urlopen', return_value=io.BytesIO(raw)):
             with self.assertRaisesRegex(RuntimeError, 'Incomplete dependency scan'):
                 scan([file])
