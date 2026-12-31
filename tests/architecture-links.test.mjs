@@ -133,3 +133,67 @@ for(const lang of ['en','ru']) test('Registry entry restores actual result lists
     assert.equal(saved[1].filter,'');
   }
 });
+
+function menuHarness() {
+  const handlers={}, navCalls=[], focused=[];
+  const elements=Object.fromEntries(['menu','side','q'].map(id=>[id,{
+    open:false,attrs:{},focus(){focused.push(id)},setAttribute(k,v){this.attrs[k]=v},
+    contains(target){return target===this},
+  }]));
+  elements.side.classList={
+    contains:()=>elements.side.open,
+    toggle:(name,value)=>elements.side.open=value,
+  };
+  const context={
+    $:id=>elements[id], lang:'ru', matchMedia:()=>({matches:true}),
+    navigate:(...args)=>navCalls.push(args),
+    document:{addEventListener(name,fn){handlers[name]=fn}},
+  };
+  const helpers=js.slice(js.indexOf('function setMobileMenu('),js.indexOf('function navigate('));
+  const setup=js.slice(js.indexOf("$('menu').onclick="),js.indexOf("$('q').oninput="));
+  const {sectionClick}=runInNewContext(helpers+setup+';({sectionClick})',context);
+  const event=(props={})=>({button:0,detail:0,preventDefault(){this.prevented=true},
+    stopPropagation(){this.stopped=true},...props});
+  return {handlers,navCalls,focused,elements,context,sectionClick,event};
+}
+test('Keyboard opening exposes the search; Escape closes and restores menu focus',()=>{
+  const {elements,focused,handlers,event}=menuHarness();
+  elements.menu.onclick(event());
+  assert.equal(elements.side.open,true);
+  assert.equal(elements.menu.attrs['aria-expanded'],'true');
+  assert.deepEqual(focused,['q']);
+  const escape=event({key:'Escape'});handlers.keydown(escape);
+  assert.equal(escape.prevented,true);
+  assert.equal(elements.side.open,false);
+  assert.equal(elements.menu.attrs['aria-expanded'],'false');
+  assert.deepEqual(focused,['q','menu']);
+  const closed=event({key:'Escape'});handlers.keydown(closed);
+  assert.equal(closed.prevented,undefined);
+});
+test('Pointer opening and dismissal retain their behavior without moving focus',()=>{
+  const {elements,focused,handlers,event,context}=menuHarness();
+  elements.menu.onclick(event({detail:1}));
+  assert.deepEqual(focused,[]);
+  handlers.click(event({target:elements.side}));
+  assert.equal(elements.side.open,true);
+  const outside=event({target:{}});handlers.click(outside);
+  assert.equal(outside.prevented,true);
+  assert.equal(outside.stopped,true);
+  assert.equal(elements.side.open,false);
+  elements.menu.onclick(event({detail:1}));
+  context.matchMedia=()=>({matches:false});
+  handlers.keydown(event({key:'Escape'}));
+  assert.equal(elements.side.open,true);
+  assert.deepEqual(focused,[]);
+});
+for(const lang of ['ru','en'])test('Keyboard section links request heading focus; pointer and modified links are preserved: '+lang,()=>{
+  const {navCalls,context,sectionClick,event}=menuHarness();
+  context.lang=lang;
+  const keyboard=event();sectionClick(keyboard,'materials');
+  assert.equal(keyboard.prevented,true);
+  const pointer=event({detail:1});sectionClick(pointer,'works');
+  assert.equal(pointer.prevented,true);
+  const modified=event({ctrlKey:true});sectionClick(modified,'files');
+  assert.equal(modified.prevented,undefined);
+  assert.deepEqual(navCalls,[['materials',lang,true],['works',lang,false]]);
+});

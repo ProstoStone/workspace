@@ -324,6 +324,28 @@ class StructuredJsonTests(unittest.TestCase):
         expected.append('/help/ru/index.html')
         self.assertEqual(refs, sorted(expected))
 
+    def test_project_catalogue_reads_explicit_objection_readings(self):
+        data = project_fixture()
+        original = links('/projects/catalog.json', json.dumps(data))
+        data['projects'][0]['data']['readings'] = {
+            'ru': ROOT + '/mapobjections/readings.js',
+            'en': ROOT + '/mapobjections/en/readings.js',
+            'note': ROOT + '/ignore-note.html',
+        }
+        self.assertEqual(links('/projects/catalog.json', json.dumps(data)),
+                         sorted(original + ['/mapobjections/readings.js',
+                                            '/mapobjections/en/readings.js']))
+
+    def test_project_catalogue_rejects_invalid_objection_readings(self):
+        for invalid in ({'ru': ROOT + '/readings.js'}, None,
+                        {'ru': '', 'en': ROOT + '/en/readings.js'},
+                        {'ru': ROOT + '/readings.js', 'en': 42}):
+            with self.subTest(invalid=invalid):
+                data = project_fixture()
+                data['projects'][0]['data']['readings'] = invalid
+                with self.assertRaises(ValueError):
+                    links('/projects/catalog.json', json.dumps(data))
+
     def test_primary_corpus_reads_known_edition_and_guide_fields(self):
         refs = links('/Monophenomenalism/corpus.json', json.dumps(corpus_fixture()))
         expected = ['/Monophenomenalism/index.html', '/projects/catalog.json',
