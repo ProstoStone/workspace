@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "scanned_at": "2026-12-31T15:26:12.970364+00:00",
+  "scanned_at": "2026-12-31T17:46:38.406119+00:00",
   "projects": [
     {
       "repository": "ProstoStone/Justresearch",
@@ -1214,7 +1214,7 @@
       "repository": "ProstoStone/Justresearch",
       "branch": "main",
       "path": "en/17.html",
-      "sha": "d4b02a0652a998bb77faf9c20d84218c77b5fc50",
+      "sha": "ee53e58a55dadbc5d95ff50fcf07f7ebb109ffb1",
       "size": 49986,
       "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/17.html",
       "public_url": null
@@ -1259,7 +1259,7 @@
       "repository": "ProstoStone/Justresearch",
       "branch": "main",
       "path": "en/22.html",
-      "sha": "76f0ed61af445541e470997ee70262466464f48f",
+      "sha": "1331f885a2ddf8e406714837f984a349df9cd877",
       "size": 49807,
       "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/22.html",
       "public_url": null
@@ -1277,7 +1277,7 @@
       "repository": "ProstoStone/Justresearch",
       "branch": "main",
       "path": "en/24.html",
-      "sha": "d908521019b2cf46b4830c3f358687394ef27fea",
+      "sha": "64b70c3fa8d18ca7373347d0808c6706dfc0f499",
       "size": 51371,
       "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/24.html",
       "public_url": null
@@ -1295,7 +1295,7 @@
       "repository": "ProstoStone/Justresearch",
       "branch": "main",
       "path": "en/26.html",
-      "sha": "7489a31dfbfd6fd40babddd775916d070aac80c0",
+      "sha": "0b9e741b6a424ac27c2b9509c4843bef507d5f3c",
       "size": 53399,
       "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/26.html",
       "public_url": null
@@ -1313,7 +1313,7 @@
       "repository": "ProstoStone/Justresearch",
       "branch": "main",
       "path": "en/28.html",
-      "sha": "17fcaa788cf8479807016084a8b13fa018ce5de9",
+      "sha": "8b973f3bb377fa567154d3c396609713177580b8",
       "size": 52438,
       "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/28.html",
       "public_url": null
@@ -1340,7 +1340,7 @@
       "repository": "ProstoStone/Justresearch",
       "branch": "main",
       "path": "en/31.html",
-      "sha": "1575553d91662349f99d81fab5eec8594d6534be",
+      "sha": "3a72106c37a6e76d912c595ad9f29ed4e7f7653b",
       "size": 54748,
       "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/31.html",
       "public_url": null
@@ -1421,7 +1421,7 @@
       "repository": "ProstoStone/Justresearch",
       "branch": "main",
       "path": "en/40.html",
-      "sha": "f0b2e818264818ece00636a6d082cb2315a6f112",
+      "sha": "b47019c07909e02b11d71e5bd8f083ae2bd9f031",
       "size": 49941,
       "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/40.html",
       "public_url": null
@@ -1430,7 +1430,7 @@
       "repository": "ProstoStone/Justresearch",
       "branch": "main",
       "path": "en/41.html",
-      "sha": "d2016850d374d0b387dc1638a659f8f4edeab471",
+      "sha": "e3bddc80b050667d1b7409f422569f5595237295",
       "size": 51618,
       "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/41.html",
       "public_url": null
@@ -1448,7 +1448,7 @@
       "repository": "ProstoStone/Justresearch",
       "branch": "main",
       "path": "en/43.html",
-      "sha": "f4746c4ae0c4c35efe8da98dabb1002073d8b7a7",
+      "sha": "77aeaf00a26e0224a771149bb97e192c67bad522",
       "size": 56126,
       "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/43.html",
       "public_url": null
@@ -1457,7 +1457,7 @@
       "repository": "ProstoStone/Justresearch",
       "branch": "main",
       "path": "en/44.html",
-      "sha": "06b47d6b605662a8c28aac168254273203f9b67b",
+      "sha": "b14572afd1ad8d768c5980a951ef68b8a15bc207",
       "size": 58342,
       "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/44.html",
       "public_url": null
@@ -1466,7 +1466,7 @@
       "repository": "ProstoStone/Justresearch",
       "branch": "main",
       "path": "en/45.html",
-      "sha": "7ca6c2b9bd5b46d77178267f940ca24f28b733dd",
+      "sha": "cf51afaf6dc9cb2b0dd5baa61296057a5648d1c5",
       "size": 59357,
       "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/45.html",
       "public_url": null
@@ -1493,7 +1493,7 @@
       "repository": "ProstoStone/Justresearch",
       "branch": "main",
       "path": "en/48.html",
-      "sha": "61fef13efb97700e2dc96a3917e1b1c2a17dd597",
+      "sha": "948e8bd294634f30ffd1aa89cdff751b17c130ed",
       "size": 62417,
       "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/48.html",
       "public_url": null
@@ -7649,8 +7649,8 @@
       "repository": "ProstoStone/prostostone.github.io",
       "branch": "main",
       "path": "scripts/check_ecosystem.py",
-      "sha": "0063e72751fbccbe7042a27551fd75c88ca18f9f",
-      "size": 49481,
+      "sha": "6aa1fef6e65b62608d12ea88c2a886800b57d3c4",
+      "size": 49764,
       "github_url": "https://github.com/ProstoStone/prostostone.github.io/blob/main/scripts/check_ecosystem.py",
       "public_url": null
     },
@@ -7658,8 +7658,8 @@
       "repository": "ProstoStone/prostostone.github.io",
       "branch": "main",
       "path": "scripts/test_check_ecosystem.py",
-      "sha": "8e75ac8822b1cc6761c0afb009c986fe5f24c289",
-      "size": 31377,
+      "sha": "d26f92b888ff502cf509e358eaad5cb47e74cf74",
+      "size": 32999,
       "github_url": "https://github.com/ProstoStone/prostostone.github.io/blob/main/scripts/test_check_ecosystem.py",
       "public_url": null
     },
@@ -7847,7 +7847,7 @@
       "repository": "ProstoStone/search",
       "branch": "main",
       "path": "data/supplement-ru.json",
-      "sha": "87077d8b2108572a5ad69d3b6804f418833c4797",
+      "sha": "c021201cab75223fb91c82e4e99eba0bacbbd43d",
       "size": 923130,
       "github_url": "https://github.com/ProstoStone/search/blob/main/data/supplement-ru.json",
       "public_url": null
@@ -9962,8 +9962,8 @@
       "repository": "ProstoStone/workspace",
       "branch": "main",
       "path": "index.html",
-      "sha": "0e7bbd15707dab7fb4573229e103c5cb84648387",
-      "size": 22481,
+      "sha": "0efd8b4068caa90ba47d5bb27497d8bb08de5d53",
+      "size": 22505,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/index.html",
       "public_url": null
     },
@@ -9980,8 +9980,8 @@
       "repository": "ProstoStone/workspace",
       "branch": "main",
       "path": "registry-ui.js",
-      "sha": "a6dc6f6863fe896b353644873af5c8bb4752e9cd",
-      "size": 12855,
+      "sha": "b05d41e4be75ad7daa96be95c567352ec9c18d44",
+      "size": 12916,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/registry-ui.js",
       "public_url": null
     },
@@ -10016,8 +10016,8 @@
       "repository": "ProstoStone/workspace",
       "branch": "main",
       "path": "scripts/dependencies.py",
-      "sha": "ecf0ceb1d6485013cd6f9cc0011529e415e6f1d8",
-      "size": 28996,
+      "sha": "720603e640c47d82a92f480f6026a5bc9f3f3486",
+      "size": 29173,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/scripts/dependencies.py",
       "public_url": null
     },
@@ -10061,8 +10061,8 @@
       "repository": "ProstoStone/workspace",
       "branch": "main",
       "path": "tests/architecture-links.test.mjs",
-      "sha": "c16525a9ec7b0a5ea15e7d2df5698ea38896248d",
-      "size": 13464,
+      "sha": "0af2712c853d6ef7272e0a0b65344c1b3a5607dc",
+      "size": 15581,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/tests/architecture-links.test.mjs",
       "public_url": null
     },
@@ -10070,8 +10070,8 @@
       "repository": "ProstoStone/workspace",
       "branch": "main",
       "path": "tests/test_dependencies.py",
-      "sha": "700c9fb8f32bbfca8a6a2f5375b91e10d752ed55",
-      "size": 50632,
+      "sha": "b0e5f21b4fe4fe8cddc7b233eb15547f98510034",
+      "size": 51080,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/tests/test_dependencies.py",
       "public_url": null
     },
@@ -10178,8 +10178,8 @@
       "repository": "ProstoStone/yavlenie",
       "branch": "main",
       "path": "build.py",
-      "sha": "f2d414f240cad5fe94a897b3bb20bd10b07de88b",
-      "size": 32768,
+      "sha": "5e0a025ac0e22185be94f7f9fec5b4fe4f71a491",
+      "size": 32760,
       "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/build.py",
       "public_url": null
     },
@@ -10187,8 +10187,8 @@
       "repository": "ProstoStone/yavlenie",
       "branch": "main",
       "path": "check.py",
-      "sha": "07f112d210d1a079366fa9cbef3c274d9a6bb727",
-      "size": 26885,
+      "sha": "e77b55867512d431c4dab3436319b60de8bb446f",
+      "size": 27262,
       "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/check.py",
       "public_url": null
     },
@@ -10295,8 +10295,8 @@
       "repository": "ProstoStone/yavlenie",
       "branch": "main",
       "path": "content/en/daoism-monophenomenalism.md",
-      "sha": "76e71c7d747d50518fa0441cc9540b19c6349339",
-      "size": 70457,
+      "sha": "b946eb53458e6dc4f2162b0fb69e214e3fe4d514",
+      "size": 70438,
       "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/daoism-monophenomenalism.md",
       "public_url": null
     },
