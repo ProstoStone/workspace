@@ -233,6 +233,50 @@ class MaterialPublicationTests(unittest.TestCase):
             self.assertEqual(edition["publication_kind"], "generated")
         self.assertIsNone(self.inventory["files"][0]["public_url"])
 
+    def criticism_files(self):
+        paths = ["corpus.html", "en/corpus.html", "scripts/build_catalogue.py",
+                 "cr-001.html", "en/cr-001.html", "cr-002.html", "en/cr-002.html"]
+        return [{"repository":"ProstoStone/objections", "path":p, "sha":p,
+                 "github_url":"https://github.com/ProstoStone/objections/blob/main/" + p}
+                for p in paths]
+
+    def test_criticism_canonical_pairs_reference_only_two_authored_sources(self):
+        self.inventory["files"].extend(self.criticism_files())
+        data = build_materials(self.inventory, self.catalogues)
+        self.assertEqual(len(data["materials"]), 4)  # preserves both prior groups
+        self.assertEqual(set(data["sources"]), {"objections:ru", "objections:en"})
+        for group in [g for g in data["materials"] if g["project"] == "objections"]:
+            self.assertEqual(group["missing_languages"], [])
+            article = group["id"].split(":")[1]
+            for lang, prefix in (("ru", ""), ("en", "en/")):
+                edition = group["editions"][lang]
+                source = data["sources"][edition["source_id"]]
+                self.assertEqual(edition["path"], prefix + article + ".html")
+                self.assertEqual(edition["public_url"], "https://prostostone.github.io/objections/" + edition["path"])
+                self.assertEqual(edition["source_anchor"], article)
+                self.assertEqual(edition["publication_kind"], "generated")
+                self.assertEqual(source["path"], prefix + "corpus.html")
+                self.assertEqual(source["role"], "authored_corpus")
+                self.assertEqual(source["generator_path"], "scripts/build_catalogue.py")
+
+    def test_criticism_materials_fail_closed_on_missing_duplicate_or_gapped_pairs(self):
+        existing = self.inventory["files"].copy()
+        valid = self.criticism_files()
+        for missing in ("corpus.html", "en/corpus.html", "scripts/build_catalogue.py", "en/cr-002.html"):
+            with self.subTest(missing=missing):
+                self.inventory["files"] = existing + [f for f in valid if f["path"] != missing]
+                with self.assertRaises(ValueError):
+                    build_materials(self.inventory, self.catalogues)
+        for duplicate in ("en/corpus.html", "cr-001.html", "scripts/build_catalogue.py"):
+            with self.subTest(duplicate=duplicate):
+                self.inventory["files"] = existing + valid + [next(f for f in valid if f["path"] == duplicate)]
+                with self.assertRaises(ValueError):
+                    build_materials(self.inventory, self.catalogues)
+        self.inventory["files"] = existing + [
+            {**f, "path": f["path"].replace("cr-002", "cr-003")} for f in valid]
+        with self.assertRaises(ValueError):
+            build_materials(self.inventory, self.catalogues)
+
     def test_rejects_bad_language_slug_url_and_duplicate_catalogue_row(self):
         row = self.catalogues["en"]["items"][0]
         for field, value in (("lang", "ru"), ("slug", "../start"),

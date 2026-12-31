@@ -23,6 +23,13 @@ def styles(text):
 # Read only the two explicit relationship fields present in published JSON-LD.
 # Do not follow contexts, expand arbitrary properties or scrape text for URLs.
 HTML_PARSER_VERSION = 1
+# The notebook shells explicitly load one authored corpus per language.
+# Its duplicate article bodies are not a second source of public-link edges.
+CRITICISM_CORPORA = {
+    '/objections/index.html': '/objections/corpus.html',
+    '/objections/en/index.html': '/objections/en/corpus.html',
+}
+CRITICISM_HOME_PARSER_VERSION = 2
 
 
 def jsonld_refs(text):
@@ -58,9 +65,12 @@ class Page(HTMLParser):
         self.refs = []
         self.tag = self.base = ''
         self.jsonld = None
+        self.corpus_sources = []
 
     def handle_starttag(self, tag, attrs):
         self.tag = tag
+        if tag == 'div' and dict(attrs).get('id') == 'corpus':
+            self.corpus_sources.extend(val for name, val in attrs if name == 'data-corpus-source')
         if tag == 'script' and (dict(attrs).get('type') or '').strip().lower() == 'application/ld+json':
             self.jsonld = []
         for name, val in attrs:
@@ -519,6 +529,14 @@ def links(path, text):
             raise ValueError('Unclosed JSON-LD script')
         base = urljoin(base, page.base)
         refs = page.refs
+        if path in CRITICISM_CORPORA and page.corpus_sources:
+            # Only the exact public same-language source marker is a dependency.
+            if page.corpus_sources != ['corpus.html']:
+                raise ValueError('Unexpected criticism corpus source marker')
+            expected = 'https://prostostone.github.io' + CRITICISM_CORPORA[path]
+            if urljoin(base, page.corpus_sources[0]) != expected:
+                raise ValueError('Unexpected criticism corpus source route')
+            refs.append(expected)
     else:
         refs = styles(text) if path.endswith('.css') else scripts(text)
     result = set()
@@ -553,6 +571,7 @@ def scan(files):
                           else ARTICLE_MARKDOWN_PARSER_VERSION if ARTICLE_MARKDOWN_PATH.fullmatch(path)
                           else WORKSPACE_DOC_PARSER_VERSION if WORKSPACE_DOC_PATH.fullmatch(path)
                           else MACHINE_GUIDE_PARSER_VERSION if MACHINE_GUIDE_PATH.search(path)
+                          else CRITICISM_HOME_PARSER_VERSION if path in CRITICISM_CORPORA
                           else HTML_PARSER_VERSION if path.endswith('.html')
                           else None)
         if cached.get('sha') == sha and cached.get('parser_version') == parser_version:
@@ -577,12 +596,17 @@ def scan(files):
                                       or WORKSPACE_DOC_PATH.fullmatch(p)
                                       or MACHINE_GUIDE_PATH.search(p)
                                       or p.endswith(('.html','.js','.mjs','.css')))
-                     and '/tests/' not in p and '/templates/' not in p)
+                     and '/tests/' not in p and '/templates/' not in p
+                     and p not in CRITICISM_CORPORA.values())
     with ThreadPoolExecutor(max_workers=6) as pool:
         records = dict(pool.map(read, sources))
     failed = [p for p, record in records.items() if record is None]
     if failed:
         # Never publish a partial replacement; the existing workflow retries.
         raise RuntimeError(f"Incomplete dependency scan ({len(failed)} of {len(sources)} unavailable); previous snapshot retained")
+    if any(source in paths for source in CRITICISM_CORPORA.values()):
+        for home, source in CRITICISM_CORPORA.items():
+            if source not in paths or source not in records.get(home, {}).get('refs', []):
+                raise RuntimeError('Incomplete criticism corpus dependency; previous snapshot retained')
     out.write_text(json.dumps(records, ensure_ascii=False, separators=(',', ':\u0020'), indent=1)+'\n')
     print('Static references scanned:', len(records), 'of', len(sources))

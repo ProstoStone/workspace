@@ -13,7 +13,7 @@ from scripts.dependencies import (links, SEARCH_FILES, search_refs, scan,
                                   STRUCTURED_JSON_FILES, STRUCTURED_JSON_PARSER_VERSION,
                                   ARTICLE_MARKDOWN_PARSER_VERSION, HTML_PARSER_VERSION,
                                   MACHINE_GUIDE_PARSER_VERSION,
-                                  WORKSPACE_DOC_PARSER_VERSION)
+                                  WORKSPACE_DOC_PARSER_VERSION, CRITICISM_HOME_PARSER_VERSION)
 
 
 def footer_fixture():
@@ -510,6 +510,27 @@ class HtmlJsonLdTests(unittest.TestCase):
                 links('/part.html', html)
 
 
+class CriticismCorpusLinksTests(unittest.TestCase):
+    def test_home_marker_only_for_own_corpus_and_canonical_links(self):
+        raw = '<div id="corpus" data-corpus-source="corpus.html"><a href="cr-001.html">CR-001</a></div>'
+        for lang in ('', 'en/'):
+            base = '/objections/' + lang
+            self.assertEqual(links(base + 'index.html', raw),
+                             [base + 'corpus.html', base + 'cr-001.html'])
+        self.assertEqual(links('/other/index.html', raw), ['/other/cr-001.html'])
+
+    def test_invalid_marker_cannot_point_outside_same_language_corpus(self):
+        for marker in ('../corpus.html', 'https://external.example/corpus.html',
+                       'corpus.html?version=1', 'corpus.html#cr-001', ''):
+            with self.subTest(marker=marker), self.assertRaises(ValueError):
+                links('/objections/en/index.html',
+                      '<div id="corpus" data-corpus-source="' + marker + '">')
+        for html in ('<div id="corpus" data-corpus-source="corpus.html" data-corpus-source="corpus.html">',
+                     '<base href="/"><div id="corpus" data-corpus-source="corpus.html">'):
+            with self.subTest(html=html), self.assertRaises(ValueError):
+                links('/objections/index.html', html)
+
+
 class SnapshotTests(unittest.TestCase):
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory()
@@ -797,6 +818,54 @@ class SnapshotTests(unittest.TestCase):
             with self.assertRaisesRegex(RuntimeError, 'Incomplete dependency scan'):
                 scan([{**self.files[0], 'sha': sha}])
         self.assertEqual(self.out.read_bytes(), before)
+
+    def criticism_fixture(self, with_marker=True):
+        raw = {}
+        for prefix in ('', 'en/'):
+            raw[prefix + 'index.html'] = (
+                '<div id="corpus"' + (' data-corpus-source="corpus.html"' if with_marker else '') +
+                '><a href="cr-001.html">CR-001</a></div>').encode()
+            raw[prefix + 'corpus.html'] = b'<a href="/duplicate-raw-body.html">raw copy</a>'
+            raw[prefix + 'cr-001.html'] = b'<a href="/canonical-article-source.html">source</a>'
+        Path('registry/repositories.json').write_text(json.dumps({
+            'repositories': [{'name': 'objections', 'website': ROOT + '/objections/'}]}))
+        files = [{'repository':'ProstoStone/objections', 'branch':'main', 'path': path,
+                  'sha':hashlib.sha1(b'blob %d\0' % len(body) + body).hexdigest()}
+                 for path, body in raw.items()]
+        def read(url, **kwargs):
+            path = url.split('/main/', 1)[1]
+            if path.endswith('corpus.html'):
+                raise AssertionError('duplicate raw corpus must not be fetched')
+            return io.BytesIO(raw[path])
+        return files, read
+
+    def test_generated_criticism_pages_scan_once_and_raw_source_stays_inventory_only(self):
+        files, read = self.criticism_fixture()
+        with patch('scripts.dependencies.urlopen', side_effect=read) as mock:
+            scan(files)
+            self.assertEqual(mock.call_count, 4)
+        result = json.loads(self.out.read_text())
+        for prefix in ('', 'en/'):
+            base = '/objections/' + prefix
+            self.assertNotIn(base + 'corpus.html', result)
+            self.assertEqual(result[base + 'index.html']['refs'],
+                             [base + 'corpus.html', base + 'cr-001.html'])
+            self.assertEqual(result[base + 'index.html']['parser_version'], CRITICISM_HOME_PARSER_VERSION)
+            self.assertEqual(result[base + 'cr-001.html']['refs'], ['/canonical-article-source.html'])
+        with patch('scripts.dependencies.urlopen', side_effect=AssertionError('cache should be used')):
+            scan(files)
+        self.assertEqual(json.loads(self.out.read_text()), result)
+
+    def test_missing_criticism_source_or_marker_preserves_previous_snapshot(self):
+        before = self.out.read_bytes()
+        for marker in (False, True):
+            files, read = self.criticism_fixture(marker)
+            if marker:
+                files = [file for file in files if file['path'] != 'en/corpus.html']
+            with patch('scripts.dependencies.urlopen', side_effect=read):
+                with self.assertRaisesRegex(RuntimeError, 'Incomplete criticism corpus dependency'):
+                    scan(files)
+            self.assertEqual(self.out.read_bytes(), before)
 
     def test_successful_retry_replaces_edges_and_deletions_are_removed(self):
         with patch('scripts.dependencies.urlopen', return_value=io.BytesIO(self.raw)):

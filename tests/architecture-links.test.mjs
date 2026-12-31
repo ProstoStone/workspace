@@ -134,6 +134,22 @@ for(const lang of ['en','ru']) test('Registry entry restores actual result lists
   }
 });
 
+test('Criticism material links canonical article and exact shared source anchor', async()=>{
+  const root=registryDOM('main'),origin='https://prostostone.github.io/objections/';
+  const sources={'objections:ru':{public_url:origin+'corpus.html'},'objections:en':{public_url:origin+'en/corpus.html'}};
+  const editions=Object.fromEntries(['ru','en'].map(lang=>{
+    const prefix=lang==='en'?'en/':'';
+    return [lang,{path:prefix+'cr-001.html',public_url:origin+prefix+'cr-001.html',
+      source_id:'objections:'+lang,source_anchor:'cr-001',github_url:'https://example.org/generated'}];
+  }));
+  const load=async()=>JSON.stringify({sources,materials:[{project:'objections',id:'objections:cr-001',editions}]});
+  await registryUI.renderMaterials(root,'en',load,registryDOM,registryLink,{query:'',filter:'objections'});
+  const result=findClass(root,'registry-list').children[0].children[1].children;
+  assert.deepEqual(result.filter(x=>x.tag==='a').map(x=>x.href),[
+    origin+'cr-001.html',origin+'corpus.html#cr-001',origin+'en/cr-001.html',origin+'en/corpus.html#cr-001'
+  ]);
+});
+
 function menuHarness() {
   const handlers={}, navCalls=[], focused=[];
   const elements=Object.fromEntries(['menu','side','q'].map(id=>[id,{
