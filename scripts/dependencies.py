@@ -159,7 +159,7 @@ MACHINE_GUIDE_PARSER_VERSION = 1
 # The Workspace renders AGENTS.md and existing docs Markdown in its root UI.
 # Its documentation links are distinct sources from articles and machine guides.
 WORKSPACE_DOC_PATH = re.compile(r'/workspace/(?:AGENTS\.md|docs/(?:ru/|en/)?[a-z0-9-]+\.md)\Z')
-WORKSPACE_DOC_PARSER_VERSION = 1
+WORKSPACE_DOC_PARSER_VERSION = 2
 
 
 def machine_guide_refs(text):
@@ -200,7 +200,7 @@ def workspace_document_refs(text):
 
 
 def workspace_document_target(url):
-    # These two section routes occur in the published docs. Resolve them to
+    # These section routes occur in the published docs or support shared filters. Resolve them to
     # the actual data/document file shown by the UI rather than its HTML shell.
     if url.path not in ('/workspace/', '/workspace/index.html') or not url.fragment:
         return None
@@ -213,6 +213,8 @@ def workspace_document_target(url):
         return '/workspace/docs/writing.md'
     if params.get('section') == ['files'] and set(params) <= {'lang', 'section', 'q', 'repository'}:
         return '/workspace/registry/files.json'
+    if params.get('section') == ['works'] and set(params) <= {'lang', 'section', 'q', 'work'}:
+        return '/workspace/registry/work-update-plans.json'
     return None
 
 

@@ -47,7 +47,7 @@ const routeContext={URLSearchParams,ids:['start','materials','files','works','ar
 const routes=runInNewContext(js.slice(js.indexOf('function registryFilterParam('),js.indexOf('function applyRoute('))+';({readRoute,sectionHash,replaceRegistryFilters})',routeContext);
 test('Registry URL carries exactly scoped filters and survives language changes',()=>{
   const query='Карта & model + # ß',filter='ProstoStone/yavlenie';
-  for(const [section,name,value] of [['files','repository',filter],['materials','project','yavlenie']]){
+  for(const [section,name,value] of [['files','repository',filter],['materials','project','yavlenie'],['works','work','working-map']]){
     const en=routes.sectionHash(section,'en',{query,filter:value});
     const parsed=routes.readRoute(en);
     assert.equal(parsed.query,query);
@@ -59,11 +59,12 @@ test('Registry URL carries exactly scoped filters and survives language changes'
     assert.equal(routes.readRoute(ru).filter,value);
   }
   assert.equal(routes.sectionHash('architecture','en',{query,filter}),'#lang=en&section=architecture');
-  assert.equal(routes.sectionHash('works','ru',{query,filter}),'#lang=ru&section=works');
+  assert.equal(routes.sectionHash('works','ru',{}),'#lang=ru&section=works');
   assert.equal(routes.readRoute('#lang=en&section=materials').query,'');
   assert.equal(routes.readRoute('#lang=en&section=files').filter,'');
   assert.equal(routes.readRoute('#lang=en&section=unknown&q=abc&project=x').section,'start');
-  assert.equal(routes.readRoute('#lang=en&section=works&q=abc&repository=x').query,'');
+  assert.equal(routes.readRoute('#lang=en&section=works&q=abc&repository=x').filter,'');
+  assert.equal(routes.readRoute('#lang=en&section=works').filter,'');
 });
 test('Filter edits replace only the active route, without a new history entry',()=>{
   routes.replaceRegistryFilters('materials',{query:'a',filter:'yavlenie'},1);
@@ -131,6 +132,42 @@ for(const lang of ['en','ru']) test('Registry entry restores actual result lists
     assert.equal(saved[0].filter,filter);
     select.value='';select.onchange();
     assert.equal(saved[1].filter,'');
+  }
+});
+
+for(const lang of ['en','ru']) test('Work filters use stable IDs and local labels in plan and fallback: '+lang,async()=>{
+  const works=[
+    {id:'working-map',en:'Working Map',ru:'Рабочая карта',representations:[
+      {path:'working_map_ru.html',repository:'ProstoStone/Monophenomenalism',language:'ru'},
+      {path:'working_map_en.html',repository:'ProstoStone/Monophenomenalism',language:'en'}]},
+    {id:'monophenomenalism',en:'Monophenomenalism',ru:'Монофеноменализм',representations:[
+      {path:'monophenomenalism_en.html',repository:'ProstoStone/Monophenomenalism',language:'en'}]}
+  ];
+  for(const fallback of [false,true]){
+    const root=registryDOM('main'),saved=[];
+    const load=async path=>{
+      if(fallback&&path.endsWith('work-update-plans.json'))throw Error('Missing snapshot');
+      return JSON.stringify({works});
+    };
+    await registryUI.renderRegistry(root,'works',lang,load,registryDOM,registryLink,{query:'en.html',filter:'working-map'},state=>saved.push(state));
+    const input=findTag(root,'input'),select=findTag(root,'select'),list=findClass(root,'registry-list');
+    assert.equal(input.value,'en.html');
+    assert.equal(select.value,'working-map');
+    assert.equal(select.options[1].textContent,works[0][lang]);
+    assert.deepEqual(select.options.map(o=>o.value),['','working-map','monophenomenalism']);
+    assert.equal(list.children.length,1);
+    assert.equal(saved.length,0);
+    input.value='';input.oninput();
+    assert.equal(list.children.length,2);
+    assert.equal(saved[0].query,'');
+    assert.equal(saved[0].filter,'working-map');
+    select.value='';select.onchange();
+    assert.equal(list.children.length,3);
+    assert.equal(saved[1].filter,'');
+    const invalid=registryDOM('main');
+    await registryUI.renderRegistry(invalid,'works',lang,load,registryDOM,registryLink,{query:'',filter:'obsolete'});
+    assert.equal(findTag(invalid,'select').value,'');
+    assert.equal(findClass(invalid,'registry-list').children.length,3);
   }
 });
 

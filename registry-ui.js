@@ -18,7 +18,7 @@ async function renderRegistry(root, kind, lang, load, node, link, filters={}, sa
  if(fallback)root.append(node('p',tr('Показаны непроверенные ручные записи; остальные форматы и связанные проекты добавляются при успешной сверке.','Unverified curated entries; other formats and related projects are added on successful reconciliation.')),link('registry/works.json','JSON'));
  const rows=kind==='files'?data.files:(data||fallback).works.flatMap(w=>w.representations.map(f=>({...f,work:w[lang],workId:w.id})));
  const input=node('input','');input.type='search';input.placeholder=tr('Поиск по файлам и названиям','Search paths and titles');input.setAttribute('aria-label',input.placeholder);
- const select=node('select','');select.setAttribute('aria-label',tr('Репозиторий или произведение','Repository or work'));const field=kind==='files'?'repository':'work';for(const v of ['',...new Set(rows.map(f=>f[field]))]){const o=node('option',v||tr('Все','All'));o.value=v;select.append(o)}
+ const select=node('select','');select.setAttribute('aria-label',tr('Репозиторий или произведение','Repository or work'));const field=kind==='files'?'repository':'workId';const options=new Map([['',tr('Все','All')]]);for(const row of rows)options.set(row[field],kind==='files'?row.repository:row.work);for(const [v,label] of options){const o=node('option',label);o.value=v;select.append(o)}
  const status=node('p',''), list=node('div',''), more=node('button',tr('Показать ещё','Show more'));let limit=100;
  let relations=null;
  const key=f=>f.repository+'/'+f.path;
@@ -35,8 +35,8 @@ async function renderRegistry(root, kind, lang, load, node, link, filters={}, sa
    box.append(details);
  }
  list.append(box)}more.hidden=found.length<=limit}
- if(kind==='files')restoreRegistryFilters(input,select,filters);
- input.oninput=select.onchange=()=>{if(kind==='files')saveFilters(selectedRegistryFilters(input,select));limit=100;draw()};more.onclick=()=>{limit+=100;draw()};const toolbar=node('div','');toolbar.className='registry-toolbar';toolbar.append(input,select);if(jsonLink)toolbar.append(jsonLink);status.className='registry-count';list.className='registry-list';more.className='registry-more';root.append(toolbar);
+ restoreRegistryFilters(input,select,filters);
+ input.oninput=select.onchange=()=>{saveFilters(selectedRegistryFilters(input,select));limit=100;draw()};more.onclick=()=>{limit+=100;draw()};const toolbar=node('div','');toolbar.className='registry-toolbar';toolbar.append(input,select);if(jsonLink)toolbar.append(jsonLink);status.className='registry-count';list.className='registry-list';more.className='registry-more';root.append(toolbar);
  if(kind==='files'){
    const label=node('label',''), toggle=node('input',''), note=node('p','');
    toggle.type='checkbox';

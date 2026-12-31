@@ -469,7 +469,13 @@ Plain docs/ignore.md is not a link.
                         + '&section=files&repository=ProstoStone%2Fworkspace)\n')
                 self.assertEqual(links('/workspace/docs/' + lang + '/workflows.md', text),
                                  ['/workspace/docs/writing.md', '/workspace/registry/files.json'])
-        for fragment in ('lang=ru&section=writing&section=files', 'lang=unknown&section=writing',
+        for lang in ('ru','en'):
+            self.assertEqual(links('/workspace/docs/' + lang + '/workflows.md',
+                                   ROOT + '/workspace/#lang=' + lang + '&section=works&q=working_map_en.html&work=working-map'),
+                             ['/workspace/registry/work-update-plans.json'])
+        for fragment in ('lang=ru&section=works&repository=abc',
+                         'lang=ru&section=works&work=x&work=y',
+                         'lang=ru&section=writing&section=files', 'lang=unknown&section=writing',
                          'lang=ru&section=writing&q=x', 'lang=ru&section=unknown'):
             self.assertEqual(links('/workspace/docs/ru/workflows.md',
                                    ROOT + '/workspace/#' + fragment), ['/workspace/index.html'])
