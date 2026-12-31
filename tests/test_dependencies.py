@@ -324,6 +324,16 @@ class StructuredJsonTests(unittest.TestCase):
         expected.append('/help/ru/index.html')
         self.assertEqual(refs, sorted(expected))
 
+    def test_project_catalogue_optional_author_profile_pair(self):
+        data = project_fixture()
+        original = links('/projects/catalog.json', json.dumps(data))
+        data['author_profile'] = {'ru': ROOT + '/author/', 'en': ROOT + '/en/author/'}
+        self.assertEqual(links('/projects/catalog.json', json.dumps(data)),
+                         sorted(original + ['/author/index.html', '/en/author/index.html']))
+        data['author_profile'] = {'ru': ROOT + '/author/'}
+        with self.assertRaises(ValueError):
+            links('/projects/catalog.json', json.dumps(data))
+
     def test_project_catalogue_reads_explicit_objection_readings(self):
         data = project_fixture()
         original = links('/projects/catalog.json', json.dumps(data))

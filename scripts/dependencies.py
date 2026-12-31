@@ -124,7 +124,7 @@ PRIMARY_CORPUS = '/Monophenomenalism/corpus.json'
 SEMANTIC_MAPS = {'/map/map-data.json', '/map/map-data-en.json'}
 FOOTER_LINKS = '/assets/ecosystem-footer-links.json'
 STRUCTURED_JSON_FILES = {PROJECT_CATALOGUE, PRIMARY_CORPUS, FOOTER_LINKS} | SEMANTIC_MAPS
-STRUCTURED_JSON_PARSER_VERSION = 2
+STRUCTURED_JSON_PARSER_VERSION = 3
 
 # Yavlenie publishes articles from these Markdown files, not from tracked HTML.
 # Match its own build.py inline-link syntax; do not scan arbitrary prose or metadata.
@@ -241,6 +241,8 @@ def project_catalogue_refs(data):
     yield from json_url_fields(data, ('home', 'home_en', 'catalog', 'root_index',
                                       'primary_library', 'primary_index', 'primary_catalog'))
     yield from json_url_fields(json_object(data.get('root_guides'), 'root guides'), ('ru', 'en'))
+    if 'author_profile' in data:
+        yield from json_url_fields(json_object(data['author_profile'], 'author profile'), ('ru', 'en'))
     yield from json_url_fields(json_object(data.get('publication_catalogs'), 'publication catalogues'),
                                ('preprints', 'zenodo', 'philarchive'))
     for work in json_rows(data.get('works'), 'works'):

@@ -1,0 +1,45 @@
+name: Audit published ecosystem SEO
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/seo-audit.yml']
+  schedule:
+    - cron: '43 2 * * 0'
+permissions:
+  contents: read
+concurrency:
+  group: published-ecosystem-seo
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - name: Use the shared ecosystem checker
+        uses: actions/checkout@v4
+        with:
+          repository: ProstoStone/prostostone.github.io
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test shared checker
+        run: python -m unittest discover -s scripts -p test_check_ecosystem.py
+      - name: Audit published sitemap, links and SEO
+        shell: bash
+        run: |
+          set +e
+          python scripts/check_ecosystem.py --seo --workers 8 --timeout 20 2>&1 | tee "$RUNNER_TEMP/seo-audit.txt"
+          code=${PIPESTATUS[0]}
+          {
+            echo '### Published ecosystem SEO'
+            echo
+            grep -E '^SEO:|^SEO ERROR:|^SEO WARNING:|sitemap URLs|same-origin link occurrences|static anchor warnings' "$RUNNER_TEMP/seo-audit.txt" | head -60 || true
+            echo
+            echo 'Full diagnostics are in the job log. Availability and metadata checks are not proof of indexing.'
+          } >> "$GITHUB_STEP_SUMMARY"
+          exit "$code"
