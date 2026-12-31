@@ -4614,7 +4614,7 @@
   "parser_version": 1
  },
  "/Justresearch/en/index.html": {
-  "sha": "35e636ae032e8ac1b40a4284a4db6fd9ef4f8b5a",
+  "sha": "acd73c31118ac2297623c9367b28dc7bb87b2e7a",
   "refs": [
    "/Justresearch/art/cover-02.webp",
    "/Justresearch/art/cover.webp",
@@ -4950,7 +4950,7 @@
   "parser_version": 1
  },
  "/Justresearch/index.html": {
-  "sha": "4243247252b61ab32d184108a76cddb13c273158",
+  "sha": "787f05bc7f594259fa3db4ebf226c299015d2c06",
   "refs": [
    "/Justresearch/01.html",
    "/Justresearch/02.html",
@@ -5220,7 +5220,7 @@
    "/Monophenomenalism/zenodo.html",
    "/projects/catalog.json"
   ],
-  "parser_version": 2
+  "parser_version": 3
  },
  "/Monophenomenalism/download.html": {
   "sha": "18d96c7addc29a326d02ffdd225ee355b1fb0978",
@@ -5294,6 +5294,22 @@
  "/Monophenomenalism/layouts/_partials/hooks/head-end/github-button.html": {
   "sha": "668938fcf58a47fcefd9d196a81434dbc46be2af",
   "refs": [],
+  "parser_version": 1
+ },
+ "/Monophenomenalism/legacy-redirects/model-of-the-phenomenon.html": {
+  "sha": "5cf5d5f8d6dcbb2b0a5f32482e7110aa0e6c85ee",
+  "refs": [
+   "/Monophenomenalism/model.html",
+   "/Monophenomenalism/model_en.html"
+  ],
+  "parser_version": 1
+ },
+ "/Monophenomenalism/legacy-redirects/monophenomenalism.html": {
+  "sha": "a5d01f95a107edd0b4a5a9556a5807cd16d39209",
+  "refs": [
+   "/Monophenomenalism/monophenomenalism.html",
+   "/Monophenomenalism/monophenomenalism_en.html"
+  ],
   "parser_version": 1
  },
  "/Monophenomenalism/llms.txt": {
@@ -6380,7 +6396,7 @@
    "/search/index.html",
    "/workspace/index.html"
   ],
-  "parser_version": 2
+  "parser_version": 3
  },
  "/assets/ecosystem-footer.css": {
   "sha": "f632262394b40b8f87d5690fd8d3bf6e48c6be3e",
@@ -6884,7 +6900,7 @@
    "/yavlenie/yavlenie-chto-znachit-eto-slovo/index.html",
    "/yavlenie/zen-monophenomenalism/index.html"
   ],
-  "parser_version": 2
+  "parser_version": 3
  },
  "/map/map-data.json": {
   "sha": "b2b921162d159d91ec4b513ba8f6c5ad4d3099dd",
@@ -6946,7 +6962,7 @@
    "/yavlenie/yavlenie-chto-znachit-eto-slovo/index.html",
    "/yavlenie/zen-monophenomenalism/index.html"
   ],
-  "parser_version": 2
+  "parser_version": 3
  },
  "/map/stardust.css": {
   "sha": "0896e1be196efd821b02395c56a3e27c61a6a4f4",
@@ -7098,8 +7114,9 @@
   "parser_version": 1
  },
  "/mapobjections/en/index.html": {
-  "sha": "ff30f8e744be5522915892930fac4f991c72f811",
+  "sha": "104151138c84da124d1447449d843f92a307c68b",
   "refs": [
+   "/ai_guide_en.txt",
    "/mapobjections/assets/sky.webp",
    "/mapobjections/en/catalog.js",
    "/mapobjections/en/readings.js",
@@ -7172,8 +7189,9 @@
   "parser_version": 1
  },
  "/mapobjections/index.html": {
-  "sha": "551e64e166dae1748cbe094947efce12c61d92e5",
+  "sha": "fc7add0395fd8189b5373a5e1492da8dde50bd0b",
   "refs": [
+   "/ai_guide_ru.txt",
    "/mapobjections/assets/sky.webp",
    "/mapobjections/catalog.js",
    "/mapobjections/en/index.html",
@@ -7187,7 +7205,7 @@
   "parser_version": 1
  },
  "/mapobjections/map.js": {
-  "sha": "94e835723020a3be336f66cc7feeea34a7417a29",
+  "sha": "8dfa4e725109aa533c03347897dff1a7836e85e6",
   "refs": []
  },
  "/mapobjections/readings.js": {
@@ -7272,7 +7290,7 @@
   "refs": []
  },
  "/objections/en/index.html": {
-  "sha": "fe21c45b248d8776946841f1fef3c65c44d42570",
+  "sha": "773d31da3c26d79b8ef3b34d6f1d68ab358663aa",
   "refs": [
    "/Justresearch/01.html",
    "/Justresearch/02.html",
@@ -7352,7 +7370,7 @@
   "parser_version": 1
  },
  "/objections/index.html": {
-  "sha": "fa1b610bc85855d65ecb8fc8f9f5eb84764a0627",
+  "sha": "eb14782cff77ef752b93b9a47298b3c1849b1083",
   "refs": [
    "/Justresearch/01.html",
    "/Justresearch/02.html",
@@ -7523,7 +7541,7 @@
    "/yavlenie/works/monophenomenalism/index.html",
    "/yavlenie/works/working-map/index.html"
   ],
-  "parser_version": 2
+  "parser_version": 3
  },
  "/projects/index.html": {
   "sha": "4065e7ba63c81feeaab0c5d4fb03d0bd84b5ff17",
@@ -7554,7 +7572,7 @@
   ]
  },
  "/search/data/criticism-en.json": {
-  "sha": "cacfe6ddb46a8df51181884bc3264a3b3a6b3756",
+  "sha": "2229d85e52ac68197e87da9efffdbb80253c07aa",
   "refs": [
    "/mapobjections/en/index.html",
    "/objections/en/index.html"
@@ -7562,7 +7580,7 @@
   "parser_version": 1
  },
  "/search/data/criticism-ru.json": {
-  "sha": "d469c76b6521a6247cde35a97f067299cba89f42",
+  "sha": "026532afcbb1193591461a0662d3c53c5e170ead",
   "refs": [
    "/mapobjections/index.html",
    "/objections/index.html"
@@ -7617,7 +7635,7 @@
   ]
  },
  "/search/data/supplement-en.json": {
-  "sha": "57939ca9275e99d50fcbfbacb6f220ca0c49a434",
+  "sha": "38f84d5f99cd6b37bbdcea3b83fbbdc2eefc6005",
   "refs": [
    "/Justresearch/en/01.html",
    "/Justresearch/en/02.html",
@@ -7747,7 +7765,7 @@
   ]
  },
  "/search/data/supplement-ru.json": {
-  "sha": "8ffcb1e5586d58acef80cb8624aee34115bd6d3a",
+  "sha": "87077d8b2108572a5ad69d3b6804f418833c4797",
   "refs": [
    "/Justresearch/01.html",
    "/Justresearch/02.html",
@@ -7950,7 +7968,7 @@
   "refs": []
  },
  "/search/questions-en.html": {
-  "sha": "f3287695625a0d5094951b6b4451f0458396ef7f",
+  "sha": "6471eb4d948da9e32e996b5f03adaca704ddb7f1",
   "refs": [
    "/Justresearch/en/01.html",
    "/Justresearch/en/02.html",
@@ -8109,7 +8127,7 @@
   "parser_version": 1
  },
  "/search/questions-ru.html": {
-  "sha": "18e750c77d10262e5f01898b17ce24374e9c9054",
+  "sha": "91408a409426fa834ec18c06d846a7a0c7042df3",
   "refs": [
    "/Justresearch/01.html",
    "/Justresearch/02.html",
@@ -8285,7 +8303,7 @@
   ]
  },
  "/search/tools/build_readable_catalog.mjs": {
-  "sha": "1f739808dded2e8beb6b008df69747da52bfc0e9",
+  "sha": "c16c159ad48c7ca08300016a72aa9532be300253",
   "refs": [
    "/search/engine.mjs",
    "/search/index.html",
@@ -17635,12 +17653,20 @@
   "parser_version": 1
  },
  "/workspace/index.html": {
-  "sha": "e6b04c343d7782b92119287d768860c099ca37a5",
+  "sha": "3dcefc0ece5a6b13cb60332f8ac83c572c8b2540",
   "refs": [
    "/index.html",
    "/portal-return.js",
+   "/workspace/AGENTS.md",
+   "/workspace/docs/en/architecture.md",
+   "/workspace/docs/en/core.md",
+   "/workspace/docs/en/sources.md",
    "/workspace/docs/en/start.md",
+   "/workspace/docs/ru/architecture.md",
+   "/workspace/docs/ru/core.md",
+   "/workspace/docs/ru/sources.md",
    "/workspace/docs/ru/start.md",
+   "/workspace/docs/writing.md",
    "/workspace/favicon.svg",
    "/workspace/llms.txt",
    "/workspace/registry-ui.js"
