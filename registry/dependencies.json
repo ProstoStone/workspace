@@ -22085,7 +22085,7 @@
   "parser_version": 1
  },
  "/objections/en/index.html": {
-  "sha": "a7823a3e2db9076a2fecd479ee88f40df334d072",
+  "sha": "5071ebc6af459ff7f936594a0ce1ee42d9b9c994",
   "refs": [
    "/Monophenomenalism/index.html",
    "/Monophenomenalism/philarchive.html",
@@ -22309,6 +22309,7 @@
    "/objections/en/cr-204.html",
    "/objections/icon.svg",
    "/objections/index.html",
+   "/objections/rear-cover.css",
    "/projects/catalog.json",
    "/search/index.html",
    "/workspace/index.html"
@@ -22316,7 +22317,7 @@
   "parser_version": 2
  },
  "/objections/index.html": {
-  "sha": "38f085b32043b064b77bdfa2152fc6f75907389a",
+  "sha": "55369f25fa92422539b4d7aca5d015a9108f40ab",
   "refs": [
    "/Monophenomenalism/index.html",
    "/Monophenomenalism/philarchive.html",
@@ -22540,11 +22541,18 @@
    "/objections/cr-204.html",
    "/objections/en/index.html",
    "/objections/icon.svg",
+   "/objections/rear-cover.css",
    "/projects/catalog.json",
    "/search/index.html",
    "/workspace/index.html"
   ],
   "parser_version": 2
+ },
+ "/objections/rear-cover.css": {
+  "sha": "c0482122cb319ef2d3bc95dab8757626dc8df6e1",
+  "refs": [
+   "/objections/rear-cover.webp"
+  ]
  },
  "/portal-return.js": {
   "sha": "8d6ffa4f8d4a0d4a2625c9d728b699224d8d86d1",
@@ -32549,7 +32557,7 @@
   "parser_version": 2
  },
  "/workspace/docs/en/architecture.md": {
-  "sha": "0cfc4f342b5f6c7f51dc0d4946b98dc4ed438059",
+  "sha": "b859bfbb09b9dab180d2d8652e2d0b38f284d2e3",
   "refs": [
    "/Justresearch/en/index.html",
    "/Justresearch/en/llms.txt",
@@ -32610,7 +32618,7 @@
   "parser_version": 2
  },
  "/workspace/docs/en/sources.md": {
-  "sha": "97c63ec73eb8a7799df40bb2bff7808c6194ee9d",
+  "sha": "1ec2cda5320f0070505a8d52f53deebbe99705fc",
   "refs": [
    "/Monophenomenalism/Model of the Phenomenon. English Translation. Draft v2.pdf",
    "/Monophenomenalism/Monophenomenalism. English Translation. Draft v1.pdf",
@@ -32621,6 +32629,7 @@
    "/Monophenomenalism/working_map_en.html",
    "/Monophenomenalism/working_map_en.pdf",
    "/Monophenomenalism/working_map_en.txt",
+   "/workspace/index.html",
    "/yavlenie/en/works/model/index.html",
    "/yavlenie/en/works/monophenomenalism/index.html",
    "/yavlenie/en/works/working-map/index.html"
@@ -32635,11 +32644,15 @@
   "parser_version": 2
  },
  "/workspace/docs/en/start.md": {
-  "sha": "4f36d4b705021ad135898562ddc7d3e71167ecde",
+  "sha": "8b9c4662f162aa97874d0964c4f6735fc1b42419",
   "refs": [
-   "/workspace/docs/abbreviations.md",
+   "/en/index.html",
+   "/workspace/docs/writing.md",
+   "/workspace/index.html",
    "/workspace/registry/dependencies.json",
-   "/workspace/registry/files.json"
+   "/workspace/registry/files.json",
+   "/workspace/registry/work-update-plans.json",
+   "/yavlenie/en/index.html"
   ],
   "parser_version": 2
  },
@@ -32651,7 +32664,7 @@
   "parser_version": 2
  },
  "/workspace/docs/registry-architecture.md": {
-  "sha": "20e42e2e46c1eb531e861bab05e5ee00bfe7e856",
+  "sha": "5d27b08710da8d63bb6a788e8b4a55a000443a0a",
   "refs": [],
   "parser_version": 2
  },
@@ -32661,7 +32674,7 @@
   "parser_version": 2
  },
  "/workspace/docs/ru/architecture.md": {
-  "sha": "53afe120aa980ecf145d6cfc4f2520e895e0a8ae",
+  "sha": "9609d6ec1ae9568ff4592ef13502b46ba34390b0",
   "refs": [
    "/Justresearch/en/index.html",
    "/Justresearch/en/llms.txt",
@@ -32722,7 +32735,7 @@
   "parser_version": 2
  },
  "/workspace/docs/ru/sources.md": {
-  "sha": "4f4fe2105fccd99cf5cf2203475bb1c8d0dceb64",
+  "sha": "7fa137d0bfd69af7d5323a847cad406a5fd88538",
   "refs": [
    "/Monophenomenalism/model.html",
    "/Monophenomenalism/model.pdf",
@@ -32733,6 +32746,7 @@
    "/Monophenomenalism/working_map.html",
    "/Monophenomenalism/working_map.pdf",
    "/Monophenomenalism/working_map_ru.txt",
+   "/workspace/index.html",
    "/yavlenie/works/model/index.html",
    "/yavlenie/works/monophenomenalism/index.html",
    "/yavlenie/works/working-map/index.html"
@@ -32747,11 +32761,15 @@
   "parser_version": 2
  },
  "/workspace/docs/ru/start.md": {
-  "sha": "14d115a5b871db0fcb3d740b1aac0ca658ae2e6a",
+  "sha": "bfc901fde981daa10ef025009ca6c92b779d4060",
   "refs": [
-   "/workspace/docs/abbreviations.md",
+   "/index.html",
+   "/workspace/docs/writing.md",
+   "/workspace/index.html",
    "/workspace/registry/dependencies.json",
-   "/workspace/registry/files.json"
+   "/workspace/registry/files.json",
+   "/workspace/registry/work-update-plans.json",
+   "/yavlenie/index.html"
   ],
   "parser_version": 2
  },
@@ -32777,7 +32795,7 @@
   "parser_version": 2
  },
  "/workspace/index.html": {
-  "sha": "0efd8b4068caa90ba47d5bb27497d8bb08de5d53",
+  "sha": "c572b99c2090b1643fdf5b723d178f98de55a810",
   "refs": [
    "/index.html",
    "/portal-return.js",
