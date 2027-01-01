@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "scanned_at": "2027-01-01T02:31:10.282195+00:00",
+  "scanned_at": "2027-01-01T11:22:33.650550+00:00",
   "projects": [
     {
       "repository": "ProstoStone/Justresearch",
@@ -1817,8 +1817,8 @@
       "repository": "ProstoStone/mapobjections",
       "branch": "main",
       "path": "en/index.html",
-      "sha": "10772a2c33249b12fdde8dd34d4ee2a629e03c4f",
-      "size": 15299,
+      "sha": "e07b2095fcea53cce9bb4daca6a660e0436703f6",
+      "size": 15752,
       "github_url": "https://github.com/ProstoStone/mapobjections/blob/main/en/index.html",
       "public_url": null
     },
@@ -1834,9 +1834,18 @@
     {
       "repository": "ProstoStone/mapobjections",
       "branch": "main",
+      "path": "flight.js",
+      "sha": "0773d7f0a4810766b0ac6de40f351d4e48e274a0",
+      "size": 27872,
+      "github_url": "https://github.com/ProstoStone/mapobjections/blob/main/flight.js",
+      "public_url": null
+    },
+    {
+      "repository": "ProstoStone/mapobjections",
+      "branch": "main",
       "path": "index.html",
-      "sha": "b3a642c3b958302edaca08835195af7be2553403",
-      "size": 16382,
+      "sha": "240f46ade4620d06cb29ed6d75f4e211fca1b9e4",
+      "size": 16853,
       "github_url": "https://github.com/ProstoStone/mapobjections/blob/main/index.html",
       "public_url": null
     },
@@ -1844,8 +1853,8 @@
       "repository": "ProstoStone/mapobjections",
       "branch": "main",
       "path": "map.js",
-      "sha": "fe5e4eb1ef771f89d2a9d3af37064ec140a3bbc8",
-      "size": 124911,
+      "sha": "c9de9e4822d6e5b5e93b3f6be84456a37994b4a6",
+      "size": 126501,
       "github_url": "https://github.com/ProstoStone/mapobjections/blob/main/map.js",
       "public_url": null
     },
@@ -1862,8 +1871,8 @@
       "repository": "ProstoStone/mapobjections",
       "branch": "main",
       "path": "style.css",
-      "sha": "7bae62a95916052ab9baf61a95884abee065e9fc",
-      "size": 40852,
+      "sha": "585ca90feb53b02857b97ee7f1a39e788f2241c5",
+      "size": 47553,
       "github_url": "https://github.com/ProstoStone/mapobjections/blob/main/style.css",
       "public_url": null
     },
@@ -7370,8 +7379,8 @@
       "repository": "ProstoStone/prostostone.github.io",
       "branch": "main",
       "path": "map/en.html",
-      "sha": "a6684aaa088cdaa873570cf4c74a56b98b2338d5",
-      "size": 1055198,
+      "sha": "832d15a3d1adbecf18d4d8d3d2996ebc18115e52",
+      "size": 1055520,
       "github_url": "https://github.com/ProstoStone/prostostone.github.io/blob/main/map/en.html",
       "public_url": null
     },
@@ -7397,8 +7406,8 @@
       "repository": "ProstoStone/prostostone.github.io",
       "branch": "main",
       "path": "map/index.html",
-      "sha": "4ce3c2186916bb2924cced3e326cc3e5c4a93d02",
-      "size": 1056334,
+      "sha": "2448fc1b186ede9655895cd4520d79b495266247",
+      "size": 1056656,
       "github_url": "https://github.com/ProstoStone/prostostone.github.io/blob/main/map/index.html",
       "public_url": null
     },
@@ -7406,8 +7415,8 @@
       "repository": "ProstoStone/prostostone.github.io",
       "branch": "main",
       "path": "map/llms-en.txt",
-      "sha": "b7e9c72b4048e5103cc3e7321ee69525c4ea3a07",
-      "size": 198925,
+      "sha": "36bed480453c56b408ceb74e29e20f7c2a006e31",
+      "size": 199408,
       "github_url": "https://github.com/ProstoStone/prostostone.github.io/blob/main/map/llms-en.txt",
       "public_url": null
     },
@@ -7415,8 +7424,8 @@
       "repository": "ProstoStone/prostostone.github.io",
       "branch": "main",
       "path": "map/llms.txt",
-      "sha": "093843da2cc443318cb454cbdf5beb6c0905d62f",
-      "size": 298645,
+      "sha": "c9a6ccb9a796be51c545873d6f9706e5bc5b1497",
+      "size": 299128,
       "github_url": "https://github.com/ProstoStone/prostostone.github.io/blob/main/map/llms.txt",
       "public_url": null
     },
@@ -7442,8 +7451,8 @@
       "repository": "ProstoStone/prostostone.github.io",
       "branch": "main",
       "path": "map/map-data-en.json",
-      "sha": "0df51458cb80191df3f9abd8193f3cdc458e5974",
-      "size": 357444,
+      "sha": "2b54457a5467c8482146b756a19f9329aa9a18b1",
+      "size": 357927,
       "github_url": "https://github.com/ProstoStone/prostostone.github.io/blob/main/map/map-data-en.json",
       "public_url": null
     },
@@ -7451,8 +7460,8 @@
       "repository": "ProstoStone/prostostone.github.io",
       "branch": "main",
       "path": "map/map-data.json",
-      "sha": "b2b921162d159d91ec4b513ba8f6c5ad4d3099dd",
-      "size": 483233,
+      "sha": "69c6f50a73bf246ac14512856a4d9e224470b9f0",
+      "size": 483555,
       "github_url": "https://github.com/ProstoStone/prostostone.github.io/blob/main/map/map-data.json",
       "public_url": null
     },
@@ -7514,8 +7523,8 @@
       "repository": "ProstoStone/prostostone.github.io",
       "branch": "main",
       "path": "map/text/en/index.html",
-      "sha": "199f5a3964fb340235d6a0c2ba08d88746cf9bdd",
-      "size": 163496,
+      "sha": "34240177995d997b7e9e16bcfd8e24126a9bac9d",
+      "size": 163657,
       "github_url": "https://github.com/ProstoStone/prostostone.github.io/blob/main/map/text/en/index.html",
       "public_url": null
     },
@@ -7523,8 +7532,8 @@
       "repository": "ProstoStone/prostostone.github.io",
       "branch": "main",
       "path": "map/text/en/topics/consciousness-and-other-minds/index.html",
-      "sha": "19079d1784aa2e3df93d4e223ee22d34cf34f4c9",
-      "size": 17234,
+      "sha": "6266bfb8700437a326e0174ed7030e6057b65ef0",
+      "size": 17248,
       "github_url": "https://github.com/ProstoStone/prostostone.github.io/blob/main/map/text/en/topics/consciousness-and-other-minds/index.html",
       "public_url": null
     },
@@ -7532,8 +7541,8 @@
       "repository": "ProstoStone/prostostone.github.io",
       "branch": "main",
       "path": "map/text/en/topics/five-theses/index.html",
-      "sha": "f46fa890a153b73e7461cb90708cc07c5b908e27",
-      "size": 8992,
+      "sha": "d12f015bcfef80c51c22fedca94303df38b11c79",
+      "size": 9055,
       "github_url": "https://github.com/ProstoStone/prostostone.github.io/blob/main/map/text/en/topics/five-theses/index.html",
       "public_url": null
     },
@@ -7541,8 +7550,8 @@
       "repository": "ProstoStone/prostostone.github.io",
       "branch": "main",
       "path": "map/text/en/topics/truth-and-knowledge/index.html",
-      "sha": "7aa7475bfa02d5ad1b379db703774511b73bb95a",
-      "size": 22044,
+      "sha": "7aac93ad670824a5a83592447ba1625155fa2b6b",
+      "size": 22058,
       "github_url": "https://github.com/ProstoStone/prostostone.github.io/blob/main/map/text/en/topics/truth-and-knowledge/index.html",
       "public_url": null
     },
@@ -7550,8 +7559,8 @@
       "repository": "ProstoStone/prostostone.github.io",
       "branch": "main",
       "path": "map/text/index.html",
-      "sha": "e0063c949d42861dbc6c610da74185d26f7e95d0",
-      "size": 224990,
+      "sha": "ecb13631353aabf6739a549bdd6944dd496e17a7",
+      "size": 225151,
       "github_url": "https://github.com/ProstoStone/prostostone.github.io/blob/main/map/text/index.html",
       "public_url": null
     },
@@ -7568,8 +7577,8 @@
       "repository": "ProstoStone/prostostone.github.io",
       "branch": "main",
       "path": "map/text/topics/consciousness-and-other-minds/index.html",
-      "sha": "b9c74573bb684b93ea8703406cbc8b33e24616f3",
-      "size": 20870,
+      "sha": "6baeb43f780e6711dbb2068a8660a07bbcf37dd2",
+      "size": 20884,
       "github_url": "https://github.com/ProstoStone/prostostone.github.io/blob/main/map/text/topics/consciousness-and-other-minds/index.html",
       "public_url": null
     },
@@ -7577,8 +7586,8 @@
       "repository": "ProstoStone/prostostone.github.io",
       "branch": "main",
       "path": "map/text/topics/five-theses/index.html",
-      "sha": "c7db60cbce7317bd35334e67c69dce941c9d633e",
-      "size": 10665,
+      "sha": "80ebf8b5c85034dd47316af1a23ca7b2af9d3a65",
+      "size": 10728,
       "github_url": "https://github.com/ProstoStone/prostostone.github.io/blob/main/map/text/topics/five-theses/index.html",
       "public_url": null
     },
@@ -7586,8 +7595,8 @@
       "repository": "ProstoStone/prostostone.github.io",
       "branch": "main",
       "path": "map/text/topics/truth-and-knowledge/index.html",
-      "sha": "cf995cf004f06e24379a59d2b5268c46e5e5a96a",
-      "size": 28122,
+      "sha": "b8c3c55f3d1fb495f179344d101f615d580a84a2",
+      "size": 28136,
       "github_url": "https://github.com/ProstoStone/prostostone.github.io/blob/main/map/text/topics/truth-and-knowledge/index.html",
       "public_url": null
     },
