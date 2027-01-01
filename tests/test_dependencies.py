@@ -348,6 +348,28 @@ class StructuredJsonTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             links('/projects/catalog.json', json.dumps(data))
 
+    def test_project_catalogue_optional_project_sitemap(self):
+        data = project_fixture()
+        original = links('/projects/catalog.json', json.dumps(data))
+        data['sitemap'] = ROOT + '/ignore-root-sitemap.xml'
+        data['works'][0]['sitemap'] = ROOT + '/ignore-work-sitemap.xml'
+        data['projects'][0]['data']['sitemap'] = ROOT + '/ignore-nested-sitemap.xml'
+        self.assertEqual(links('/projects/catalog.json', json.dumps(data)), original)
+        data['projects'][0]['sitemap'] = ROOT + '/objections/sitemap.xml'
+        self.assertEqual(links('/projects/catalog.json', json.dumps(data)),
+                         sorted(original + ['/objections/sitemap.xml']))
+        data['projects'][0]['sitemap'] = 'https://external.example/sitemap.xml'
+        self.assertEqual(links('/projects/catalog.json', json.dumps(data)), original)
+
+    def test_project_catalogue_rejects_invalid_project_sitemap(self):
+        for invalid in (None, '', '/relative-sitemap.xml', 42,
+                        {'url': ROOT + '/sitemap.xml'}, ROOT + '/bad sitemap.xml'):
+            with self.subTest(invalid=invalid):
+                data = project_fixture()
+                data['projects'][0]['sitemap'] = invalid
+                with self.assertRaises(ValueError):
+                    links('/projects/catalog.json', json.dumps(data))
+
     def test_project_catalogue_reads_explicit_objection_readings(self):
         data = project_fixture()
         original = links('/projects/catalog.json', json.dumps(data))
