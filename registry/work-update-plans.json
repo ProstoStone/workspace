@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "inventory_scanned_at": "2026-12-31T21:56:35.966729+00:00",
+  "inventory_scanned_at": "2027-01-01T01:21:08.560550+00:00",
   "note": "Primary HTML renditions derive from library corpus.json; generated reading TXT/PDF addresses from Yavlenie catalogues; review-only projects from projects/catalog.json. Found confirms a repository path, generated_sources_found confirms listed build inputs, and reachable confirms HTTP access with the expected media type. None establishes version or content parity. Preserve historical references; review projects, do not replace them.",
   "works": [
     {
@@ -332,8 +332,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "build.py",
-                "sha": "5e0a025ac0e22185be94f7f9fec5b4fe4f71a491",
-                "size": 32760,
+                "sha": "92735b54f36f33e011690035554e2fcb7a5dd7e2",
+                "size": 33710,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/build.py",
                 "public_url": null
               }
@@ -473,8 +473,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "build.py",
-                "sha": "5e0a025ac0e22185be94f7f9fec5b4fe4f71a491",
-                "size": 32760,
+                "sha": "92735b54f36f33e011690035554e2fcb7a5dd7e2",
+                "size": 33710,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/build.py",
                 "public_url": null
               }
@@ -614,8 +614,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "build.py",
-                "sha": "5e0a025ac0e22185be94f7f9fec5b4fe4f71a491",
-                "size": 32760,
+                "sha": "92735b54f36f33e011690035554e2fcb7a5dd7e2",
+                "size": 33710,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/build.py",
                 "public_url": null
               }
@@ -755,8 +755,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "build.py",
-                "sha": "5e0a025ac0e22185be94f7f9fec5b4fe4f71a491",
-                "size": 32760,
+                "sha": "92735b54f36f33e011690035554e2fcb7a5dd7e2",
+                "size": 33710,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/build.py",
                 "public_url": null
               }
@@ -896,8 +896,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "build.py",
-                "sha": "5e0a025ac0e22185be94f7f9fec5b4fe4f71a491",
-                "size": 32760,
+                "sha": "92735b54f36f33e011690035554e2fcb7a5dd7e2",
+                "size": 33710,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/build.py",
                 "public_url": null
               }
@@ -1037,8 +1037,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "build.py",
-                "sha": "5e0a025ac0e22185be94f7f9fec5b4fe4f71a491",
-                "size": 32760,
+                "sha": "92735b54f36f33e011690035554e2fcb7a5dd7e2",
+                "size": 33710,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/build.py",
                 "public_url": null
               }
@@ -1498,8 +1498,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "build.py",
-                "sha": "5e0a025ac0e22185be94f7f9fec5b4fe4f71a491",
-                "size": 32760,
+                "sha": "92735b54f36f33e011690035554e2fcb7a5dd7e2",
+                "size": 33710,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/build.py",
                 "public_url": null
               }
@@ -1639,8 +1639,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "build.py",
-                "sha": "5e0a025ac0e22185be94f7f9fec5b4fe4f71a491",
-                "size": 32760,
+                "sha": "92735b54f36f33e011690035554e2fcb7a5dd7e2",
+                "size": 33710,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/build.py",
                 "public_url": null
               }
@@ -1780,8 +1780,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "build.py",
-                "sha": "5e0a025ac0e22185be94f7f9fec5b4fe4f71a491",
-                "size": 32760,
+                "sha": "92735b54f36f33e011690035554e2fcb7a5dd7e2",
+                "size": 33710,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/build.py",
                 "public_url": null
               }
@@ -1921,8 +1921,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "build.py",
-                "sha": "5e0a025ac0e22185be94f7f9fec5b4fe4f71a491",
-                "size": 32760,
+                "sha": "92735b54f36f33e011690035554e2fcb7a5dd7e2",
+                "size": 33710,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/build.py",
                 "public_url": null
               }
@@ -2062,8 +2062,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "build.py",
-                "sha": "5e0a025ac0e22185be94f7f9fec5b4fe4f71a491",
-                "size": 32760,
+                "sha": "92735b54f36f33e011690035554e2fcb7a5dd7e2",
+                "size": 33710,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/build.py",
                 "public_url": null
               }
@@ -2203,8 +2203,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "build.py",
-                "sha": "5e0a025ac0e22185be94f7f9fec5b4fe4f71a491",
-                "size": 32760,
+                "sha": "92735b54f36f33e011690035554e2fcb7a5dd7e2",
+                "size": 33710,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/build.py",
                 "public_url": null
               }
@@ -2664,8 +2664,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "build.py",
-                "sha": "5e0a025ac0e22185be94f7f9fec5b4fe4f71a491",
-                "size": 32760,
+                "sha": "92735b54f36f33e011690035554e2fcb7a5dd7e2",
+                "size": 33710,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/build.py",
                 "public_url": null
               }
@@ -2805,8 +2805,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "build.py",
-                "sha": "5e0a025ac0e22185be94f7f9fec5b4fe4f71a491",
-                "size": 32760,
+                "sha": "92735b54f36f33e011690035554e2fcb7a5dd7e2",
+                "size": 33710,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/build.py",
                 "public_url": null
               }
@@ -2946,8 +2946,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "build.py",
-                "sha": "5e0a025ac0e22185be94f7f9fec5b4fe4f71a491",
-                "size": 32760,
+                "sha": "92735b54f36f33e011690035554e2fcb7a5dd7e2",
+                "size": 33710,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/build.py",
                 "public_url": null
               }
@@ -3087,8 +3087,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "build.py",
-                "sha": "5e0a025ac0e22185be94f7f9fec5b4fe4f71a491",
-                "size": 32760,
+                "sha": "92735b54f36f33e011690035554e2fcb7a5dd7e2",
+                "size": 33710,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/build.py",
                 "public_url": null
               }
@@ -3228,8 +3228,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "build.py",
-                "sha": "5e0a025ac0e22185be94f7f9fec5b4fe4f71a491",
-                "size": 32760,
+                "sha": "92735b54f36f33e011690035554e2fcb7a5dd7e2",
+                "size": 33710,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/build.py",
                 "public_url": null
               }
@@ -3369,8 +3369,8 @@
                 "repository": "ProstoStone/yavlenie",
                 "branch": "main",
                 "path": "build.py",
-                "sha": "5e0a025ac0e22185be94f7f9fec5b4fe4f71a491",
-                "size": 32760,
+                "sha": "92735b54f36f33e011690035554e2fcb7a5dd7e2",
+                "size": 33710,
                 "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/build.py",
                 "public_url": null
               }
