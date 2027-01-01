@@ -12,6 +12,8 @@
 
 ## Идентификация
 
+Официальный профиль автора: https://prostostone.github.io/author/
+
 ORCID: https://orcid.org/0009-0003-2894-7386
 
 PhilPeople: https://philpeople.org/profiles/roman-dudnikov/publications

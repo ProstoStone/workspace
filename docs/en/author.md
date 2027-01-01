@@ -12,6 +12,8 @@ Research concerns the phenomenon, sensory experiencing, conceptual structuring o
 
 ## Identification
 
+Official author profile: https://prostostone.github.io/en/author/
+
 ORCID: https://orcid.org/0009-0003-2894-7386
 
 PhilPeople: https://philpeople.org/profiles/roman-dudnikov/publications

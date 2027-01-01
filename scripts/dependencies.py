@@ -130,8 +130,8 @@ MAP_CATALOGUE_TARGETS = {
     '/mapobjections/catalog.js': '/objections/',
     '/mapobjections/en/catalog.js': '/objections/en/',
 }
-# Invalidate the previous generic-JS cache for these two files only.
-MAP_CATALOGUE_PARSER_VERSION = 1
+# Invalidate catalogue cache records produced before canonical article links.
+MAP_CATALOGUE_PARSER_VERSION = 2
 MAP_READINGS_FILES = {'/mapobjections/readings.js', '/mapobjections/en/readings.js'}
 MAP_READINGS_PARSER_VERSION = 1
 
@@ -436,6 +436,11 @@ def map_catalogue_refs(path, text):
         if item.get('article') != expected:
             raise ValueError('Unexpected map catalogue article URL')
         yield item['article']
+        canonical = ('https://prostostone.github.io' + MAP_CATALOGUE_TARGETS[path]
+                     + 'cr-' + f'{ident:03d}' + '.html')
+        if item.get('canonicalArticle') != canonical:
+            raise ValueError('Unexpected map catalogue canonical article URL')
+        yield item['canonicalArticle']
 
 
 class ReadingLinks(HTMLParser):

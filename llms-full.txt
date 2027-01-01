@@ -207,6 +207,8 @@ Source / Источник: docs/ru/author.md
 
 ## Идентификация
 
+Официальный профиль автора: https://prostostone.github.io/author/
+
 ORCID: https://orcid.org/0009-0003-2894-7386
 
 PhilPeople: https://philpeople.org/profiles/roman-dudnikov/publications
@@ -250,21 +252,21 @@ Source / Источник: docs/ru/sources.md
 ## Монофеноменализм
 Исходная философская позиция.
 TXT: https://prostostone.github.io/Monophenomenalism/monophenomenalism_ru.txt
-HTML: https://prostostone.github.io/Monophenomenalism/monophenomenalism-1.html
+HTML: https://prostostone.github.io/Monophenomenalism/monophenomenalism.html
 PDF: https://prostostone.github.io/Monophenomenalism/monophenomenalism.pdf
 Читательская копия: https://prostostone.github.io/yavlenie/works/monophenomenalism/
 
 ## Модель явления
 Пять тезисов и примеры исследования.
 TXT: https://prostostone.github.io/Monophenomenalism/model_ru.txt
-HTML: https://prostostone.github.io/Monophenomenalism/model-1.html
+HTML: https://prostostone.github.io/Monophenomenalism/model.html
 PDF: https://prostostone.github.io/Monophenomenalism/model.pdf
 Читательская копия: https://prostostone.github.io/yavlenie/works/model/
 
 ## Рабочая карта
 Авторское руководство по изучению и исследованию двух работ.
 TXT: https://prostostone.github.io/Monophenomenalism/working_map_ru.txt
-HTML: https://prostostone.github.io/Monophenomenalism/working_map-1.html
+HTML: https://prostostone.github.io/Monophenomenalism/working_map.html
 PDF: https://prostostone.github.io/Monophenomenalism/working_map.pdf
 Читательская копия: https://prostostone.github.io/yavlenie/works/working-map/
 
@@ -471,6 +473,8 @@ Research concerns the phenomenon, sensory experiencing, conceptual structuring o
 
 ## Identification
 
+Official author profile: https://prostostone.github.io/en/author/
+
 ORCID: https://orcid.org/0009-0003-2894-7386
 
 PhilPeople: https://philpeople.org/profiles/roman-dudnikov/publications
@@ -514,21 +518,21 @@ Checked against source TXT files and the root catalog. All six TXT files were re
 ## Monophenomenalism
 The starting philosophical position.
 TXT: https://prostostone.github.io/Monophenomenalism/monophenomenalism_en.txt
-HTML: https://prostostone.github.io/Monophenomenalism/monophenomenalism_en-1.html
+HTML: https://prostostone.github.io/Monophenomenalism/monophenomenalism_en.html
 PDF: https://prostostone.github.io/Monophenomenalism/Monophenomenalism.%20English%20Translation.%20Draft%20v1.pdf
 Reading edition: https://prostostone.github.io/yavlenie/en/works/monophenomenalism/
 
 ## Model of the Phenomenon
 Five theses and examples of inquiry.
 TXT: https://prostostone.github.io/Monophenomenalism/model_en.txt
-HTML: https://prostostone.github.io/Monophenomenalism/model_en-1.html
+HTML: https://prostostone.github.io/Monophenomenalism/model_en.html
 PDF: https://prostostone.github.io/Monophenomenalism/Model%20of%20the%20Phenomenon.%20English%20Translation.%20Draft%20v2.pdf
 Reading edition: https://prostostone.github.io/yavlenie/en/works/model/
 
 ## Working Map
 The author's reading and research guide to the two works.
 TXT: https://prostostone.github.io/Monophenomenalism/working_map_en.txt
-HTML: https://prostostone.github.io/Monophenomenalism/working_map_en-1.html
+HTML: https://prostostone.github.io/Monophenomenalism/working_map_en.html
 PDF: https://prostostone.github.io/Monophenomenalism/working_map_en.pdf
 Reading edition: https://prostostone.github.io/yavlenie/en/works/working-map/
 

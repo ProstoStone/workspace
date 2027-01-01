@@ -5,21 +5,21 @@
 ## Монофеноменализм
 Исходная философская позиция.
 TXT: https://prostostone.github.io/Monophenomenalism/monophenomenalism_ru.txt
-HTML: https://prostostone.github.io/Monophenomenalism/monophenomenalism-1.html
+HTML: https://prostostone.github.io/Monophenomenalism/monophenomenalism.html
 PDF: https://prostostone.github.io/Monophenomenalism/monophenomenalism.pdf
 Читательская копия: https://prostostone.github.io/yavlenie/works/monophenomenalism/
 
 ## Модель явления
 Пять тезисов и примеры исследования.
 TXT: https://prostostone.github.io/Monophenomenalism/model_ru.txt
-HTML: https://prostostone.github.io/Monophenomenalism/model-1.html
+HTML: https://prostostone.github.io/Monophenomenalism/model.html
 PDF: https://prostostone.github.io/Monophenomenalism/model.pdf
 Читательская копия: https://prostostone.github.io/yavlenie/works/model/
 
 ## Рабочая карта
 Авторское руководство по изучению и исследованию двух работ.
 TXT: https://prostostone.github.io/Monophenomenalism/working_map_ru.txt
-HTML: https://prostostone.github.io/Monophenomenalism/working_map-1.html
+HTML: https://prostostone.github.io/Monophenomenalism/working_map.html
 PDF: https://prostostone.github.io/Monophenomenalism/working_map.pdf
 Читательская копия: https://prostostone.github.io/yavlenie/works/working-map/
 

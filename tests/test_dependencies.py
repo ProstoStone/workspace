@@ -167,15 +167,18 @@ class MapCatalogueTests(unittest.TestCase):
                 ]
                 items = [
                     {'id': ident, 'article': root + target + '#list/cr-' + f'{ident:03d}',
+                     'canonicalArticle': root + target + f'cr-{ident:03d}.html',
                      'a': root + '/ignore-prose.html'} for ident in (1, 2)
                 ]
                 self.assertEqual(links(path, map_catalogue(sources, items)),
-                                 sorted([library, '/Justresearch' + suffix + '/index.html', target + 'index.html']))
+                                 sorted([library, '/Justresearch' + suffix + '/index.html', target + 'index.html',
+                                         target + 'cr-001.html', target + 'cr-002.html']))
 
     def test_unexpected_schema_and_wrong_article_fail_closed(self):
         path = '/mapobjections/catalog.js'
         sources = [['Title', 'https://prostostone.github.io/work.html', '']]
-        item = {'id': 1, 'article': 'https://prostostone.github.io/objections/#list/cr-001'}
+        item = {'id': 1, 'article': 'https://prostostone.github.io/objections/#list/cr-001',
+                'canonicalArticle': 'https://prostostone.github.io/objections/cr-001.html'}
         inputs = [
             'const mapCatalogue = {};',
             map_catalogue([], [item]),
@@ -186,7 +189,11 @@ class MapCatalogueTests(unittest.TestCase):
             map_catalogue(sources, [{'id': True, 'article': item['article']}]),
             map_catalogue(sources, [{'id': 2, 'article': item['article']}]),
             map_catalogue(sources, [{'id': 1}]),
-            map_catalogue(sources, [{'id': 1, 'article': item['article'].replace('/objections/', '/objections/en/')}]),
+            map_catalogue(sources, [{**item, 'article': item['article'].replace('/objections/', '/objections/en/')}]),
+            map_catalogue(sources, [{'id': 1, 'article': item['article']}]),
+            map_catalogue(sources, [{**item, 'canonicalArticle': item['canonicalArticle'].replace('/objections/', '/objections/en/')}]),
+            map_catalogue(sources, [{**item, 'canonicalArticle': item['canonicalArticle'].replace('001', '002')}]),
+            map_catalogue(sources, [{**item, 'canonicalArticle': item['article']}]),
             map_catalogue(sources, [item]) + 'runCode();',
         ]
         for malformed in inputs:
@@ -653,16 +660,18 @@ class SnapshotTests(unittest.TestCase):
         path = '/mapobjections/catalog.js'
         raw = map_catalogue(
             [['Title', 'https://prostostone.github.io/work.html', '']],
-            [{'id': 1, 'article': 'https://prostostone.github.io/objections/#list/cr-001'}]
+            [{'id': 1, 'article': 'https://prostostone.github.io/objections/#list/cr-001',
+              'canonicalArticle': 'https://prostostone.github.io/objections/cr-001.html'}]
         ).encode()
         sha = hashlib.sha1(b'blob %d\0' % len(raw) + raw).hexdigest()
         file = {'repository': 'ProstoStone/prostostone.github.io', 'branch': 'main',
                 'path': 'mapobjections/catalog.js', 'sha': sha}
-        self.out.write_text(json.dumps({path: {'sha': sha, 'refs': []}}))
+        self.out.write_text(json.dumps({path: {'sha': sha, 'refs': ['/objections/index.html', '/work.html'],
+                                                'parser_version': MAP_CATALOGUE_PARSER_VERSION - 1}}))
         with patch('scripts.dependencies.urlopen', return_value=io.BytesIO(raw)) as read:
             scan([file])
             read.assert_called_once()
-        expected = {'sha': sha, 'refs': ['/objections/index.html', '/work.html'],
+        expected = {'sha': sha, 'refs': ['/objections/cr-001.html', '/objections/index.html', '/work.html'],
                     'parser_version': MAP_CATALOGUE_PARSER_VERSION}
         self.assertEqual(json.loads(self.out.read_text())[path], expected)
         with patch('scripts.dependencies.urlopen', side_effect=AssertionError('cache should be used')):
