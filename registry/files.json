@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "scanned_at": "2027-01-01T01:57:53.800245+00:00",
+  "scanned_at": "2027-01-01T02:31:10.282195+00:00",
   "projects": [
     {
       "repository": "ProstoStone/Justresearch",
@@ -7010,8 +7010,8 @@
       "repository": "ProstoStone/objections",
       "branch": "main",
       "path": "en/index.html",
-      "sha": "5071ebc6af459ff7f936594a0ce1ee42d9b9c994",
-      "size": 56201,
+      "sha": "775658872741b7c06b9503b2e321ad6894b953bb",
+      "size": 56205,
       "github_url": "https://github.com/ProstoStone/objections/blob/main/en/index.html",
       "public_url": null
     },
@@ -7037,8 +7037,8 @@
       "repository": "ProstoStone/objections",
       "branch": "main",
       "path": "index.html",
-      "sha": "55369f25fa92422539b4d7aca5d015a9108f40ab",
-      "size": 65338,
+      "sha": "63d37f031bc563df4d2b3e393d0ad1cfc8c812d9",
+      "size": 65342,
       "github_url": "https://github.com/ProstoStone/objections/blob/main/index.html",
       "public_url": null
     },
@@ -7091,8 +7091,8 @@
       "repository": "ProstoStone/objections",
       "branch": "main",
       "path": "rear-cover.css",
-      "sha": "c0482122cb319ef2d3bc95dab8757626dc8df6e1",
-      "size": 425,
+      "sha": "2587a41ea006dad9b0fcd2d1b269c556f6729773",
+      "size": 440,
       "github_url": "https://github.com/ProstoStone/objections/blob/main/rear-cover.css",
       "public_url": null
     },
@@ -7109,8 +7109,8 @@
       "repository": "ProstoStone/objections",
       "branch": "main",
       "path": "scripts/build_catalogue.py",
-      "sha": "05041ff40a877c5835fe37f64ee902a2534f56d3",
-      "size": 14123,
+      "sha": "7777c0350f7f9d1619e577ea2977065505d50df6",
+      "size": 14877,
       "github_url": "https://github.com/ProstoStone/objections/blob/main/scripts/build_catalogue.py",
       "public_url": null
     },
@@ -7118,8 +7118,8 @@
       "repository": "ProstoStone/objections",
       "branch": "main",
       "path": "scripts/test_build_catalogue.py",
-      "sha": "125864b73bd7b9bd0ed4c4a9471c3d692af47068",
-      "size": 9055,
+      "sha": "fd8f26f58c805570a3975f75ff1c62256d242e89",
+      "size": 10492,
       "github_url": "https://github.com/ProstoStone/objections/blob/main/scripts/test_build_catalogue.py",
       "public_url": null
     },
@@ -9962,8 +9962,8 @@
       "repository": "ProstoStone/workspace",
       "branch": "main",
       "path": "docs/writing.md",
-      "sha": "6835594498d31f5a1b3130751cccb275bd9004d9",
-      "size": 9876,
+      "sha": "801a29ec4ab7c07ea010632d2491fe4c2d3b0d42",
+      "size": 10709,
       "github_url": "https://github.com/ProstoStone/workspace/blob/main/docs/writing.md",
       "public_url": null
     },
