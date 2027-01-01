@@ -1044,7 +1044,7 @@
         },
         "en": {
           "path": "en/cr-002.html",
-          "sha": "673a77816ee1283a6fd6a32ab60dff310c77d733",
+          "sha": "76861e0a48e9ebccb343df139bcd564a3dd19d70",
           "github_url": "https://github.com/ProstoStone/objections/blob/main/en/cr-002.html",
           "public_url": "https://prostostone.github.io/objections/en/cr-002.html",
           "publication_kind": "generated",
@@ -2474,7 +2474,7 @@
         },
         "en": {
           "path": "en/cr-057.html",
-          "sha": "5c51d851044a2b394932f66620bbf46988d1d6d8",
+          "sha": "58a04144ea8b9dfe689e4d217221f314dca88a1a",
           "github_url": "https://github.com/ProstoStone/objections/blob/main/en/cr-057.html",
           "public_url": "https://prostostone.github.io/objections/en/cr-057.html",
           "publication_kind": "generated",
@@ -4294,7 +4294,7 @@
         },
         "en": {
           "path": "en/cr-127.html",
-          "sha": "a79ff52e7c5623aee806a8c243cdf3cce53470e3",
+          "sha": "aaf4af1ff9ef111f2f887a5d883680c244812aa5",
           "github_url": "https://github.com/ProstoStone/objections/blob/main/en/cr-127.html",
           "public_url": "https://prostostone.github.io/objections/en/cr-127.html",
           "publication_kind": "generated",
@@ -6313,7 +6313,7 @@
       "editions": {
         "ru": {
           "path": "01.html",
-          "sha": "d268043aae05471e7f909393347ac50726ae1fe3",
+          "sha": "17d458599f13e847b10e9c81ca020e0a1c63d38a",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/01.html",
           "public_url": "https://prostostone.github.io/second-reading/01.html"
         },
@@ -6333,7 +6333,7 @@
       "editions": {
         "ru": {
           "path": "02.html",
-          "sha": "a46aac612140a5c9f612d721788be79414cf2297",
+          "sha": "e1ea723fa6a1b825c09150329de8e96de4c1f984",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/02.html",
           "public_url": "https://prostostone.github.io/second-reading/02.html"
         },
@@ -6353,7 +6353,7 @@
       "editions": {
         "ru": {
           "path": "03.html",
-          "sha": "2b4998a0b85ddf3d221fd970f1022d22b77f68fb",
+          "sha": "0c796ee9464bad532d539e45ba2f9471145aa5be",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/03.html",
           "public_url": "https://prostostone.github.io/second-reading/03.html"
         },
@@ -6373,7 +6373,7 @@
       "editions": {
         "ru": {
           "path": "04.html",
-          "sha": "6203ff09395923a48adb181e5292ffe7e57039ba",
+          "sha": "5809e87fe2db19efce7d8eddf834e8c761bcd428",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/04.html",
           "public_url": "https://prostostone.github.io/second-reading/04.html"
         },
@@ -6393,7 +6393,7 @@
       "editions": {
         "ru": {
           "path": "05.html",
-          "sha": "c18815e09b7aa31224842cc7c72dd698e1bb228c",
+          "sha": "f93e6f2adf5585ddcb8aa9eab28490ebdf28406e",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/05.html",
           "public_url": "https://prostostone.github.io/second-reading/05.html"
         },
@@ -6413,7 +6413,7 @@
       "editions": {
         "ru": {
           "path": "06.html",
-          "sha": "af5acc796ee4d3c7c592c49837253d5d7c18b48d",
+          "sha": "9ac7f44555b08995fe73451e72bf242c4c022ebc",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/06.html",
           "public_url": "https://prostostone.github.io/second-reading/06.html"
         },
@@ -6433,7 +6433,7 @@
       "editions": {
         "ru": {
           "path": "07.html",
-          "sha": "8781a41c38eec1772cba5642612a0a424a73f712",
+          "sha": "f40c13706de04d178223cf937223e871a2f11adb",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/07.html",
           "public_url": "https://prostostone.github.io/second-reading/07.html"
         },
@@ -6453,7 +6453,7 @@
       "editions": {
         "ru": {
           "path": "08.html",
-          "sha": "5f4e40f9a8f56cada73e43724354dea0c131967f",
+          "sha": "37270db37d32af249909232faa2b1e2dce97abe0",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/08.html",
           "public_url": "https://prostostone.github.io/second-reading/08.html"
         },
@@ -6473,7 +6473,7 @@
       "editions": {
         "ru": {
           "path": "09.html",
-          "sha": "fd339e4e955448106bf4c37b69ddfaa1538c6ea2",
+          "sha": "6ecd4469c4f7017aaa3f9706c1a36cb25925ae92",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/09.html",
           "public_url": "https://prostostone.github.io/second-reading/09.html"
         },
@@ -6493,7 +6493,7 @@
       "editions": {
         "ru": {
           "path": "10.html",
-          "sha": "b0bed5662d218b182a17b0dde209fdda0efed682",
+          "sha": "c2536f735d2276fcabb74b4f51bb4b9e88ae6d05",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/10.html",
           "public_url": "https://prostostone.github.io/second-reading/10.html"
         },
@@ -6513,7 +6513,7 @@
       "editions": {
         "ru": {
           "path": "11.html",
-          "sha": "673156cee7167494d7c09e93d3bc8261e29f5e9f",
+          "sha": "093b3e463afc4c87c2bc4e3da5e12df3e80a2000",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/11.html",
           "public_url": "https://prostostone.github.io/second-reading/11.html"
         },
@@ -6533,7 +6533,7 @@
       "editions": {
         "ru": {
           "path": "12.html",
-          "sha": "759740f981c0fd5d62fd3b6c878ec73efbd8ae72",
+          "sha": "e516f629b5342a49ed460eb575b84fef880bb042",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/12.html",
           "public_url": "https://prostostone.github.io/second-reading/12.html"
         },
@@ -6553,7 +6553,7 @@
       "editions": {
         "ru": {
           "path": "13.html",
-          "sha": "6db283b6bb9ba1ad85338748fdae8268c43e87e7",
+          "sha": "19ae8620bc3ac08313124dfb4ad099a8badc3bbe",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/13.html",
           "public_url": "https://prostostone.github.io/second-reading/13.html"
         },
@@ -6573,7 +6573,7 @@
       "editions": {
         "ru": {
           "path": "14.html",
-          "sha": "e2e0ea1dddb0cdfdd1588564bcbe9c3b972e3ef8",
+          "sha": "091030cad82a197916b4bde7e7aa03fd5612de8a",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/14.html",
           "public_url": "https://prostostone.github.io/second-reading/14.html"
         },
@@ -6593,7 +6593,7 @@
       "editions": {
         "ru": {
           "path": "15.html",
-          "sha": "71307499b6afd3b0d2ace3b51e92b96178dade01",
+          "sha": "0d8c8da72236a0685c1983bbb429d24c7f6d7e16",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/15.html",
           "public_url": "https://prostostone.github.io/second-reading/15.html"
         },
@@ -6613,7 +6613,7 @@
       "editions": {
         "ru": {
           "path": "16.html",
-          "sha": "6ba3643afde7893f27e988f852aca32dc6f47d12",
+          "sha": "c43a952cc75b71b3a2fd2dec995ef4c6b881e449",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/16.html",
           "public_url": "https://prostostone.github.io/second-reading/16.html"
         },
@@ -6633,7 +6633,7 @@
       "editions": {
         "ru": {
           "path": "17.html",
-          "sha": "e8a141cec8487c35babd0aab03719e781cf943c2",
+          "sha": "f39daa4646b21feee5f5c95dcbff5f7783caace7",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/17.html",
           "public_url": "https://prostostone.github.io/second-reading/17.html"
         },
@@ -6653,7 +6653,7 @@
       "editions": {
         "ru": {
           "path": "18.html",
-          "sha": "602033d9960280530ad831d3af5a784263c296cb",
+          "sha": "c323ceee13f2ca967e5dacbaf5cecc58465175f2",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/18.html",
           "public_url": "https://prostostone.github.io/second-reading/18.html"
         },
@@ -6673,7 +6673,7 @@
       "editions": {
         "ru": {
           "path": "19.html",
-          "sha": "a3c61e158aa39ec9129932e60c008d044bf2eb0f",
+          "sha": "d24abf477f544fe3b4d6479238008d1196e8974e",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/19.html",
           "public_url": "https://prostostone.github.io/second-reading/19.html"
         },
@@ -6693,7 +6693,7 @@
       "editions": {
         "ru": {
           "path": "20.html",
-          "sha": "1b64bb1070409e13f4ddc4b477beb130d876dd18",
+          "sha": "b6fa4e891d11c8e81b2033cd2280fdf3fdc7f34a",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/20.html",
           "public_url": "https://prostostone.github.io/second-reading/20.html"
         },
@@ -6713,7 +6713,7 @@
       "editions": {
         "ru": {
           "path": "21.html",
-          "sha": "1764923d619c207ebe774f9e2632b18765cc23a1",
+          "sha": "182f0641869317f5790f5ae7513f4efa624b7fe4",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/21.html",
           "public_url": "https://prostostone.github.io/second-reading/21.html"
         },
@@ -6733,7 +6733,7 @@
       "editions": {
         "ru": {
           "path": "22.html",
-          "sha": "21c251b3ef05c429198b7feb5171311c4af37250",
+          "sha": "29bf1b6ac3110f5ea8b4b463c008c458fba8b2f4",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/22.html",
           "public_url": "https://prostostone.github.io/second-reading/22.html"
         },
@@ -6753,7 +6753,7 @@
       "editions": {
         "ru": {
           "path": "23.html",
-          "sha": "c6d3f97737e1932a05adc0ece08e18c7a9c6f0c9",
+          "sha": "43981d5fbc109203accff99c2e6088a28785c830",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/23.html",
           "public_url": "https://prostostone.github.io/second-reading/23.html"
         },
@@ -6773,7 +6773,7 @@
       "editions": {
         "ru": {
           "path": "24.html",
-          "sha": "1b3a55fb11719b8bb2579a17609e69e88d20f1ef",
+          "sha": "3d21278cb0df1244d388fcef394a46adc14eaf84",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/24.html",
           "public_url": "https://prostostone.github.io/second-reading/24.html"
         },
@@ -6793,7 +6793,7 @@
       "editions": {
         "ru": {
           "path": "25.html",
-          "sha": "13e724ff501f19657e167edcfc75ef5cefd58aaf",
+          "sha": "3970182415ff75256e5ab299495a9312d98e38c7",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/25.html",
           "public_url": "https://prostostone.github.io/second-reading/25.html"
         },
@@ -6813,7 +6813,7 @@
       "editions": {
         "ru": {
           "path": "26.html",
-          "sha": "bd537e4fb4589f6228b73cf274cfd4bfb9581399",
+          "sha": "5a5ae62e7f6477298ff6437dc81f0da698b470c8",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/26.html",
           "public_url": "https://prostostone.github.io/second-reading/26.html"
         },
@@ -6833,7 +6833,7 @@
       "editions": {
         "ru": {
           "path": "27.html",
-          "sha": "5487a451c7bc781898766cabf62aa79f48da0f29",
+          "sha": "608bc73db8d84a54c803def612e3aad8eabdb79d",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/27.html",
           "public_url": "https://prostostone.github.io/second-reading/27.html"
         },
@@ -6853,7 +6853,7 @@
       "editions": {
         "ru": {
           "path": "28.html",
-          "sha": "494d12eba8ec78563654ce4b37443f137bf32468",
+          "sha": "7989d2bd84d03a6fd139f949fe282c7582fbd082",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/28.html",
           "public_url": "https://prostostone.github.io/second-reading/28.html"
         },
@@ -6873,7 +6873,7 @@
       "editions": {
         "ru": {
           "path": "29.html",
-          "sha": "3bf9408fac52dd0eb65ef5c2e20797771b55fa2b",
+          "sha": "fdf86b8b3ff6a5b4d85d1f41d54480932af9636a",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/29.html",
           "public_url": "https://prostostone.github.io/second-reading/29.html"
         },
@@ -6893,7 +6893,7 @@
       "editions": {
         "ru": {
           "path": "30.html",
-          "sha": "752d24db5762344a4b39bdcb524e00a364c55345",
+          "sha": "4d2032228d59fd3a3ed9a1038b9d29d38f1525b0",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/30.html",
           "public_url": "https://prostostone.github.io/second-reading/30.html"
         },
@@ -6913,13 +6913,13 @@
       "editions": {
         "ru": {
           "path": "31.html",
-          "sha": "e38f66de3200497cdf2f1853223ac350844eef27",
+          "sha": "cbab9a06e8744da783b71b9cf0629b77ae2d354c",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/31.html",
           "public_url": "https://prostostone.github.io/second-reading/31.html"
         },
         "en": {
           "path": "en/31.html",
-          "sha": "26d6591243d0c7ac9af1a8fc934afe3617f6f79e",
+          "sha": "d166b688689ccd3a0a91bdae0ea0d531f804a0b3",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/31.html",
           "public_url": "https://prostostone.github.io/second-reading/en/31.html"
         }
@@ -6933,7 +6933,7 @@
       "editions": {
         "ru": {
           "path": "32.html",
-          "sha": "361d14cabd8e39345a887c00727d11ea896377c0",
+          "sha": "a2ef0c02cf3d6066ee2109ab5a8e645e5945403e",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/32.html",
           "public_url": "https://prostostone.github.io/second-reading/32.html"
         },
@@ -6953,7 +6953,7 @@
       "editions": {
         "ru": {
           "path": "33.html",
-          "sha": "f2814d08f8212a85b941b850dc10b8f76fe7e813",
+          "sha": "433a8b9bfb9e5d3e14892db0297ed002a237e581",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/33.html",
           "public_url": "https://prostostone.github.io/second-reading/33.html"
         },
@@ -6973,7 +6973,7 @@
       "editions": {
         "ru": {
           "path": "34.html",
-          "sha": "cc64bd421dd8e5f2c48d58515b8c41120e83d12d",
+          "sha": "4b3a1544af76aa30d08aea2d783b0f4539a8e37a",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/34.html",
           "public_url": "https://prostostone.github.io/second-reading/34.html"
         },
@@ -6993,7 +6993,7 @@
       "editions": {
         "ru": {
           "path": "35.html",
-          "sha": "bb5e949acf75b0ff594d10441df30f062b571c94",
+          "sha": "fc2af98c232d186bb5201fea02f5e96a86217e83",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/35.html",
           "public_url": "https://prostostone.github.io/second-reading/35.html"
         },
@@ -7013,7 +7013,7 @@
       "editions": {
         "ru": {
           "path": "36.html",
-          "sha": "19fe26118b75e0d832c08ed46011d596698c6a3e",
+          "sha": "b7c790c512d4cae3517c615e023fd42bf5a06957",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/36.html",
           "public_url": "https://prostostone.github.io/second-reading/36.html"
         },
@@ -7033,13 +7033,13 @@
       "editions": {
         "ru": {
           "path": "37.html",
-          "sha": "92d2e5bd79b1d87959862aa00afeba0991741fa7",
+          "sha": "d5276894828307e17138800bbc777a472c2d5f47",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/37.html",
           "public_url": "https://prostostone.github.io/second-reading/37.html"
         },
         "en": {
           "path": "en/37.html",
-          "sha": "5ae96d82656b092e6403828208638701fa6c839a",
+          "sha": "7bc9ff6aa22b0a1859127280785f12ce88bcea3f",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/37.html",
           "public_url": "https://prostostone.github.io/second-reading/en/37.html"
         }
@@ -7053,7 +7053,7 @@
       "editions": {
         "ru": {
           "path": "38.html",
-          "sha": "787c28759177579b34e5bb7c9adcbc7fa5b9ea5a",
+          "sha": "5250bb5ea3746704c8965eb7b2e9691516e03779",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/38.html",
           "public_url": "https://prostostone.github.io/second-reading/38.html"
         },
@@ -7073,7 +7073,7 @@
       "editions": {
         "ru": {
           "path": "39.html",
-          "sha": "0a1bcc55ff3134cba7e6d8ac062a78afe00617e4",
+          "sha": "114216bb055ceb379d30b447812cc9bc39520ca0",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/39.html",
           "public_url": "https://prostostone.github.io/second-reading/39.html"
         },
@@ -7093,7 +7093,7 @@
       "editions": {
         "ru": {
           "path": "40.html",
-          "sha": "ee17d761e131f67bf9f531493782466a934ae7c2",
+          "sha": "74bc1fd515684cde98265a72f92be270a881ecc1",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/40.html",
           "public_url": "https://prostostone.github.io/second-reading/40.html"
         },
@@ -7113,7 +7113,7 @@
       "editions": {
         "ru": {
           "path": "41.html",
-          "sha": "aeb750e1173d1bd8866473507e2237d6e4e8ebcc",
+          "sha": "84744aa12f59b5dc18ae02fbcc10539adad04bcd",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/41.html",
           "public_url": "https://prostostone.github.io/second-reading/41.html"
         },
@@ -7133,7 +7133,7 @@
       "editions": {
         "ru": {
           "path": "42.html",
-          "sha": "382901a2a47b1ad0ef8c17aeba9f852e7c7afb60",
+          "sha": "5503c8ee91c672a475d99d60bf62c9e6f9947b7c",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/42.html",
           "public_url": "https://prostostone.github.io/second-reading/42.html"
         },
@@ -7153,7 +7153,7 @@
       "editions": {
         "ru": {
           "path": "43.html",
-          "sha": "064b5e178cec82822ad402a198b982dbc2928aa3",
+          "sha": "871b47ba2b7897e63a0cc9197f01c7ad39b31bdc",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/43.html",
           "public_url": "https://prostostone.github.io/second-reading/43.html"
         },
@@ -7173,7 +7173,7 @@
       "editions": {
         "ru": {
           "path": "44.html",
-          "sha": "ca9a6bcb6caec2173e477275fdedb23905c25061",
+          "sha": "848288391a9ebbfe0497a71155bdcc4c88080dd5",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/44.html",
           "public_url": "https://prostostone.github.io/second-reading/44.html"
         },
@@ -7193,7 +7193,7 @@
       "editions": {
         "ru": {
           "path": "45.html",
-          "sha": "1edc24122d21fe047577ea1f9bdf29b548fd3ea3",
+          "sha": "2c1fdeeeb4481caa1d19c4a3387d18af238b6cd6",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/45.html",
           "public_url": "https://prostostone.github.io/second-reading/45.html"
         },
@@ -7213,7 +7213,7 @@
       "editions": {
         "ru": {
           "path": "46.html",
-          "sha": "0a14503aa13e634b0f326e516716c70d252ad8ce",
+          "sha": "3ddecdc026b606c42760c656ab878bb317d21a03",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/46.html",
           "public_url": "https://prostostone.github.io/second-reading/46.html"
         },
@@ -7233,7 +7233,7 @@
       "editions": {
         "ru": {
           "path": "47.html",
-          "sha": "8f951dd361d6344d64dc735f440cac570a3d2c99",
+          "sha": "072a184ae00dee8251c5633cf7efec0d131cf1f6",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/47.html",
           "public_url": "https://prostostone.github.io/second-reading/47.html"
         },
@@ -7253,7 +7253,7 @@
       "editions": {
         "ru": {
           "path": "48.html",
-          "sha": "b40d33390237143b7eebfd30feb878e0e94bf171",
+          "sha": "b397732c9e0878c4af91af86777394cffbdaab24",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/48.html",
           "public_url": "https://prostostone.github.io/second-reading/48.html"
         },
@@ -7273,7 +7273,7 @@
       "editions": {
         "ru": {
           "path": "49.html",
-          "sha": "39fff97fe080d40f24d0621f74fa7de9c38686e2",
+          "sha": "3a3334830072093da40d7e9e6fc26ee9a28e4928",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/49.html",
           "public_url": "https://prostostone.github.io/second-reading/49.html"
         },
@@ -7293,13 +7293,13 @@
       "editions": {
         "ru": {
           "path": "50.html",
-          "sha": "ef35e45918dd59ec62dc79e4c86fdf66d155ccd5",
+          "sha": "183b960c2a770a5c188b441bd433203e8b7d260c",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/50.html",
           "public_url": "https://prostostone.github.io/second-reading/50.html"
         },
         "en": {
           "path": "en/50.html",
-          "sha": "81812d05b4d68a9211b667c4b739266e5d400fa4",
+          "sha": "48d22943969729adc86cfb051e51688182792489",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/50.html",
           "public_url": "https://prostostone.github.io/second-reading/en/50.html"
         }
@@ -7313,7 +7313,7 @@
       "editions": {
         "ru": {
           "path": "51.html",
-          "sha": "3ede9edc178a233a9c900563073365d815af7653",
+          "sha": "2e4edaaedba4015d92d8df012eef7ad89480f0db",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/51.html",
           "public_url": "https://prostostone.github.io/second-reading/51.html"
         },
@@ -7648,7 +7648,7 @@
         },
         "ru": {
           "path": "content/start.md",
-          "sha": "3eee90bff1fcac2f955daffa8418ac6e56995f97",
+          "sha": "47c67c2c0d203c337ca9e984768397b2b9bc0a28",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/start.md",
           "public_url": "https://prostostone.github.io/yavlenie/start/",
           "publication_kind": "generated"
@@ -7685,7 +7685,7 @@
       "editions": {
         "en": {
           "path": "content/en/ya-mir-drugie.md",
-          "sha": "0bb9dbe95006ab42d3a5707ae197fd5245f281f9",
+          "sha": "a62e35dc25b4f28ab636adebcb31f40ee65c4683",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/ya-mir-drugie.md",
           "public_url": "https://prostostone.github.io/yavlenie/en/ya-mir-drugie/",
           "publication_kind": "generated"
@@ -7778,7 +7778,7 @@
     },
     "objections:en": {
       "path": "en/corpus.html",
-      "sha": "3f96dc7cc4e69a4088343d54a40fb7772710783e",
+      "sha": "6b64fb476616f0dafed4b14641bf095f8c3512b0",
       "github_url": "https://github.com/ProstoStone/objections/blob/main/en/corpus.html",
       "public_url": "https://prostostone.github.io/objections/en/corpus.html",
       "role": "authored_corpus",
