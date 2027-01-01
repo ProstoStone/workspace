@@ -1014,12 +1014,16 @@ Source / Источник: docs/writing.md
 
 Ход рассуждения определяет структуру текста. ИИ свободен в выборе слов, длины фраз и композиции. Одинаковое число частей, примеров, вопросов и выводов не требуется.
 
+Незачем выравнивать фразы по длине и ритму. Не каждому абзацу нужен вывод.
+
 <!-- en -->
 ## General principle
 
 The tone is neutral. Ideas are expressed directly, precisely and in a logical sequence. Simple ideas are stated simply. Complex ideas receive as much explanation as they need.
 
 The argument determines the structure of the text. The AI is free to choose the wording, sentence length and organization. There is no prescribed number of sections, examples, questions or conclusions.
+
+There is no need to make sentences uniform in length or rhythm. A paragraph can end without a conclusion of its own.
 
 <!-- ru -->
 ## Авторство
@@ -1112,9 +1116,11 @@ In a finished text, dialogue between characters is appropriate when the work cal
 
 Без основания мысль не называют глубокой, важной, интересной, неожиданной или очевидной.
 
-Точный повтор бывает необходим. Шаблонные вступления, риторические противопоставления, перечисления ради ритма и пересказ готового вывода обычно излишни.
+Точное слово лучше повторить, чем заменить ради разнообразия. Шаблонные вступления, риторические противопоставления, перечни ради ритма и пересказ вывода обычно излишни.
 
 Предложение лишнее, если без него не меняются смысл, ход мысли и восприятие текста.
+
+Если после правки фраза стала только глаже, лучше оставить авторскую. Шероховатость речи допустима, пока она не мешает понять мысль. Нарочно создавать её незачем.
 
 Когда мысль изложена с достаточной точностью и ясностью, изложение можно закончить.
 
@@ -1127,9 +1133,11 @@ The conclusion is stated directly, confidently and, where possible, in the affir
 
 Calling an idea profound, important, interesting, unexpected or obvious requires grounds.
 
-Exact repetition is sometimes necessary. Formulaic openings, rhetorical contrasts, lists added for rhythm and restatements of a conclusion already reached are usually superfluous.
+Repeating a precise word is preferable to changing it for the sake of variety. Formulaic openings, rhetorical contrasts, lists added for rhythm and restatements of a conclusion already reached are usually superfluous.
 
 A sentence is unnecessary if removing it leaves the meaning, the course of the argument and the reader's impression unchanged.
+
+If an edit only makes a sentence sound smoother, it is usually better to keep the author’s wording. A little unevenness is fine as long as the meaning is clear. There is no reason to introduce it deliberately.
 
 Once the idea has been expressed with sufficient precision and clarity, the text can end.
 
