@@ -250,3 +250,12 @@ for(const lang of ['ru','en'])test('Keyboard section links request heading focus
   assert.equal(modified.prevented,undefined);
   assert.deepEqual(navCalls,[['materials',lang,true],['works',lang,false]]);
 });
+
+test('Private statistics entry is bilingual and contains only a protected link',()=>{
+  const build=runInNewContext(js.slice(js.indexOf('function statisticsLink('),js.indexOf('function localizedWebsite('))+';statisticsLink',{link:(url,title)=>({href:url,textContent:title})});
+  for(const [lang,label] of [['ru','Статистика'],['en','Statistics']]){
+    const a=build(lang);assert.equal(a.textContent,label);assert.equal(a.href,'https://ecosystem-statistics.starryadage.chatgpt.site/');assert.equal(a.target,'_self');assert.equal(a.rel,'nofollow noreferrer');assert.equal(a.id,'private-statistics');
+  }
+  assert.match(js,/append\(statisticsLink\(lang\)\)/);
+  assert.ok(!html.includes('siwc_bypass_bearer_token'));
+});
