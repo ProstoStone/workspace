@@ -23,7 +23,7 @@ data: {"ru":"https://prostostone.github.io/mapobjections/catalog.js","en":"https
 Полные статьи с возражениями, ответами и источниками, отдельно от карты и первичных работ.
 ru: https://prostostone.github.io/objections/
 en: https://prostostone.github.io/objections/en/
-Канонические HTML-статьи доступны по адресам cr-NNN.html в соответствующей языковой директории; блокнот сохраняет прежние адреса с якорями. Список статей: https://prostostone.github.io/objections/sitemap.xml
+Канонические HTML-статьи доступны по адресам cr-NNN.html в соответствующей языковой директории; каталог сохраняет прежние адреса с якорями. Список статей: https://prostostone.github.io/objections/sitemap.xml
 Связи: monophenomenalism, model, working-map, objections-map
 
 ## Явление
@@ -58,4 +58,4 @@ llms: {"ru":"https://prostostone.github.io/search/llms.txt","en":"https://prosto
 Связи: monophenomenalism, model, working-map, phenomenon, second-reading, ordinary-life
 
 ## Репозитории и общие компоненты
-Карта смыслов находится в корневом репозитории, не в отдельном map. Главный сайт публикует projects/catalog.json, portal-return.js, portal-search.css и portal-search.mjs. Официальная библиотека подключает общие скрипты портала. Search использует app.mjs и search.css, публикует questions-ru.html и questions-en.html. Mapobjections использует catalog.js, readings.js, map.js и style.css. Justresearch использует app.js и style.css. Second-reading использует journal.css; в текущем index.html есть выпуск 51. Objections хранит два исходных файла corpus.html и en/corpus.html с полными статьями; scripts/build_catalogue.py формирует блокноты и отдельные канонические статьи. Исходные файлы исключены из индексации, но сохраняются для сборки и работы блокнота. Сайт «Явление» собирается скриптом build.py из Markdown-файлов в content/ (русский) и content/en/ (английский); GitHub Pages публикует результат из dist/. Workspace читает Markdown и JSON напрямую.
+Карта смыслов находится в корневом репозитории, не в отдельном map. Главный сайт публикует projects/catalog.json, portal-return.js, portal-search.css и portal-search.mjs. Официальная библиотека подключает общие скрипты портала. Search использует app.mjs и search.css, публикует questions-ru.html и questions-en.html. Mapobjections использует catalog.js, readings.js, map.js и style.css. Justresearch использует app.js и style.css. Second-reading использует journal.css; в текущем index.html есть выпуск 51. Objections хранит два исходных файла corpus.html и en/corpus.html с полными статьями; scripts/build_catalogue.py формирует интерактивные каталоги и отдельные канонические статьи. Исходные файлы исключены из индексации, но сохраняются для сборки и работы каталога. Сайт «Явление» собирается скриптом build.py из Markdown-файлов в content/ (русский) и content/en/ (английский); GitHub Pages публикует результат из dist/. Workspace читает Markdown и JSON напрямую.

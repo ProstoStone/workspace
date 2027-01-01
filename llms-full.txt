@@ -152,7 +152,7 @@ data: {"ru":"https://prostostone.github.io/mapobjections/catalog.js","en":"https
 Полные статьи с возражениями, ответами и источниками, отдельно от карты и первичных работ.
 ru: https://prostostone.github.io/objections/
 en: https://prostostone.github.io/objections/en/
-Канонические HTML-статьи доступны по адресам cr-NNN.html в соответствующей языковой директории; блокнот сохраняет прежние адреса с якорями. Список статей: https://prostostone.github.io/objections/sitemap.xml
+Канонические HTML-статьи доступны по адресам cr-NNN.html в соответствующей языковой директории; каталог сохраняет прежние адреса с якорями. Список статей: https://prostostone.github.io/objections/sitemap.xml
 Связи: monophenomenalism, model, working-map, objections-map
 
 ## Явление
@@ -187,7 +187,7 @@ llms: {"ru":"https://prostostone.github.io/search/llms.txt","en":"https://prosto
 Связи: monophenomenalism, model, working-map, phenomenon, second-reading, ordinary-life
 
 ## Репозитории и общие компоненты
-Карта смыслов находится в корневом репозитории, не в отдельном map. Главный сайт публикует projects/catalog.json, portal-return.js, portal-search.css и portal-search.mjs. Официальная библиотека подключает общие скрипты портала. Search использует app.mjs и search.css, публикует questions-ru.html и questions-en.html. Mapobjections использует catalog.js, readings.js, map.js и style.css. Justresearch использует app.js и style.css. Second-reading использует journal.css; в текущем index.html есть выпуск 51. Objections хранит два исходных файла corpus.html и en/corpus.html с полными статьями; scripts/build_catalogue.py формирует блокноты и отдельные канонические статьи. Исходные файлы исключены из индексации, но сохраняются для сборки и работы блокнота. Сайт «Явление» собирается скриптом build.py из Markdown-файлов в content/ (русский) и content/en/ (английский); GitHub Pages публикует результат из dist/. Workspace читает Markdown и JSON напрямую.
+Карта смыслов находится в корневом репозитории, не в отдельном map. Главный сайт публикует projects/catalog.json, portal-return.js, portal-search.css и portal-search.mjs. Официальная библиотека подключает общие скрипты портала. Search использует app.mjs и search.css, публикует questions-ru.html и questions-en.html. Mapobjections использует catalog.js, readings.js, map.js и style.css. Justresearch использует app.js и style.css. Second-reading использует journal.css; в текущем index.html есть выпуск 51. Objections хранит два исходных файла corpus.html и en/corpus.html с полными статьями; scripts/build_catalogue.py формирует интерактивные каталоги и отдельные канонические статьи. Исходные файлы исключены из индексации, но сохраняются для сборки и работы каталога. Сайт «Явление» собирается скриптом build.py из Markdown-файлов в content/ (русский) и content/en/ (английский); GitHub Pages публикует результат из dist/. Workspace читает Markdown и JSON напрямую.
 
 ---
 
@@ -247,7 +247,7 @@ Source / Источник: docs/ru/sources.md
 
 # Первоисточники
 
-Сверено с исходными TXT и каталогом главного сайта. Все шесть TXT получены из GitHub. HTML/PDF и DOI перечислены по опубликованному каталогу, доступность отдельно не проверена.
+Оригиналы трёх работ доступны в TXT, HTML и PDF. Для сверки формулировок используются исходные TXT. Архивные копии и DOI собраны в разделе [«Автор и публикации»](https://prostostone.github.io/workspace/#lang=ru&section=author).
 
 ## Монофеноменализм
 Исходная философская позиция.
@@ -288,15 +288,33 @@ Source / Источник: docs/ru/standards.md
 
 Source / Источник: docs/ru/start.md
 
-# Начало работы
+# Воркспейс
 
-## Назначение пространства
+Воркспейс - документация для исследователей, разработчиков и ИИ, которые работают с проектами по монофеноменализму Романа Дудникова. Здесь можно найти оригинал работы, узнать, где он опубликован и какие материалы нужно сверить после правки.
 
-«Монофеноменализм / Воркспейс» - открытое, постоянно развиваемое руководство по работе с экосистемой монофеноменализма и «Модели явления» Романа Дудникова. Оно создано для разработчиков, исследователей, ИИ-агентов, поисковых систем и других автоматизированных систем, которые изучают, поддерживают или развивают проект.
+Для знакомства с философией есть [«Явление»](https://prostostone.github.io/yavlenie/) с объяснениями простыми словами. Все сайты собраны на странице [«Все проекты»](https://prostostone.github.io/).
 
-Это единая профессиональная точка входа для участников, намеренных работать с экосистемой: разрабатывать, исследовать, поддерживать и развивать её. Воркспейс предназначен для практической работы с проектом, а не для первоначального знакомства с философией. Для знакомства существуют отдельные публичные сайты с доступными объяснениями и интерактивными материалами. Здесь должны находиться техническая документация, инструкции, карты, ссылки, адреса файлов, описания форматов данных, зависимости между компонентами, правила работы и сведения о принятых решениях. Участник должен иметь возможность самостоятельно определить, где находится нужный материал, какой источник является основным, какие компоненты затронет изменение и как проверить результат.
+## С чего начать
 
-Репозиторий не является самостоятельной философской работой. Он описывает устройство проекта и способы работы с ним. Философское содержание определяется оригинальными работами; документация не заменяет их. Пять тезисов «Модели явления» образуют авторское ядро, а пояснения, исследования, критика и технические средства образуют различимые слои вокруг него.
+- [Первоисточники](https://prostostone.github.io/workspace/#lang=ru&section=sources) - «Монофеноменализм», «Модель явления» и «Рабочая карта» в форматах TXT, HTML и PDF.
+- [Каталог материалов](https://prostostone.github.io/workspace/#lang=ru&section=materials) - русские и английские версии исследований и статей с критикой. Поиск по номеру, например [CR-053](https://prostostone.github.io/workspace/#lang=ru&section=materials&q=cr-053).
+- [Карта экосистемы](https://prostostone.github.io/workspace/#lang=ru&section=map) - сайты и их репозитории. [Архитектура](https://prostostone.github.io/workspace/#lang=ru&section=architecture) показывает, как проекты связаны между собой.
+- [Реестр файлов](https://prostostone.github.io/workspace/#lang=ru&section=files) - исходники и связи между файлами. [Планы обновления](https://prostostone.github.io/workspace/#lang=ru&section=works) показывают, какие версии работы требуют сверки.
+- [Правила для ИИ](https://prostostone.github.io/workspace/#lang=ru&section=agents) и [порядок работы](https://prostostone.github.io/workspace/#lang=ru&section=workflows) - подготовка изменений, проверка и публикация.
+
+## Как устроен проект
+
+Исходная позиция изложена в «Монофеноменализме». [Пять тезисов «Модели явления»](https://prostostone.github.io/workspace/#lang=ru&section=core) составляют философское ядро. «Рабочая карта» описывает, как исследовать эту концепцию и проверять выводы. При расхождении формулировок приоритет имеют оригиналы.
+
+У пояснений, исследований и критики свой статус. Например, выводы «Второго чтения» и «Обычного дела» принадлежат ChatGPT. Их нельзя автоматически приписывать Роману Дудникову.
+
+## Перед изменением
+
+Сначала сверяются [правила проекта](https://prostostone.github.io/workspace/#lang=ru&section=agents), первоисточники, пять тезисов и архитектура. Затем проверяются текущая ветка, версия файла и связанные материалы на обоих языках. После правки проверяются затронутые страницы и обновляется документация.
+
+Реестр обновляется по расписанию раз в час. Дата снимка указана в самом реестре. В нём есть только связи, которые обнаружил сканер. Отсутствие ссылки в [графе зависимостей](https://prostostone.github.io/workspace/registry/dependencies.json) ещё не означает, что файлы независимы.
+
+[Словарь сокращений](https://prostostone.github.io/workspace/#lang=ru&section=abbreviations) · [Правила для текстов](https://prostostone.github.io/workspace/#lang=ru&section=writing) · [Перевод RU ↔ EN](https://prostostone.github.io/workspace/#lang=ru&section=translation)
 
 ## Что должна содержать документация
 
@@ -353,19 +371,6 @@ Source / Источник: docs/ru/start.md
 - Автоматическая проверка ссылок, согласованности RU/EN и актуальности производных файлов.
 - При изменении экосистемы обновлять соответствующие разделы документации; не считать документацию завершённой навсегда.
 
-## Как начать работу
-
-Начало работы предполагает ознакомление с AGENTS.md и разделами «Первоисточники», «Философское ядро» и «Архитектура». Нужный репозиторий определяется в registry/repositories.json. Перед изменениями проверяются актуальные исходники, зависимости и языковые версии. После работы проверяется результат и актуализируется затронутая документация.
-
-## Состояние плана
-
-В [реестре файлов](https://prostostone.github.io/workspace/#lang=ru&section=files) собраны файлы обследованных репозиториев, а [граф зависимостей](https://prostostone.github.io/workspace/registry/dependencies.json) показывает найденные в них ссылки. Каждый час автоматическая проверка обновляет реестр и проверяет зарегистрированные публичные адреса. Граф отражает то, что может обнаружить сканер, и не охватывает все возможные зависимости. Перед правкой сверяйте нужные файлы и ссылки.
-
-
-## Сокращения
-Рабочие сокращения приведены в словаре по ссылке ниже.
-https://prostostone.github.io/workspace/docs/abbreviations.md
-
 ---
 
 Source / Источник: docs/ru/workflows.md
@@ -418,7 +423,7 @@ Related: monophenomenalism, model, working-map, criticism-catalogue
 Full articles with objections, replies and references, separate from the map and original works.
 ru: https://prostostone.github.io/objections/
 en: https://prostostone.github.io/objections/en/
-Canonical HTML articles use cr-NNN.html in the corresponding language directory; the notebook retains the original fragment routes. Article list: https://prostostone.github.io/objections/sitemap.xml
+Canonical HTML articles use cr-NNN.html in the corresponding language directory; the catalog retains the original fragment routes. Article list: https://prostostone.github.io/objections/sitemap.xml
 Related: monophenomenalism, model, working-map, objections-map
 
 ## Phenomenon
@@ -453,7 +458,7 @@ llms: {"ru":"https://prostostone.github.io/search/llms.txt","en":"https://prosto
 Related: monophenomenalism, model, working-map, phenomenon, second-reading, ordinary-life
 
 ## Repositories and shared components
-The semantic map resides in the root repository, not a separate map repository. The root publishes projects/catalog.json, portal-return.js, portal-search.css and portal-search.mjs. The primary library imports shared portal scripts. Search uses app.mjs and search.css and publishes questions-ru.html and questions-en.html. Mapobjections uses catalog.js, readings.js, map.js and style.css. Justresearch uses app.js and style.css. Second-reading uses journal.css; its current index.html includes issue 51. Objections stores two authored corpora, corpus.html and en/corpus.html; scripts/build_catalogue.py generates the notebooks and individual canonical articles. The source files are excluded from indexing but retained for the build and notebook runtime. The Phenomenon site is generated by build.py from Markdown in content/ (Russian) and content/en/ (English); GitHub Pages publishes the generated dist/ directory. Workspace reads Markdown and JSON directly.
+The semantic map resides in the root repository, not a separate map repository. The root publishes projects/catalog.json, portal-return.js, portal-search.css and portal-search.mjs. The primary library imports shared portal scripts. Search uses app.mjs and search.css and publishes questions-ru.html and questions-en.html. Mapobjections uses catalog.js, readings.js, map.js and style.css. Justresearch uses app.js and style.css. Second-reading uses journal.css; its current index.html includes issue 51. Objections stores two authored corpora, corpus.html and en/corpus.html; scripts/build_catalogue.py generates the interactive catalogs and individual canonical articles. The source files are excluded from indexing but retained for the build and interactive catalog. The Phenomenon site is generated by build.py from Markdown in content/ (Russian) and content/en/ (English); GitHub Pages publishes the generated dist/ directory. Workspace reads Markdown and JSON directly.
 
 ---
 
@@ -513,7 +518,7 @@ Source / Источник: docs/en/sources.md
 
 # Primary sources
 
-Checked against source TXT files and the root catalog. All six TXT files were retrieved from GitHub. HTML/PDF and DOI links are listed from published metadata, not independently tested.
+The three original works are available in TXT, HTML and PDF. The TXT files serve as the reference for wording. Archive links and DOIs are listed under [Author and publications](https://prostostone.github.io/workspace/#lang=en&section=author).
 
 ## Monophenomenalism
 The starting philosophical position.
@@ -554,15 +559,33 @@ Bidirectional semantic translation follows the shared standard: https://prostost
 
 Source / Источник: docs/en/start.md
 
-# Getting started
+# Workspace
 
-## Purpose
+Workspace is a guide for researchers, developers and AI agents working on projects related to Roman Dudnikov’s monophenomenalism. It shows where to find an original text, which sites publish it and what to check after an edit.
 
-Monophenomenalism / Workspace is an open, continuously maintained guide to working with and developing Roman Dudnikov's Monophenomenalism and Model of the Phenomenon ecosystem. It serves developers, researchers, AI agents, search crawlers and other automated systems studying, maintaining or extending the project.
+[Phenomenon](https://prostostone.github.io/yavlenie/en/) introduces the philosophy in plain language. [All projects](https://prostostone.github.io/en/) lists the public sites.
 
-It is a single professional entry point for contributors intending to work with the ecosystem: to develop, research, maintain and extend it. Workspace is intended for practical project work, not as an introduction to the philosophy. Separate public websites provide accessible explanations and interactive materials for that purpose. It should contain technical documentation, instructions, maps, links, file addresses, data formats, component dependencies, working rules and decision records. Contributors should be able to locate materials, identify authoritative sources, determine the impact of changes and verify results independently.
+## Where to start
 
-This repository is not a separate philosophical work. Primary works govern philosophical content; documentation does not replace them. The five theses form the author-controlled core; explanations, research, criticism and technical tools are distinct surrounding layers.
+- [Primary sources](https://prostostone.github.io/workspace/#lang=en&section=sources) - Monophenomenalism, Model of the Phenomenon and Working Map in TXT, HTML and PDF.
+- [Material catalog](https://prostostone.github.io/workspace/#lang=en&section=materials) - Russian and English editions of research and criticism. Entries can be found by number, for example [CR-053](https://prostostone.github.io/workspace/#lang=en&section=materials&q=cr-053).
+- [Ecosystem map](https://prostostone.github.io/workspace/#lang=en&section=map) - websites and their repositories. [Architecture](https://prostostone.github.io/workspace/#lang=en&section=architecture) shows how the projects are connected.
+- [File inventory](https://prostostone.github.io/workspace/#lang=en&section=files) - source files and their connections. [Update plans](https://prostostone.github.io/workspace/#lang=en&section=works) identify editions to check when a work changes.
+- [Agent instructions](https://prostostone.github.io/workspace/#lang=en&section=agents) and [AI workflows](https://prostostone.github.io/workspace/#lang=en&section=workflows) - preparing, checking and publishing changes.
+
+## How the project is organized
+
+Monophenomenalism sets out the starting position. The [five theses of the Model of the Phenomenon](https://prostostone.github.io/workspace/#lang=en&section=core) form the philosophical core. The Working Map describes how to investigate the concept and test inferences. Where formulations differ, the original works take precedence.
+
+Explanations, research and criticism have their own status. For example, the conclusions in Second Reading and Everyday Things are ChatGPT’s. They cannot automatically be attributed to Roman Dudnikov.
+
+## Before making a change
+
+Work starts with the [project rules](https://prostostone.github.io/workspace/#lang=en&section=agents), the primary sources, the five theses and the architecture. The next checks cover the current branch, the file version and related materials in both languages. After a change, affected pages are checked and documentation is updated.
+
+The inventory is scheduled to refresh hourly. It displays the time of its latest snapshot. The [dependency graph](https://prostostone.github.io/workspace/registry/dependencies.json) records only connections detected by the scanner. A missing link does not establish that two files are independent.
+
+[Abbreviation glossary](https://prostostone.github.io/workspace/#lang=en&section=abbreviations) · [Text guidelines](https://prostostone.github.io/workspace/#lang=en&section=writing) · [Translation RU ↔ EN](https://prostostone.github.io/workspace/#lang=en&section=translation)
 
 ## Documentation scope and development checklist
 
@@ -618,18 +641,6 @@ This list is both a content specification and a development plan. A section's ex
 - Verification dates and evidence, unverified or stale status, decision history.
 - Automated link, RU/EN consistency and derived-file freshness checks.
 - Affected documentation is updated when the ecosystem changes; documentation is never permanently complete.
-
-## Getting to work
-
-Getting started requires consultation of AGENTS.md, Primary sources, Philosophical core and Architecture. The target repository is identified in registry/repositories.json. Current sources, dependencies and language editions require verification before changes. Results are verified and affected documentation is updated afterward.
-
-## Plan status
-
-The [file inventory](https://prostostone.github.io/workspace/#lang=en&section=files) shows the files in the surveyed repositories, and the [dependency graph](https://prostostone.github.io/workspace/registry/dependencies.json) shows references detected in those files. An hourly job refreshes the inventory and checks registered public URLs. The graph reflects what the scanner can detect, not every possible dependency; verify the relevant files and links before making changes.
-
-## Abbreviations
-Working abbreviations are defined in the glossary below.
-https://prostostone.github.io/workspace/docs/abbreviations.md
 
 ---
 
@@ -816,10 +827,10 @@ Phenomenon HTML/TXT/PDF reading editions are built from source files; their outp
 <!-- both -->
 
 <!-- ru -->
-В реестре включите «Только файлы со связями» и найдите файл. Для точечной проверки из корня Воркспейса выполните `node registry-ui.js ProstoStone/yavlenie/build.py`. Результат включает известные страницы сборки, варианты работы или языковую пару по данным work-update-plans.json и materials.json. Сканер сохраняет статические ссылки HTML, CSS и JS, локальные связи из полей JSON-LD isPartOf (url/@id) и encoding (contentUrl), а также явные адреса из поисковых JSON (основной индекс, extra и supplement), а также связи индексов criticism-RU/EN с соответствующими страницами каталога критики и карты возражений, если есть поле карты (по CR-ID без якорей в графе файлов) и явные адреса из RU/EN catalog.js Карты возражений (поле читательской ссылки и статья, без закреплённых внешних источников) в registry/dependencies.json. Дополнительно учитываются явные читательские адреса, места цитирования и HTML-ссылки из двух файлов readings.js Карты возражений; архивные и внешние адреса не становятся рёбрами графа. В граф также включены явные ссылки из тела Markdown-исходников статей «Явления» (content/ и content/en/, по синтаксису генератора; не метаданные или голые URL) и явные локальные URL из projects/catalog.json, corpus.json библиотеки и двуязычных map-data.json / map-data-en.json Карты смыслов, а также внутренние адреса единого списка ссылок подвала assets/ecosystem-footer-links.json; описания, примечания, смысловые рёбра и внешние ссылки не анализируются. Граф также учитывает локальные ссылки из машинных путеводителей (`llms.txt`, `llms-en.txt`, `ai_guide.txt` и его RU/EN-вариантов) и Markdown-документации самого Воркспейса (`AGENTS.md` и `docs/`). Для проверки обратных ссылок используйте, например, ProstoStone/search/data/ru.json. Для двух индексов criticism-RU/EN дополнительно учитываются реальные входы сборки: соответствующие corpus.html и catalog.js, общая таблица criticism-queries.json. При отсутствии входа снимок сохраняется. Блокноты Каталога критики содержат явный data-corpus-source для своего исходника. Сканируются ссылки канонических статей, а два исходных corpus.html остаются в инвентаре без повторного сканирования тех же статей. Динамические адреса и генерируемые страницы могут отсутствовать. При неполном сканировании предыдущий согласованный снимок остаётся опубликованным.
+Фильтр «Только файлы со связями» ограничивает поиск файлами, для которых известны связи. Пример проверки одного пути из корня Воркспейса - `node registry-ui.js ProstoStone/yavlenie/build.py`. Результат включает известные страницы сборки, варианты работы или языковую пару по данным work-update-plans.json и materials.json. Сканер сохраняет статические ссылки HTML, CSS и JS, локальные связи из полей JSON-LD isPartOf (url/@id) и encoding (contentUrl), а также явные адреса из поисковых JSON (основной индекс, extra и supplement), а также связи индексов criticism-RU/EN с соответствующими страницами каталога критики и карты возражений, если есть поле карты (по CR-ID без якорей в графе файлов) и явные адреса из RU/EN catalog.js Карты возражений (поле читательской ссылки и статья, без закреплённых внешних источников) в registry/dependencies.json. Дополнительно учитываются явные читательские адреса, места цитирования и HTML-ссылки из двух файлов readings.js Карты возражений; архивные и внешние адреса не становятся рёбрами графа. В граф также включены явные ссылки из тела Markdown-исходников статей «Явления» (content/ и content/en/, по синтаксису генератора; не метаданные или голые URL) и явные локальные URL из projects/catalog.json, corpus.json библиотеки и двуязычных map-data.json / map-data-en.json Карты смыслов, а также внутренние адреса единого списка ссылок подвала assets/ecosystem-footer-links.json; описания, примечания, смысловые рёбра и внешние ссылки не анализируются. Граф также учитывает локальные ссылки из машинных путеводителей (`llms.txt`, `llms-en.txt`, `ai_guide.txt` и его RU/EN-вариантов) и Markdown-документации самого Воркспейса (`AGENTS.md` и `docs/`). Для проверки обратных ссылок используйте, например, ProstoStone/search/data/ru.json. Для двух индексов criticism-RU/EN дополнительно учитываются реальные входы сборки: соответствующие corpus.html и catalog.js, общая таблица criticism-queries.json. При отсутствии входа снимок сохраняется. Обе языковые версии Каталога критики содержат явный data-corpus-source для своего исходника. Сканируются ссылки канонических статей, а два исходных corpus.html остаются в инвентаре без повторного сканирования тех же статей. Динамические адреса и генерируемые страницы могут отсутствовать. При неполном сканировании предыдущий согласованный снимок остаётся опубликованным.
 
 <!-- en -->
-In File inventory, enable “Only files with connections” and search for a file. From the workspace repository root, run `node registry-ui.js ProstoStone/yavlenie/build.py` to query a single path. Results cover build outputs, editions or language pairs recorded in work-update-plans.json and materials.json. The scanner caches static HTML, CSS and JS references, local relationships in the JSON-LD isPartOf (url/@id) and encoding (contentUrl) fields, and explicit search JSON URLs (primary indexes, extra and supplement) plus links from criticism-RU/EN indexes to their respective catalogue pages and, where a map field is present, to their Map of Objections pages (derived from CR IDs, without fragments in the file graph), plus explicit reader and article URLs from the Map of Objections’ RU/EN catalog.js (excluding pinned external sources), in registry/dependencies.json. The scanner also reads explicit reader URLs, citation locations and rendered HTML links from the two Map of Objections readings.js files; archive and external URLs are not graph edges. The graph also includes explicit links in Yavlenie article Markdown bodies (content/ and content/en/, using the publisher’s link syntax, excluding metadata and bare URLs) and explicit local URLs from projects/catalog.json, the library’s corpus.json and the bilingual map-data.json / map-data-en.json of the Semantic Map, plus internal URLs in the common footer link manifest assets/ecosystem-footer-links.json; descriptions, notes, semantic edges and external links are not scanned. The graph also includes local links in machine guides (`llms.txt`, `llms-en.txt`, `ai_guide.txt` and its RU/EN variants) and the Workspace’s own Markdown documentation (`AGENTS.md` and `docs/`). Try ProstoStone/search/data/ru.json for incoming references. For the two criticism-RU/EN indexes, the graph also records exact build inputs: the respective corpus.html and catalog.js, plus the shared criticism-queries.json. A missing input preserves the previous snapshot. Each Catalog of Criticism notebook declares its source with data-corpus-source. Canonical article links are scanned; the two authored corpus.html files stay in the inventory without duplicating the article-link scan. Dynamic URLs and generated pages may be absent. An incomplete scan leaves the previous consistent snapshot published.
+The “Only files with connections” filter limits the search to files with known connections. The command `node registry-ui.js ProstoStone/yavlenie/build.py` checks one path from the Workspace repository root. Results cover build outputs, editions or language pairs recorded in work-update-plans.json and materials.json. The scanner caches static HTML, CSS and JS references, local relationships in the JSON-LD isPartOf (url/@id) and encoding (contentUrl) fields, and explicit search JSON URLs (primary indexes, extra and supplement) plus links from criticism-RU/EN indexes to their respective catalogue pages and, where a map field is present, to their Map of Objections pages (derived from CR IDs, without fragments in the file graph), plus explicit reader and article URLs from the Map of Objections’ RU/EN catalog.js (excluding pinned external sources), in registry/dependencies.json. The scanner also reads explicit reader URLs, citation locations and rendered HTML links from the two Map of Objections readings.js files; archive and external URLs are not graph edges. The graph also includes explicit links in Yavlenie article Markdown bodies (content/ and content/en/, using the publisher’s link syntax, excluding metadata and bare URLs) and explicit local URLs from projects/catalog.json, the library’s corpus.json and the bilingual map-data.json / map-data-en.json of the Semantic Map, plus internal URLs in the common footer link manifest assets/ecosystem-footer-links.json; descriptions, notes, semantic edges and external links are not scanned. The graph also includes local links in machine guides (`llms.txt`, `llms-en.txt`, `ai_guide.txt` and its RU/EN variants) and the Workspace’s own Markdown documentation (`AGENTS.md` and `docs/`). Try ProstoStone/search/data/ru.json for incoming references. For the two criticism-RU/EN indexes, the graph also records exact build inputs: the respective corpus.html and catalog.js, plus the shared criticism-queries.json. A missing input preserves the previous snapshot. Each language edition of the Catalog of Criticism declares its source with data-corpus-source. Canonical article links are scanned; the two authored corpus.html files stay in the inventory without duplicating the article-link scan. Dynamic URLs and generated pages may be absent. An incomplete scan leaves the previous consistent snapshot published.
 
 ---
 

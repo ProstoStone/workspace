@@ -1,6 +1,6 @@
 # Primary sources
 
-Checked against source TXT files and the root catalog. All six TXT files were retrieved from GitHub. HTML/PDF and DOI links are listed from published metadata, not independently tested.
+The three original works are available in TXT, HTML and PDF. The TXT files serve as the reference for wording. Archive links and DOIs are listed under [Author and publications](https://prostostone.github.io/workspace/#lang=en&section=author).
 
 ## Monophenomenalism
 The starting philosophical position.

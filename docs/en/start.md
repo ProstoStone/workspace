@@ -1,12 +1,30 @@
-# Getting started
+# Workspace
 
-## Purpose
+Workspace is a guide for researchers, developers and AI agents working on projects related to Roman Dudnikov’s monophenomenalism. It shows where to find an original text, which sites publish it and what to check after an edit.
 
-Monophenomenalism / Workspace is an open, continuously maintained guide to working with and developing Roman Dudnikov's Monophenomenalism and Model of the Phenomenon ecosystem. It serves developers, researchers, AI agents, search crawlers and other automated systems studying, maintaining or extending the project.
+[Phenomenon](https://prostostone.github.io/yavlenie/en/) introduces the philosophy in plain language. [All projects](https://prostostone.github.io/en/) lists the public sites.
 
-It is a single professional entry point for contributors intending to work with the ecosystem: to develop, research, maintain and extend it. Workspace is intended for practical project work, not as an introduction to the philosophy. Separate public websites provide accessible explanations and interactive materials for that purpose. It should contain technical documentation, instructions, maps, links, file addresses, data formats, component dependencies, working rules and decision records. Contributors should be able to locate materials, identify authoritative sources, determine the impact of changes and verify results independently.
+## Where to start
 
-This repository is not a separate philosophical work. Primary works govern philosophical content; documentation does not replace them. The five theses form the author-controlled core; explanations, research, criticism and technical tools are distinct surrounding layers.
+- [Primary sources](https://prostostone.github.io/workspace/#lang=en&section=sources) - Monophenomenalism, Model of the Phenomenon and Working Map in TXT, HTML and PDF.
+- [Material catalog](https://prostostone.github.io/workspace/#lang=en&section=materials) - Russian and English editions of research and criticism. Entries can be found by number, for example [CR-053](https://prostostone.github.io/workspace/#lang=en&section=materials&q=cr-053).
+- [Ecosystem map](https://prostostone.github.io/workspace/#lang=en&section=map) - websites and their repositories. [Architecture](https://prostostone.github.io/workspace/#lang=en&section=architecture) shows how the projects are connected.
+- [File inventory](https://prostostone.github.io/workspace/#lang=en&section=files) - source files and their connections. [Update plans](https://prostostone.github.io/workspace/#lang=en&section=works) identify editions to check when a work changes.
+- [Agent instructions](https://prostostone.github.io/workspace/#lang=en&section=agents) and [AI workflows](https://prostostone.github.io/workspace/#lang=en&section=workflows) - preparing, checking and publishing changes.
+
+## How the project is organized
+
+Monophenomenalism sets out the starting position. The [five theses of the Model of the Phenomenon](https://prostostone.github.io/workspace/#lang=en&section=core) form the philosophical core. The Working Map describes how to investigate the concept and test inferences. Where formulations differ, the original works take precedence.
+
+Explanations, research and criticism have their own status. For example, the conclusions in Second Reading and Everyday Things are ChatGPT’s. They cannot automatically be attributed to Roman Dudnikov.
+
+## Before making a change
+
+Work starts with the [project rules](https://prostostone.github.io/workspace/#lang=en&section=agents), the primary sources, the five theses and the architecture. The next checks cover the current branch, the file version and related materials in both languages. After a change, affected pages are checked and documentation is updated.
+
+The inventory is scheduled to refresh hourly. It displays the time of its latest snapshot. The [dependency graph](https://prostostone.github.io/workspace/registry/dependencies.json) records only connections detected by the scanner. A missing link does not establish that two files are independent.
+
+[Abbreviation glossary](https://prostostone.github.io/workspace/#lang=en&section=abbreviations) · [Text guidelines](https://prostostone.github.io/workspace/#lang=en&section=writing) · [Translation RU ↔ EN](https://prostostone.github.io/workspace/#lang=en&section=translation)
 
 ## Documentation scope and development checklist
 
@@ -62,15 +80,3 @@ This list is both a content specification and a development plan. A section's ex
 - Verification dates and evidence, unverified or stale status, decision history.
 - Automated link, RU/EN consistency and derived-file freshness checks.
 - Affected documentation is updated when the ecosystem changes; documentation is never permanently complete.
-
-## Getting to work
-
-Getting started requires consultation of AGENTS.md, Primary sources, Philosophical core and Architecture. The target repository is identified in registry/repositories.json. Current sources, dependencies and language editions require verification before changes. Results are verified and affected documentation is updated afterward.
-
-## Plan status
-
-The [file inventory](https://prostostone.github.io/workspace/#lang=en&section=files) shows the files in the surveyed repositories, and the [dependency graph](https://prostostone.github.io/workspace/registry/dependencies.json) shows references detected in those files. An hourly job refreshes the inventory and checks registered public URLs. The graph reflects what the scanner can detect, not every possible dependency; verify the relevant files and links before making changes.
-
-## Abbreviations
-Working abbreviations are defined in the glossary below.
-https://prostostone.github.io/workspace/docs/abbreviations.md
