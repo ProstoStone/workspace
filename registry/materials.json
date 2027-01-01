@@ -7685,14 +7685,14 @@
       "editions": {
         "en": {
           "path": "content/en/ya-mir-drugie.md",
-          "sha": "11e423c240be21dbccd6173403e49df4b683684b",
+          "sha": "0bb9dbe95006ab42d3a5707ae197fd5245f281f9",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/ya-mir-drugie.md",
           "public_url": "https://prostostone.github.io/yavlenie/en/ya-mir-drugie/",
           "publication_kind": "generated"
         },
         "ru": {
           "path": "content/ya-mir-drugie.md",
-          "sha": "2b85a6d8541dcbab568c47f4ed7d0457bcbacf33",
+          "sha": "b14ad163c9daa2b3d944a786ff4081ef7a833c7c",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/ya-mir-drugie.md",
           "public_url": "https://prostostone.github.io/yavlenie/ya-mir-drugie/",
           "publication_kind": "generated"

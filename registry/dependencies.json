@@ -2112,7 +2112,7 @@
   "parser_version": 1
  },
  "/Justresearch/app.js": {
-  "sha": "4f4aafd0d1f8ef406f06737c0a1a7e9d0e5c9383",
+  "sha": "98030d28dda6b5b6b792eada41778271ff6a02bd",
   "refs": []
  },
  "/Justresearch/bookmarks.html": {
@@ -4357,7 +4357,7 @@
   "parser_version": 1
  },
  "/Justresearch/en/app.js": {
-  "sha": "fff17b565e217915609e87148de8f452b976c09b",
+  "sha": "83029d512663214d61a3ea31679918fb89eb5fdb",
   "refs": []
  },
  "/Justresearch/en/bookmarks.html": {
@@ -5224,7 +5224,7 @@
    "/Monophenomenalism/zenodo.html",
    "/projects/catalog.json"
   ],
-  "parser_version": 3
+  "parser_version": 4
  },
  "/Monophenomenalism/download.html": {
   "sha": "256542b3a8799a99ae3b5683351d47a3474c3146",
@@ -5975,7 +5975,7 @@
   "refs": []
  },
  "/Monophenomenalism/texts.html": {
-  "sha": "70d2195c71c0a0681c6dc5b800b8f1047e5bad28",
+  "sha": "94d4946de70df2ef08b9f3e66288acece3c2199f",
   "refs": [
    "/Monophenomenalism/Model of the Phenomenon. English Translation. Draft v2.pdf",
    "/Monophenomenalism/Monophenomenalism. English Translation. Draft v1.pdf",
@@ -6496,7 +6496,7 @@
    "/search/index.html",
    "/workspace/index.html"
   ],
-  "parser_version": 3
+  "parser_version": 4
  },
  "/assets/ecosystem-footer.css": {
   "sha": "f632262394b40b8f87d5690fd8d3bf6e48c6be3e",
@@ -7098,7 +7098,7 @@
    "/yavlenie/yavlenie-chto-znachit-eto-slovo/index.html",
    "/yavlenie/zen-monophenomenalism/index.html"
   ],
-  "parser_version": 3
+  "parser_version": 4
  },
  "/map/map-data.json": {
   "sha": "69c6f50a73bf246ac14512856a4d9e224470b9f0",
@@ -7160,7 +7160,7 @@
    "/yavlenie/yavlenie-chto-znachit-eto-slovo/index.html",
    "/yavlenie/zen-monophenomenalism/index.html"
   ],
-  "parser_version": 3
+  "parser_version": 4
  },
  "/map/stardust.css": {
   "sha": "0896e1be196efd821b02395c56a3e27c61a6a4f4",
@@ -7916,7 +7916,7 @@
   "parser_version": 1
  },
  "/mapobjections/flight.js": {
-  "sha": "0773d7f0a4810766b0ac6de40f351d4e48e274a0",
+  "sha": "6129f62b6931b6727385c70fa82434282c68e7c8",
   "refs": []
  },
  "/mapobjections/index.html": {
@@ -7937,7 +7937,7 @@
   "parser_version": 1
  },
  "/mapobjections/map.js": {
-  "sha": "c9de9e4822d6e5b5e93b3f6be84456a37994b4a6",
+  "sha": "99f6c3c261cf475d7a9f4d24c250afbf4033960c",
   "refs": []
  },
  "/mapobjections/readings.js": {
@@ -8000,7 +8000,7 @@
   "parser_version": 1
  },
  "/mapobjections/style.css": {
-  "sha": "585ca90feb53b02857b97ee7f1a39e788f2241c5",
+  "sha": "83dcd3133b43d42713cd9272a2d28f5df7e805e4",
   "refs": [
    "/mapobjections/assets/bold.woff",
    "/mapobjections/assets/book.woff"
@@ -22575,7 +22575,7 @@
   ]
  },
  "/projects/catalog.json": {
-  "sha": "c28ec442678adffbc54ee87ed4972c71c375d65b",
+  "sha": "0e6f404c228f9474f8371b3f5cdaf51bc20eb735",
   "refs": [
    "/Justresearch/en/index.html",
    "/Justresearch/en/llms.txt",
@@ -22630,6 +22630,7 @@
    "/mapobjections/readings.js",
    "/objections/en/index.html",
    "/objections/index.html",
+   "/objections/sitemap.xml",
    "/search/index.html",
    "/search/llms.txt",
    "/search/questions-en.html",
@@ -22655,7 +22656,7 @@
    "/yavlenie/works/monophenomenalism/index.html",
    "/yavlenie/works/working-map/index.html"
   ],
-  "parser_version": 3
+  "parser_version": 4
  },
  "/projects/index.html": {
   "sha": "4065e7ba63c81feeaab0c5d4fb03d0bd84b5ff17",
@@ -22708,7 +22709,7 @@
   "parser_version": 2
  },
  "/search/data/en.json": {
-  "sha": "fe70cf0ca20aad630f0239b88e41b1a7e820ba55",
+  "sha": "49c3e9472a5133db20a5d672ad1691f3c9f5e38c",
   "refs": [
    "/Monophenomenalism/model_en-1.html",
    "/Monophenomenalism/model_en-2.html",
@@ -22741,7 +22742,7 @@
   "refs": []
  },
  "/search/data/ru.json": {
-  "sha": "2883b65cc26ead8f1c91fbca531413fd2c6e2158",
+  "sha": "01ffce51554b011264ff7bcaab5a47a14361ba2a",
   "refs": [
    "/Monophenomenalism/model-1.html",
    "/Monophenomenalism/model-2.html",
@@ -22755,7 +22756,7 @@
   ]
  },
  "/search/data/supplement-en.json": {
-  "sha": "3e9ecfe65e2632c7e4577410d9174c7378c479a7",
+  "sha": "aadd0d1fac78de86b43fe04665f372c938c504e7",
   "refs": [
    "/Justresearch/en/01.html",
    "/Justresearch/en/02.html",
@@ -23088,7 +23089,7 @@
   "refs": []
  },
  "/search/questions-en.html": {
-  "sha": "76c563321bddb45342c6badfb53fad212058bba1",
+  "sha": "19ac2c28126008b0a2bf8c9a4f0d7fe79636fdb2",
   "refs": [
    "/Justresearch/en/01.html",
    "/Justresearch/en/02.html",
@@ -23250,7 +23251,7 @@
   "parser_version": 1
  },
  "/search/questions-ru.html": {
-  "sha": "89f18b7e565d78c945c65f290f3a12f238f804b4",
+  "sha": "626a395862164dedc21d32779603674fc64bb6cc",
   "refs": [
    "/Justresearch/01.html",
    "/Justresearch/02.html",
@@ -33049,7 +33050,7 @@
   "parser_version": 1
  },
  "/yavlenie/content/en/ya-mir-drugie.md": {
-  "sha": "11e423c240be21dbccd6173403e49df4b683684b",
+  "sha": "0bb9dbe95006ab42d3a5707ae197fd5245f281f9",
   "refs": [],
   "parser_version": 1
  },
@@ -33137,7 +33138,7 @@
   "parser_version": 1
  },
  "/yavlenie/content/ya-mir-drugie.md": {
-  "sha": "2b85a6d8541dcbab568c47f4ed7d0457bcbacf33",
+  "sha": "b14ad163c9daa2b3d944a786ff4081ef7a833c7c",
   "refs": [],
   "parser_version": 1
  },
