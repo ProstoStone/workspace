@@ -6333,13 +6333,13 @@
       "editions": {
         "ru": {
           "path": "02.html",
-          "sha": "e1ea723fa6a1b825c09150329de8e96de4c1f984",
+          "sha": "e1c859287dac585fb353fadd8ed7567ee946b573",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/02.html",
           "public_url": "https://prostostone.github.io/second-reading/02.html"
         },
         "en": {
           "path": "en/02.html",
-          "sha": "08ded5ef4bc1e22d2d616474718d9cfb5abcb3d9",
+          "sha": "d68e7922c0b35f0d4793ab14625b85a86d40af11",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/02.html",
           "public_url": "https://prostostone.github.io/second-reading/en/02.html"
         }
@@ -6359,7 +6359,7 @@
         },
         "en": {
           "path": "en/03.html",
-          "sha": "990ea571e0808c7f00829f7c56fcb5c99eab64a9",
+          "sha": "5667fa6277b06a5f79cfe72a406275348a351fd9",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/03.html",
           "public_url": "https://prostostone.github.io/second-reading/en/03.html"
         }
@@ -6379,7 +6379,7 @@
         },
         "en": {
           "path": "en/04.html",
-          "sha": "09334e6a7f3f0cde0e8b9d2c9913057442e818b1",
+          "sha": "cd3ed17d1406bf36dd5e3cb866a0ebb56f886345",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/04.html",
           "public_url": "https://prostostone.github.io/second-reading/en/04.html"
         }
@@ -6399,7 +6399,7 @@
         },
         "en": {
           "path": "en/05.html",
-          "sha": "6e2639068df0de4baa5e12f04eb6aba1029657f4",
+          "sha": "75e2c8bd3d15ba4c2e3191721f9fa30d5ed8ff1c",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/05.html",
           "public_url": "https://prostostone.github.io/second-reading/en/05.html"
         }
@@ -6419,7 +6419,7 @@
         },
         "en": {
           "path": "en/06.html",
-          "sha": "54f439dbd9177865770dfc7b020afad451d2719c",
+          "sha": "8d0c1644bf3d4d8c2611f646fb2b7df7ad8ca147",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/06.html",
           "public_url": "https://prostostone.github.io/second-reading/en/06.html"
         }
@@ -6433,13 +6433,13 @@
       "editions": {
         "ru": {
           "path": "07.html",
-          "sha": "f40c13706de04d178223cf937223e871a2f11adb",
+          "sha": "e5df7cd761f4d0ba0803db47e17c45ed0bb5b13d",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/07.html",
           "public_url": "https://prostostone.github.io/second-reading/07.html"
         },
         "en": {
           "path": "en/07.html",
-          "sha": "a8d409a90cc8881d8e149d362caa7c5d9edcee67",
+          "sha": "a42df5400b0250d13f1a65b78d85a8cd7bb9eb9d",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/07.html",
           "public_url": "https://prostostone.github.io/second-reading/en/07.html"
         }
@@ -6459,7 +6459,7 @@
         },
         "en": {
           "path": "en/08.html",
-          "sha": "6ac337904515bb0180c33ec026d0dfff48ec2a09",
+          "sha": "fb59419b7ead6231e5cd55e1513f97bba1f2db96",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/08.html",
           "public_url": "https://prostostone.github.io/second-reading/en/08.html"
         }
@@ -7159,7 +7159,7 @@
         },
         "en": {
           "path": "en/43.html",
-          "sha": "82283172c0789a023937249e1fd9187b69855dd8",
+          "sha": "38a796a8441923e52ba9a4020faf70317f607994",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/43.html",
           "public_url": "https://prostostone.github.io/second-reading/en/43.html"
         }
@@ -7299,7 +7299,7 @@
         },
         "en": {
           "path": "en/50.html",
-          "sha": "48d22943969729adc86cfb051e51688182792489",
+          "sha": "404f33e3fadcfa6d86bf30576709865e032318b5",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/50.html",
           "public_url": "https://prostostone.github.io/second-reading/en/50.html"
         }
@@ -7333,14 +7333,14 @@
       "editions": {
         "ru": {
           "path": "content/about.md",
-          "sha": "587b73d6b54fb7e9f2782c3185969e7c8583245b",
+          "sha": "9b476bb9083fefac916c3c57e0d53914fd96c45f",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/about.md",
           "public_url": "https://prostostone.github.io/yavlenie/about/",
           "publication_kind": "generated"
         },
         "en": {
           "path": "content/en/about.md",
-          "sha": "63de51d2119dbda17d9d5fe142580feae4ce5730",
+          "sha": "7d8f84b132fcdd2cb7b77105d06636cec9e46b45",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/about.md",
           "public_url": "https://prostostone.github.io/yavlenie/en/about/",
           "publication_kind": "generated"
@@ -7355,14 +7355,14 @@
       "editions": {
         "ru": {
           "path": "content/advaita-monophenomenalism.md",
-          "sha": "82769d17d7a31540ef264bb428341552a6f6083b",
+          "sha": "ba3fd5a7ef0917013665e2584c15f0f6e48e1388",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/advaita-monophenomenalism.md",
           "public_url": "https://prostostone.github.io/yavlenie/advaita-monophenomenalism/",
           "publication_kind": "generated"
         },
         "en": {
           "path": "content/en/advaita-monophenomenalism.md",
-          "sha": "22f12655b123886f54e1aa8d03661809a4c24ec7",
+          "sha": "ff902aeba6db758e429cc9a7b9b622efdb6a3eee",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/advaita-monophenomenalism.md",
           "public_url": "https://prostostone.github.io/yavlenie/en/advaita-monophenomenalism/",
           "publication_kind": "generated"
@@ -7421,14 +7421,14 @@
       "editions": {
         "ru": {
           "path": "content/buddhism-monophenomenalism.md",
-          "sha": "033ecd272417493865bf4cdaebb8e7a631dc6a9b",
+          "sha": "6c07c682cf5e41a49bd004ceace5b8693e58d56d",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/buddhism-monophenomenalism.md",
           "public_url": "https://prostostone.github.io/yavlenie/buddhism-monophenomenalism/",
           "publication_kind": "generated"
         },
         "en": {
           "path": "content/en/buddhism-monophenomenalism.md",
-          "sha": "7582f9a290c7cb2993130e9b67f0086d92e8d9a4",
+          "sha": "61607c3290ef2fb82089fbbe7d362fc56f1695c0",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/buddhism-monophenomenalism.md",
           "public_url": "https://prostostone.github.io/yavlenie/en/buddhism-monophenomenalism/",
           "publication_kind": "generated"
@@ -7575,14 +7575,14 @@
       "editions": {
         "en": {
           "path": "content/en/monophenomenalism-boundaries.md",
-          "sha": "256ebd0887581f3566cd71ebf40d25860c88247b",
+          "sha": "fa906aca121efe6cccd75b887208669417a35e4b",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/monophenomenalism-boundaries.md",
           "public_url": "https://prostostone.github.io/yavlenie/en/monophenomenalism-boundaries/",
           "publication_kind": "generated"
         },
         "ru": {
           "path": "content/monophenomenalism-boundaries.md",
-          "sha": "54043490e585edf2e15bb48fd7a0c9b1679d3d2f",
+          "sha": "8959d9d6002e427130d55ed5496a29e3759138ba",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/monophenomenalism-boundaries.md",
           "public_url": "https://prostostone.github.io/yavlenie/monophenomenalism-boundaries/",
           "publication_kind": "generated"
@@ -7751,14 +7751,14 @@
       "editions": {
         "en": {
           "path": "content/en/zen-monophenomenalism.md",
-          "sha": "09d4815fe4a42c6261018e18ea5b6192bef534a8",
+          "sha": "952664785d1ef577e4229709bd8a9257533230f0",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/zen-monophenomenalism.md",
           "public_url": "https://prostostone.github.io/yavlenie/en/zen-monophenomenalism/",
           "publication_kind": "generated"
         },
         "ru": {
           "path": "content/zen-monophenomenalism.md",
-          "sha": "a6b757c105252ce19f9dc0f2e1b0c8ce6a1a85ad",
+          "sha": "ba74b74a97569efdca977a3df9a7aef535f7ceb9",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/zen-monophenomenalism.md",
           "public_url": "https://prostostone.github.io/yavlenie/zen-monophenomenalism/",
           "publication_kind": "generated"

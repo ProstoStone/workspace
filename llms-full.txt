@@ -243,6 +243,14 @@ Source / Источник: docs/ru/core.md
 
 ---
 
+Source / Источник: docs/ru/health.md
+
+# Состояние экосистемы
+
+Сводка показывает доступность проектов, результаты сборки поиска, расхождения в текстах и журнал изменений. Проверка выполняется каждые шесть часов. Снимок обновляется при изменениях. Архивные ссылки сохраняют изученную редакцию. Смысловую точность проверяет редактор.
+
+---
+
 Source / Источник: docs/ru/sources.md
 
 # Первоисточники
@@ -296,6 +304,7 @@ Source / Источник: docs/ru/start.md
 
 ## С чего начать
 
+- [Состояние экосистемы](https://prostostone.github.io/workspace/#lang=ru&section=health)
 - [Первоисточники](https://prostostone.github.io/workspace/#lang=ru&section=sources) - «Монофеноменализм», «Модель явления» и «Рабочая карта» в форматах TXT, HTML и PDF.
 - [Каталог материалов](https://prostostone.github.io/workspace/#lang=ru&section=materials) - русские и английские версии исследований и статей с критикой. Поиск по номеру, например [CR-053](https://prostostone.github.io/workspace/#lang=ru&section=materials&q=cr-053).
 - [Карта экосистемы](https://prostostone.github.io/workspace/#lang=ru&section=map) - сайты и их репозитории. [Архитектура](https://prostostone.github.io/workspace/#lang=ru&section=architecture) показывает, как проекты связаны между собой.
@@ -514,6 +523,14 @@ Changes require the author's explicit decision. Monophenomenalism is a starting 
 
 ---
 
+Source / Источник: docs/en/health.md
+
+# Ecosystem health
+
+The dashboard tracks availability, search builds, text differences and changes. Checks run every six hours. The snapshot updates when results change. Archive links preserve the edition studied. An editor reviews semantic accuracy.
+
+---
+
 Source / Источник: docs/en/sources.md
 
 # Primary sources
@@ -567,6 +584,7 @@ Workspace is a guide for researchers, developers and AI agents working on projec
 
 ## Where to start
 
+- [Ecosystem health](https://prostostone.github.io/workspace/#lang=en&section=health)
 - [Primary sources](https://prostostone.github.io/workspace/#lang=en&section=sources) - Monophenomenalism, Model of the Phenomenon and Working Map in TXT, HTML and PDF.
 - [Material catalog](https://prostostone.github.io/workspace/#lang=en&section=materials) - Russian and English editions of research and criticism. Entries can be found by number, for example [CR-053](https://prostostone.github.io/workspace/#lang=en&section=materials&q=cr-053).
 - [Ecosystem map](https://prostostone.github.io/workspace/#lang=en&section=map) - websites and their repositories. [Architecture](https://prostostone.github.io/workspace/#lang=en&section=architecture) shows how the projects are connected.
