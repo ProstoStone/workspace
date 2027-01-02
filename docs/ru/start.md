@@ -6,6 +6,7 @@
 
 ## С чего начать
 
+- [Состояние экосистемы](https://prostostone.github.io/workspace/#lang=ru&section=health)
 - [Первоисточники](https://prostostone.github.io/workspace/#lang=ru&section=sources) - «Монофеноменализм», «Модель явления» и «Рабочая карта» в форматах TXT, HTML и PDF.
 - [Каталог материалов](https://prostostone.github.io/workspace/#lang=ru&section=materials) - русские и английские версии исследований и статей с критикой. Поиск по номеру, например [CR-053](https://prostostone.github.io/workspace/#lang=ru&section=materials&q=cr-053).
 - [Карта экосистемы](https://prostostone.github.io/workspace/#lang=ru&section=map) - сайты и их репозитории. [Архитектура](https://prostostone.github.io/workspace/#lang=ru&section=architecture) показывает, как проекты связаны между собой.

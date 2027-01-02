@@ -1,0 +1,28 @@
+name: Check ecosystem publications and citations
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/health.py', '.github/workflows/health.yml', 'registry/repositories.json']
+  schedule:
+    - cron: '54 */6 * * *'
+permissions:
+  contents: write
+concurrency: ecosystem-health
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check published texts, index coverage and reverse links
+        run: |
+          set -o pipefail
+          python3 scripts/health.py | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Keep the last complete report
+        run: |
+          git add registry/health.json
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Update publication checks and reverse citations'
+          git pull --rebase origin main
+          git push origin HEAD:main

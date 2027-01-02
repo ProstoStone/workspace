@@ -6,6 +6,7 @@ Workspace is a guide for researchers, developers and AI agents working on projec
 
 ## Where to start
 
+- [Ecosystem health](https://prostostone.github.io/workspace/#lang=en&section=health)
 - [Primary sources](https://prostostone.github.io/workspace/#lang=en&section=sources) - Monophenomenalism, Model of the Phenomenon and Working Map in TXT, HTML and PDF.
 - [Material catalog](https://prostostone.github.io/workspace/#lang=en&section=materials) - Russian and English editions of research and criticism. Entries can be found by number, for example [CR-053](https://prostostone.github.io/workspace/#lang=en&section=materials&q=cr-053).
 - [Ecosystem map](https://prostostone.github.io/workspace/#lang=en&section=map) - websites and their repositories. [Architecture](https://prostostone.github.io/workspace/#lang=en&section=architecture) shows how the projects are connected.

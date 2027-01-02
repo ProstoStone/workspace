@@ -87,7 +87,7 @@ def main():
             raise
         for x in entries:
             p=x["path"]
-            if name.lower()==OWNER.lower()+"/workspace" and p in ("registry/files.json","registry/inventory-changes.json","registry/work-update-plans.json","llms-full.txt","registry/materials.json","registry/dependencies.json"): continue
+            if name.lower()==OWNER.lower()+"/workspace" and p in ("registry/health.json","registry/files.json","registry/inventory-changes.json","registry/work-update-plans.json","llms-full.txt","registry/materials.json","registry/dependencies.json"): continue
             files.append({"repository":name,"branch":branch,"path":p,"sha":x["sha"],"size":x.get("size"),"github_url":"https://github.com/"+name+"/blob/"+urllib.parse.quote(branch,safe="")+"/"+urllib.parse.quote(p,safe="/"),"public_url":None})
     target=ROOT/"files.json"
     old=json.loads(target.read_text()) if target.exists() else {"files":[],"projects":[]}
