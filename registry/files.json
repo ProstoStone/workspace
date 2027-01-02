@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "scanned_at": "2027-01-01T23:27:37.256989+00:00",
+  "scanned_at": "2027-01-02T01:16:43.319703+00:00",
   "projects": [
     {
       "repository": "ProstoStone/Justresearch",
@@ -1826,8 +1826,8 @@
       "repository": "ProstoStone/mapobjections",
       "branch": "main",
       "path": "en/index.html",
-      "sha": "e07b2095fcea53cce9bb4daca6a660e0436703f6",
-      "size": 15752,
+      "sha": "8254bd587ada0608def2ba8ba26a49f5f348e90b",
+      "size": 16234,
       "github_url": "https://github.com/ProstoStone/mapobjections/blob/main/en/index.html",
       "public_url": null
     },
@@ -1844,8 +1844,8 @@
       "repository": "ProstoStone/mapobjections",
       "branch": "main",
       "path": "flight.js",
-      "sha": "c184835279298a40db20be43f15fb5eac5c64ab7",
-      "size": 104710,
+      "sha": "25b7b08dcf70d360f659a334d94d5c9b2e6e6f52",
+      "size": 104639,
       "github_url": "https://github.com/ProstoStone/mapobjections/blob/main/flight.js",
       "public_url": null
     },
@@ -1853,8 +1853,8 @@
       "repository": "ProstoStone/mapobjections",
       "branch": "main",
       "path": "index.html",
-      "sha": "240f46ade4620d06cb29ed6d75f4e211fca1b9e4",
-      "size": 16853,
+      "sha": "63c63ca215c1a89219f9b696316ea7b6812e66d4",
+      "size": 17359,
       "github_url": "https://github.com/ProstoStone/mapobjections/blob/main/index.html",
       "public_url": null
     },
@@ -1862,8 +1862,8 @@
       "repository": "ProstoStone/mapobjections",
       "branch": "main",
       "path": "map.js",
-      "sha": "99f6c3c261cf475d7a9f4d24c250afbf4033960c",
-      "size": 126750,
+      "sha": "b6032509afc4b94db2938e245e676366fd7c08fa",
+      "size": 126797,
       "github_url": "https://github.com/ProstoStone/mapobjections/blob/main/map.js",
       "public_url": null
     },
@@ -1880,8 +1880,8 @@
       "repository": "ProstoStone/mapobjections",
       "branch": "main",
       "path": "style.css",
-      "sha": "9838d825f74255f33cf24ff9217590691c259b0b",
-      "size": 58316,
+      "sha": "3793ddd58b58eaf446b41b11211a96d9a73f2132",
+      "size": 60050,
       "github_url": "https://github.com/ProstoStone/mapobjections/blob/main/style.css",
       "public_url": null
     },
@@ -7397,8 +7397,8 @@
       "repository": "ProstoStone/prostostone.github.io",
       "branch": "main",
       "path": "map/en.html",
-      "sha": "832d15a3d1adbecf18d4d8d3d2996ebc18115e52",
-      "size": 1055520,
+      "sha": "f952bf6d732922abb2437533f1d0ef24a25a0508",
+      "size": 1056296,
       "github_url": "https://github.com/ProstoStone/prostostone.github.io/blob/main/map/en.html",
       "public_url": null
     },
@@ -7415,8 +7415,8 @@
       "repository": "ProstoStone/prostostone.github.io",
       "branch": "main",
       "path": "map/guide.css",
-      "sha": "895f2cdf5de9976565d21714614a27eedaf0133e",
-      "size": 6017,
+      "sha": "5ece4407910062943670629f62b64ebfdb8ea644",
+      "size": 7010,
       "github_url": "https://github.com/ProstoStone/prostostone.github.io/blob/main/map/guide.css",
       "public_url": null
     },
@@ -7424,8 +7424,8 @@
       "repository": "ProstoStone/prostostone.github.io",
       "branch": "main",
       "path": "map/index.html",
-      "sha": "2448fc1b186ede9655895cd4520d79b495266247",
-      "size": 1056656,
+      "sha": "4e856e12c33efb69031709c60fb6a00964262e51",
+      "size": 1057432,
       "github_url": "https://github.com/ProstoStone/prostostone.github.io/blob/main/map/index.html",
       "public_url": null
     },
