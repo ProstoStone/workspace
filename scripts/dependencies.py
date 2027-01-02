@@ -16,6 +16,20 @@ def scripts(text):
             yield prefix + lang + suffix
 
 
+# A literal root-relative script.src assignment is a dependency only when
+# the receiver is explicitly constructed as a script element. Relative paths
+# would depend on the embedding document, so do not guess their target.
+JS_PARSER_VERSION = 1
+
+
+def script_source_assignments(text):
+    variables = re.findall(r"(?:\bconst|\blet|\bvar)\s+([A-Za-z_$][\w$]*)\s*=\s*document\.createElement\(\s*['\"]script['\"]\s*\)", text)
+    for name in set(variables):
+        pattern = r"(?<![\w$.])" + re.escape(name) + r"\.src\s*=\s*(['\"])(/(?!/)[A-Za-z0-9._/-]+\.m?js(?:\?[^'\"\s]*)?)\1(?=\s*(?:[;,)\}]|$))"
+        for _, ref in re.findall(pattern, text):
+            yield ref
+
+
 def styles(text):
     return re.findall(r"""(?:url\(\s*|@import\s+)['"]?([^'")\s;]+)""", re.sub(r'/\*.*?\*/', '', text, flags=re.S))
 
@@ -556,7 +570,7 @@ def links(path, text):
                 raise ValueError('Unexpected criticism corpus source route')
             refs.append(expected)
     else:
-        refs = styles(text) if path.endswith('.css') else scripts(text)
+        refs = styles(text) if path.endswith('.css') else list(scripts(text)) + list(script_source_assignments(text))
     result = set()
     for ref in refs:
         if ref.startswith(('#', 'data:')):
@@ -592,6 +606,7 @@ def scan(files):
                           else MACHINE_GUIDE_PARSER_VERSION if MACHINE_GUIDE_PATH.search(path)
                           else CRITICISM_HOME_PARSER_VERSION if path in CRITICISM_CORPORA
                           else HTML_PARSER_VERSION if path.endswith('.html')
+                          else JS_PARSER_VERSION if path.endswith(('.js', '.mjs'))
                           else None)
         if cached.get('sha') == sha and cached.get('parser_version') == parser_version:
             return path, cached

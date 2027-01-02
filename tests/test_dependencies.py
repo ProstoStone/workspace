@@ -13,7 +13,7 @@ from scripts.dependencies import (links, SEARCH_FILES, search_refs, scan,
                                   STRUCTURED_JSON_FILES, STRUCTURED_JSON_PARSER_VERSION,
                                   ARTICLE_MARKDOWN_PARSER_VERSION, HTML_PARSER_VERSION,
                                   MACHINE_GUIDE_PARSER_VERSION,
-                                  WORKSPACE_DOC_PARSER_VERSION, CRITICISM_HOME_PARSER_VERSION)
+                                  WORKSPACE_DOC_PARSER_VERSION, CRITICISM_HOME_PARSER_VERSION, JS_PARSER_VERSION)
 
 
 def footer_fixture():
@@ -596,6 +596,30 @@ class SnapshotTests(unittest.TestCase):
                        'branch': 'main', 'path': 'a.html', 'sha': self.sha},
                       {'repository': 'ProstoStone/prostostone.github.io',
                        'branch': 'main', 'path': 'b.html', 'sha': 'B'}]
+
+    def test_literal_dynamic_script_dependency_and_cached_source(self):
+        path = '/portal-return.js'
+        raw = b"const analytics=document.createElement('script');analytics.src='/assets/ecosystem-analytics.js';analytics.async=true;document.head.appendChild(analytics);"
+        sha = hashlib.sha1(b'blob %d\0' % len(raw) + raw).hexdigest()
+        file = {'repository': 'ProstoStone/prostostone.github.io', 'branch': 'main',
+                'path': path[1:], 'sha': sha}
+        self.out.write_text(json.dumps({path: {'sha': sha, 'refs': []}}))
+        with patch('scripts.dependencies.urlopen', return_value=io.BytesIO(raw)) as read:
+            scan([file]); read.assert_called_once()
+        expected = {'sha': sha, 'refs': ['/assets/ecosystem-analytics.js'],
+                    'parser_version': JS_PARSER_VERSION}
+        self.assertEqual(json.loads(self.out.read_text())[path], expected)
+        with patch('scripts.dependencies.urlopen', side_effect=AssertionError('cache should be used')):
+            scan([file])
+        self.assertEqual(json.loads(self.out.read_text())[path], expected)
+
+    def test_dynamic_script_parser_does_not_infer_ambiguous_or_non_script_sources(self):
+        source = ("const script=document.createElement('script');script.src='/assets/loader.mjs?v=2';"
+                  "script.src='./ambiguous.js';script.src='/partial.js'+suffix;"
+                  "script.src='//external.example/script.js';"
+                  "const image=document.createElement('img');image.src='/not-script.js';"
+                  "other.src='/not-constructed.js';")
+        self.assertEqual(links('/loader.js', source), ['/assets/loader.mjs'])
 
     def test_partial_scan_keeps_previous_snapshot(self):
         before = self.out.read_bytes()
