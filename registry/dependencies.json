@@ -2113,7 +2113,10 @@
  },
  "/Justresearch/app.js": {
   "sha": "22c72e4baac611f0095458032865e424106a5c7d",
-  "refs": []
+  "refs": [
+   "/assets/ecosystem-analytics.js"
+  ],
+  "parser_version": 1
  },
  "/Justresearch/bookmarks.html": {
   "sha": "9085445449d0f749d2c391443831447ba49568f0",
@@ -3139,7 +3142,7 @@
   "parser_version": 1
  },
  "/Justresearch/en/23.html": {
-  "sha": "2a68a0b0ecc7859acd1c4b7005764b06ec8d4276",
+  "sha": "4121850dfd23cee5fe20a1bc35fd65bef888d0b1",
   "refs": [
    "/Justresearch/23.html",
    "/Justresearch/art/home.png",
@@ -4358,7 +4361,10 @@
  },
  "/Justresearch/en/app.js": {
   "sha": "dce59d90b4d93780bbfcad16ed16d6c0a37fdc61",
-  "refs": []
+  "refs": [
+   "/assets/ecosystem-analytics.js"
+  ],
+  "parser_version": 1
  },
  "/Justresearch/en/bookmarks.html": {
   "sha": "b3504b74e6834d6e78f250ebf942077760f847f9",
@@ -5128,7 +5134,8 @@
  },
  "/Justresearch/tools/catalog.mjs": {
   "sha": "68650f1bfe5acf6021b2c2d8c8dd5a85696e992d",
-  "refs": []
+  "refs": [],
+  "parser_version": 1
  },
  "/Monophenomenalism/ai_guide.txt": {
   "sha": "1943dbb5430e9a742007556d7ee6b30a64188992",
@@ -5968,8 +5975,11 @@
   "refs": []
  },
  "/Monophenomenalism/reading-theme.js": {
-  "sha": "3f7b743759b544b99f169ea950fdbbd5809ee9d1",
-  "refs": []
+  "sha": "48b831941c319d572a3a2ccd53438e9246fdeef4",
+  "refs": [
+   "/workspace/registry/health.json"
+  ],
+  "parser_version": 1
  },
  "/Monophenomenalism/site-music.css": {
   "sha": "d712fabcb299b33204517d898146548bf5d4c084",
@@ -5977,7 +5987,8 @@
  },
  "/Monophenomenalism/site-music.js": {
   "sha": "7f4db4170e07222934981021ed84c3f5dccdf106",
-  "refs": []
+  "refs": [],
+  "parser_version": 1
  },
  "/Monophenomenalism/texts.html": {
   "sha": "94d4946de70df2ef08b9f3e66288acece3c2199f",
@@ -6485,7 +6496,8 @@
  },
  "/assets/ecosystem-analytics.js": {
   "sha": "3c913206a8b54bde3579dbe0b6dd74f841552c90",
-  "refs": []
+  "refs": [],
+  "parser_version": 1
  },
  "/assets/ecosystem-footer-links.json": {
   "sha": "ee76b5c5ed6616ce850eb7d48fbc45c20e971bdc",
@@ -6590,20 +6602,20 @@
   "parser_version": 1
  },
  "/en/index.html": {
-  "sha": "9d6880cdf173faadbac2153a0362a2d09c782b73",
+  "sha": "1bff3063c7c00cad6bff233a39e5499c69bf237d",
   "refs": [
    "/Justresearch/en/index.html",
    "/Justresearch/index.html",
    "/Monophenomenalism/index.html",
-   "/Monophenomenalism/model-1.html",
-   "/Monophenomenalism/model_en-1.html",
-   "/Monophenomenalism/monophenomenalism-1.html",
-   "/Monophenomenalism/monophenomenalism_en-1.html",
+   "/Monophenomenalism/model.html",
+   "/Monophenomenalism/model_en.html",
+   "/Monophenomenalism/monophenomenalism.html",
+   "/Monophenomenalism/monophenomenalism_en.html",
    "/Monophenomenalism/philarchive.html",
    "/Monophenomenalism/preprints.html",
    "/Monophenomenalism/texts.html",
-   "/Monophenomenalism/working_map-1.html",
-   "/Monophenomenalism/working_map_en-1.html",
+   "/Monophenomenalism/working_map.html",
+   "/Monophenomenalism/working_map_en.html",
    "/Monophenomenalism/zenodo.html",
    "/ai_guide_en.txt",
    "/ai_guide_ru.txt",
@@ -6645,20 +6657,20 @@
   "parser_version": 1
  },
  "/index.html": {
-  "sha": "d6d72b945612b539093d6a808de0278d22a867f1",
+  "sha": "f3b25548d45e19ebd194f3b11e70c39163373407",
   "refs": [
    "/Justresearch/en/index.html",
    "/Justresearch/index.html",
    "/Monophenomenalism/index.html",
-   "/Monophenomenalism/model-1.html",
-   "/Monophenomenalism/model_en-1.html",
-   "/Monophenomenalism/monophenomenalism-1.html",
-   "/Monophenomenalism/monophenomenalism_en-1.html",
+   "/Monophenomenalism/model.html",
+   "/Monophenomenalism/model_en.html",
+   "/Monophenomenalism/monophenomenalism.html",
+   "/Monophenomenalism/monophenomenalism_en.html",
    "/Monophenomenalism/philarchive.html",
    "/Monophenomenalism/preprints.html",
    "/Monophenomenalism/texts.html",
-   "/Monophenomenalism/working_map-1.html",
-   "/Monophenomenalism/working_map_en-1.html",
+   "/Monophenomenalism/working_map.html",
+   "/Monophenomenalism/working_map_en.html",
    "/Monophenomenalism/zenodo.html",
    "/ai_guide_en.txt",
    "/ai_guide_ru.txt",
@@ -7180,7 +7192,8 @@
  },
  "/map/stardust.js": {
   "sha": "c6ed601097db85bdc4d45db2dcfc751d56ea12c0",
-  "refs": []
+  "refs": [],
+  "parser_version": 1
  },
  "/map/text/en/index.html": {
   "sha": "34240177995d997b7e9e16bcfd8e24126a9bac9d",
@@ -7230,7 +7243,7 @@
   "parser_version": 1
  },
  "/map/text/en/topics/consciousness-and-other-minds/index.html": {
-  "sha": "6266bfb8700437a326e0174ed7030e6057b65ef0",
+  "sha": "4e4d48049a8fe24f28f8b6d7daaa55fc9c3b537b",
   "refs": [
    "/Monophenomenalism/model_en-2.html",
    "/Monophenomenalism/monophenomenalism_en-3.html",
@@ -7250,7 +7263,7 @@
   "parser_version": 1
  },
  "/map/text/en/topics/five-theses/index.html": {
-  "sha": "d12f015bcfef80c51c22fedca94303df38b11c79",
+  "sha": "756dd1bf55cedf30112d6ee40b026ec4895f1aa6",
   "refs": [
    "/Monophenomenalism/model_en-1.html",
    "/en/index.html",
@@ -7267,7 +7280,7 @@
   "parser_version": 1
  },
  "/map/text/en/topics/truth-and-knowledge/index.html": {
-  "sha": "7aac93ad670824a5a83592447ba1625155fa2b6b",
+  "sha": "ffd2e972b1dd31aeac8c0ceb9ebbca4887b9bf6d",
   "refs": [
    "/Monophenomenalism/model_en-2.html",
    "/Monophenomenalism/model_en-3.html",
@@ -7338,7 +7351,7 @@
   "refs": []
  },
  "/map/text/topics/consciousness-and-other-minds/index.html": {
-  "sha": "6baeb43f780e6711dbb2068a8660a07bbcf37dd2",
+  "sha": "fd523c55e0dfab1fdbfe7bc093a54b0d5c209b50",
   "refs": [
    "/Monophenomenalism/model-2.html",
    "/Monophenomenalism/monophenomenalism-3.html",
@@ -7358,7 +7371,7 @@
   "parser_version": 1
  },
  "/map/text/topics/five-theses/index.html": {
-  "sha": "80ebf8b5c85034dd47316af1a23ca7b2af9d3a65",
+  "sha": "6adae147e32dd5491fbf2becac6dd918f7067c32",
   "refs": [
    "/Monophenomenalism/model-1.html",
    "/favicon.png",
@@ -7375,7 +7388,7 @@
   "parser_version": 1
  },
  "/map/text/topics/truth-and-knowledge/index.html": {
-  "sha": "b8c3c55f3d1fb495f179344d101f615d580a84a2",
+  "sha": "eef10e6ced5ab344f94975fe919b91517a2d54c6",
   "refs": [
    "/Monophenomenalism/model-2.html",
    "/Monophenomenalism/model-3.html",
@@ -7932,7 +7945,8 @@
   "sha": "25b7b08dcf70d360f659a334d94d5c9b2e6e6f52",
   "refs": [
    "/mapobjections/assets/flight-fx.mp3"
-  ]
+  ],
+  "parser_version": 1
  },
  "/mapobjections/index.html": {
   "sha": "63c63ca215c1a89219f9b696316ea7b6812e66d4",
@@ -7954,7 +7968,8 @@
  },
  "/mapobjections/map.js": {
   "sha": "b6032509afc4b94db2938e245e676366fd7c08fa",
-  "refs": []
+  "refs": [],
+  "parser_version": 1
  },
  "/mapobjections/readings.js": {
   "sha": "02c8d35bb03cc4b679f4f44e0bb127bd650478fb",
@@ -8039,7 +8054,8 @@
  },
  "/objections/catalog.js": {
   "sha": "b67b62c0da7c0eb85a66a0c8f838db2d728ec565",
-  "refs": []
+  "refs": [],
+  "parser_version": 1
  },
  "/objections/cr-001.html": {
   "sha": "5354f112df4a538b201ad9ccb78509414a7b4ef2",
@@ -18743,7 +18759,7 @@
   "parser_version": 1
  },
  "/objections/en/cr-097.html": {
-  "sha": "b74c4983095aa01c4e0ca2b3a92fc87252d03e8b",
+  "sha": "a61405ad29529fd288d37cfdfe6125de613721b6",
   "refs": [
    "/Monophenomenalism/index.html",
    "/Monophenomenalism/model-1.html",
@@ -19118,7 +19134,7 @@
   "parser_version": 1
  },
  "/objections/en/cr-108.html": {
-  "sha": "3e2d5751463968d8ca9ddfb60342e37b54fc17ae",
+  "sha": "180b33b38744640d4421dadf3a5b83bc85adfe6f",
   "refs": [
    "/Monophenomenalism/index.html",
    "/Monophenomenalism/model-1.html",
@@ -22988,7 +23004,10 @@
  },
  "/portal-return.js": {
   "sha": "787bf4f6e4d63e1727898f7663c06a90eea77a52",
-  "refs": []
+  "refs": [
+   "/assets/ecosystem-analytics.js"
+  ],
+  "parser_version": 1
  },
  "/portal-search.css": {
   "sha": "9c40f1b65bd283304cfa30e3988a2db3c9f8c3b6",
@@ -22998,7 +23017,8 @@
   "sha": "6b8cb857795d9ded422774a6aabdddca5017017a",
   "refs": [
    "/search/app.mjs"
-  ]
+  ],
+  "parser_version": 1
  },
  "/projects/catalog.json": {
   "sha": "0e6f404c228f9474f8371b3f5cdaf51bc20eb735",
@@ -23103,17 +23123,19 @@
    "/search/mount.mjs",
    "/search/reader-query.mjs",
    "/search/supplement.mjs"
-  ]
+  ],
+  "parser_version": 1
  },
  "/search/criticism.mjs": {
   "sha": "8bcceb55170fc29146237b39106a1829b5bea635",
   "refs": [
    "/search/normalize.mjs",
    "/search/supplement.mjs"
-  ]
+  ],
+  "parser_version": 1
  },
  "/search/data/criticism-en.json": {
-  "sha": "122c7d5900cd74c94f48f819431af5c77facb913",
+  "sha": "8c94b6cb45ac9d4c7a11787dba35de1d338fee27",
   "refs": [
    "/mapobjections/en/catalog.js",
    "/mapobjections/en/index.html",
@@ -23124,7 +23146,7 @@
   "parser_version": 2
  },
  "/search/data/criticism-ru.json": {
-  "sha": "ea1324c7744d0e5390bbb0db8efe6e3ffd6110e0",
+  "sha": "982c2e574bdedcadf9ad887c023b91c456558297",
   "refs": [
    "/mapobjections/catalog.js",
    "/mapobjections/index.html",
@@ -23165,7 +23187,8 @@
  },
  "/search/data/project-catalog.mjs": {
   "sha": "b7e80dbd99dd2a79e94a319729108a865bd506f3",
-  "refs": []
+  "refs": [],
+  "parser_version": 1
  },
  "/search/data/ru.json": {
   "sha": "5ee131d1213a0aa4bcf4a81ada318e7f60029df6",
@@ -23182,7 +23205,7 @@
   ]
  },
  "/search/data/supplement-en.json": {
-  "sha": "3e68e3a86d9f832cf20b320f0f7fef3fc78ec913",
+  "sha": "024ba4463d3cbbfbe6d81183a3ed3f48a49fa3bb",
   "refs": [
    "/Justresearch/en/01.html",
    "/Justresearch/en/02.html",
@@ -23446,7 +23469,8 @@
  },
  "/search/engine.mjs": {
   "sha": "6a1543fc869dcddbcce767ac0c239236635dd5ea",
-  "refs": []
+  "refs": [],
+  "parser_version": 1
  },
  "/search/index.html": {
   "sha": "5947d48a54de93fbf78fa5fe0353f270d8397f14",
@@ -23492,27 +23516,32 @@
    "/search/project-intro.mjs",
    "/search/projects.mjs",
    "/search/question-starters.mjs"
-  ]
+  ],
+  "parser_version": 1
  },
  "/search/normalize.mjs": {
   "sha": "92805a5418c8474e25423acda1b0693b08d327d7",
-  "refs": []
+  "refs": [],
+  "parser_version": 1
  },
  "/search/project-intro.mjs": {
   "sha": "520050c19bfd12727462ea82c8fbc9d58418b4ea",
   "refs": [
    "/search/normalize.mjs"
-  ]
+  ],
+  "parser_version": 1
  },
  "/search/projects.mjs": {
   "sha": "2e0787c02f8838a5f8a60fe6d70cba8d81971cf5",
   "refs": [
    "/search/data/project-catalog.mjs"
-  ]
+  ],
+  "parser_version": 1
  },
  "/search/question-starters.mjs": {
   "sha": "91d35449440fe695337d7d56aa6655303dc78676",
-  "refs": []
+  "refs": [],
+  "parser_version": 1
  },
  "/search/questions-en.html": {
   "sha": "c02e01738fb26f61fd34e79848ea9e6ee7690e89",
@@ -23843,7 +23872,8 @@
   "refs": [
    "/search/normalize.mjs",
    "/search/question-starters.mjs"
-  ]
+  ],
+  "parser_version": 1
  },
  "/search/search.css": {
   "sha": "c3ed498f87ef75a8b17d0c40f53bd788960c5693",
@@ -23853,7 +23883,8 @@
   "sha": "e396f9a8f9115e1978478f7638e2c97f94adf931",
   "refs": [
    "/search/normalize.mjs"
-  ]
+  ],
+  "parser_version": 1
  },
  "/search/tools/build_readable_catalog.mjs": {
   "sha": "fb64487f60a1c93c69fac5e246a19de1aea7ecb4",
@@ -23862,7 +23893,8 @@
    "/search/index.html",
    "/search/project-intro.mjs",
    "/search/supplement.mjs"
-  ]
+  ],
+  "parser_version": 1
  },
  "/search/tools/build_supplement.mjs": {
   "sha": "f7e13f4ab95ef3c3819da4fbab404ce318642f9f",
@@ -23870,7 +23902,8 @@
    "/search/data/supplement-en.json",
    "/search/data/supplement-ru.json",
    "/search/supplement.mjs"
-  ]
+  ],
+  "parser_version": 1
  },
  "/second-reading/01.html": {
   "sha": "17d458599f13e847b10e9c81ca020e0a1c63d38a",
@@ -28856,7 +28889,7 @@
   "parser_version": 1
  },
  "/second-reading/en/09.html": {
-  "sha": "2b8c6bf5dfa37ea88db0c89ece2c441f017863f3",
+  "sha": "3bcd9c3cc60c3375337cd165bf04c369451ff51d",
   "refs": [
    "/Monophenomenalism/index.html",
    "/Monophenomenalism/model_en-3.html",
@@ -28938,7 +28971,7 @@
   "parser_version": 1
  },
  "/second-reading/en/10.html": {
-  "sha": "aab8ae3de5f9d701e30d944e49adb014e9d3a988",
+  "sha": "ed47df95f4915107bf65173321111c93ca398eef",
   "refs": [
    "/Monophenomenalism/index.html",
    "/Monophenomenalism/model_en-3.html",
@@ -29020,7 +29053,7 @@
   "parser_version": 1
  },
  "/second-reading/en/11.html": {
-  "sha": "e9cc8a681e979c32392b98ead30524bcb3a87023",
+  "sha": "59c4211d31441e821739163918710ebd26b226ed",
   "refs": [
    "/Monophenomenalism/index.html",
    "/Monophenomenalism/model_en-3.html",
@@ -29102,7 +29135,7 @@
   "parser_version": 1
  },
  "/second-reading/en/12.html": {
-  "sha": "cc05c307e8211e35dc97a9fd39fa8fef40714175",
+  "sha": "6ebacbd0bc651e525aaff69f49b7fbd612b2de56",
   "refs": [
    "/Monophenomenalism/index.html",
    "/Monophenomenalism/model_en-2.html",
@@ -30581,7 +30614,7 @@
   "parser_version": 1
  },
  "/second-reading/en/30.html": {
-  "sha": "5c5bb2889b7e6663f0e11d3b89809e985e594229",
+  "sha": "93a9a8eb340545344b70b85a923270bb88944f81",
   "refs": [
    "/Monophenomenalism/index.html",
    "/Monophenomenalism/model_en-3.html",
@@ -30745,7 +30778,7 @@
   "parser_version": 1
  },
  "/second-reading/en/32.html": {
-  "sha": "1d56e65a64f67253d2c610ae92a604c5b95466fa",
+  "sha": "5cfb6143b27bad1f0c88054e13e1af02866ceaa0",
   "refs": [
    "/Monophenomenalism/index.html",
    "/Monophenomenalism/model_en-3.html",
@@ -32141,7 +32174,7 @@
   "parser_version": 1
  },
  "/second-reading/en/49.html": {
-  "sha": "456c9e0d6a77ed3def217a47681795bc0c1f60d5",
+  "sha": "c7ac7a2a1b4d7d52c6a203cf3d25f8ba95220921",
   "refs": [
    "/Monophenomenalism/index.html",
    "/Monophenomenalism/model_en-3.html",
@@ -32223,7 +32256,7 @@
   "parser_version": 1
  },
  "/second-reading/en/50.html": {
-  "sha": "404f33e3fadcfa6d86bf30576709865e032318b5",
+  "sha": "516a078fa3586aaf2db9ab89fde7daae8e6cbaec",
   "refs": [
    "/Monophenomenalism/index.html",
    "/Monophenomenalism/model_en-3.html",
@@ -32879,7 +32912,10 @@
  },
  "/second-reading/journal-menu.js": {
   "sha": "5391859d3e454d6c80b65042621716802cbadf29",
-  "refs": []
+  "refs": [
+   "/assets/ecosystem-analytics.js"
+  ],
+  "parser_version": 1
  },
  "/second-reading/journal.css": {
   "sha": "9f7fb0a6939db202b434b7394948c5808226774d",
@@ -33241,7 +33277,8 @@
   "sha": "6a227d3878f40b28f174ddb503bf03c31fc03bed",
   "refs": [
    "/workspace/registry/health.json"
-  ]
+  ],
+  "parser_version": 1
  },
  "/workspace/index.html": {
   "sha": "6fc233ce8368f7e3145c83941c43a601ed86f12f",
@@ -33291,7 +33328,8 @@
  },
  "/workspace/registry-ui.js": {
   "sha": "b05d41e4be75ad7daa96be95c567352ec9c18d44",
-  "refs": []
+  "refs": [],
+  "parser_version": 1
  },
  "/yandex_697463d8b66fc5d5.html": {
   "sha": "663a0f2934ee27c9707fe261bef9ea255affab02",
@@ -33304,7 +33342,8 @@
  },
  "/yavlenie/assets/reader-audio.js": {
   "sha": "cb039afb5692ced905285f38732a1806cafcfb79",
-  "refs": []
+  "refs": [],
+  "parser_version": 1
  },
  "/yavlenie/assets/style.css": {
   "sha": "882960dff2f56b866750393c5ea0c876a3c386cb",
@@ -33312,7 +33351,8 @@
  },
  "/yavlenie/assets/theme.js": {
   "sha": "19b28b6ba2e3facb5d4a41605ae2438b5b34d7d4",
-  "refs": []
+  "refs": [],
+  "parser_version": 1
  },
  "/yavlenie/content/about.md": {
   "sha": "9b476bb9083fefac916c3c57e0d53914fd96c45f",
@@ -33465,7 +33505,7 @@
   "parser_version": 1
  },
  "/yavlenie/content/en/nihilism-without-verdict.md": {
-  "sha": "695a8ea9f223e1863c426155e2f93669526fe2fc",
+  "sha": "689665e45c72401ef3a63c489d7ecd2c121bf7c6",
   "refs": [],
   "parser_version": 1
  },

@@ -455,7 +455,7 @@
         },
         "en": {
           "path": "en/23.html",
-          "sha": "2a68a0b0ecc7859acd1c4b7005764b06ec8d4276",
+          "sha": "4121850dfd23cee5fe20a1bc35fd65bef888d0b1",
           "github_url": "https://github.com/ProstoStone/Justresearch/blob/main/en/23.html",
           "public_url": "https://prostostone.github.io/Justresearch/en/23.html"
         }
@@ -3514,7 +3514,7 @@
         },
         "en": {
           "path": "en/cr-097.html",
-          "sha": "b74c4983095aa01c4e0ca2b3a92fc87252d03e8b",
+          "sha": "a61405ad29529fd288d37cfdfe6125de613721b6",
           "github_url": "https://github.com/ProstoStone/objections/blob/main/en/cr-097.html",
           "public_url": "https://prostostone.github.io/objections/en/cr-097.html",
           "publication_kind": "generated",
@@ -3800,7 +3800,7 @@
         },
         "en": {
           "path": "en/cr-108.html",
-          "sha": "3e2d5751463968d8ca9ddfb60342e37b54fc17ae",
+          "sha": "180b33b38744640d4421dadf3a5b83bc85adfe6f",
           "github_url": "https://github.com/ProstoStone/objections/blob/main/en/cr-108.html",
           "public_url": "https://prostostone.github.io/objections/en/cr-108.html",
           "publication_kind": "generated",
@@ -6479,7 +6479,7 @@
         },
         "en": {
           "path": "en/09.html",
-          "sha": "2b8c6bf5dfa37ea88db0c89ece2c441f017863f3",
+          "sha": "3bcd9c3cc60c3375337cd165bf04c369451ff51d",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/09.html",
           "public_url": "https://prostostone.github.io/second-reading/en/09.html"
         }
@@ -6499,7 +6499,7 @@
         },
         "en": {
           "path": "en/10.html",
-          "sha": "aab8ae3de5f9d701e30d944e49adb014e9d3a988",
+          "sha": "ed47df95f4915107bf65173321111c93ca398eef",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/10.html",
           "public_url": "https://prostostone.github.io/second-reading/en/10.html"
         }
@@ -6519,7 +6519,7 @@
         },
         "en": {
           "path": "en/11.html",
-          "sha": "e9cc8a681e979c32392b98ead30524bcb3a87023",
+          "sha": "59c4211d31441e821739163918710ebd26b226ed",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/11.html",
           "public_url": "https://prostostone.github.io/second-reading/en/11.html"
         }
@@ -6539,7 +6539,7 @@
         },
         "en": {
           "path": "en/12.html",
-          "sha": "cc05c307e8211e35dc97a9fd39fa8fef40714175",
+          "sha": "6ebacbd0bc651e525aaff69f49b7fbd612b2de56",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/12.html",
           "public_url": "https://prostostone.github.io/second-reading/en/12.html"
         }
@@ -6899,7 +6899,7 @@
         },
         "en": {
           "path": "en/30.html",
-          "sha": "5c5bb2889b7e6663f0e11d3b89809e985e594229",
+          "sha": "93a9a8eb340545344b70b85a923270bb88944f81",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/30.html",
           "public_url": "https://prostostone.github.io/second-reading/en/30.html"
         }
@@ -6939,7 +6939,7 @@
         },
         "en": {
           "path": "en/32.html",
-          "sha": "1d56e65a64f67253d2c610ae92a604c5b95466fa",
+          "sha": "5cfb6143b27bad1f0c88054e13e1af02866ceaa0",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/32.html",
           "public_url": "https://prostostone.github.io/second-reading/en/32.html"
         }
@@ -7279,7 +7279,7 @@
         },
         "en": {
           "path": "en/49.html",
-          "sha": "456c9e0d6a77ed3def217a47681795bc0c1f60d5",
+          "sha": "c7ac7a2a1b4d7d52c6a203cf3d25f8ba95220921",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/49.html",
           "public_url": "https://prostostone.github.io/second-reading/en/49.html"
         }
@@ -7299,7 +7299,7 @@
         },
         "en": {
           "path": "en/50.html",
-          "sha": "404f33e3fadcfa6d86bf30576709865e032318b5",
+          "sha": "516a078fa3586aaf2db9ab89fde7daae8e6cbaec",
           "github_url": "https://github.com/ProstoStone/second-reading/blob/main/en/50.html",
           "public_url": "https://prostostone.github.io/second-reading/en/50.html"
         }
@@ -7597,7 +7597,7 @@
       "editions": {
         "en": {
           "path": "content/en/nihilism-without-verdict.md",
-          "sha": "695a8ea9f223e1863c426155e2f93669526fe2fc",
+          "sha": "689665e45c72401ef3a63c489d7ecd2c121bf7c6",
           "github_url": "https://github.com/ProstoStone/yavlenie/blob/main/content/en/nihilism-without-verdict.md",
           "public_url": "https://prostostone.github.io/yavlenie/en/nihilism-without-verdict/",
           "publication_kind": "generated"
@@ -7778,7 +7778,7 @@
     },
     "objections:en": {
       "path": "en/corpus.html",
-      "sha": "329329a9c01aec078140e12c02f46c579a1e9fae",
+      "sha": "9430a8f5b37e25b7d91cf28b0aa1f0d9ced90612",
       "github_url": "https://github.com/ProstoStone/objections/blob/main/en/corpus.html",
       "public_url": "https://prostostone.github.io/objections/en/corpus.html",
       "role": "authored_corpus",
